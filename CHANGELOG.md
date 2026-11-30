@@ -2,6 +2,14 @@
 
 Each version is a git tag (`vX.Y.Z`) on `main`; `npm run sync` copies a tagged version into a project. A minor version adds rules, files or sections; a patch version fixes or completes existing rules.
 
+## 0.2.1 (2026-11-30)
+
+Button group rules a project needs when building a connected group ([#20](https://github.com/Ivaneyko/m3-rules/issues/20), [#21](https://github.com/Ivaneyko/m3-rules/pull/21)).
+
+### Added
+
+- **Button groups** in `components/actions.md`: the states each group shows (no error state), labels on one line and never truncated, and the open points the sources don't settle (labels that don't fit a small window, a group beside a label in a row).
+
 ## 0.2.0 (2026-11-25)
 
 Rules the snapshot had and the rule files left out ([#15](https://github.com/Ivaneyko/m3-rules/issues/15), [#16](https://github.com/Ivaneyko/m3-rules/pull/16)).
