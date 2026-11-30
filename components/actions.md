@@ -82,7 +82,11 @@ Round buttons are fully rounded at every size; a toggle turns from round to squa
   - XS and S groups keep **48dp** targets and a **48dp** minimum button width ([minimum widths](../sources/m3/components_button-groups.md#minimum-widths)).
   - **Spans the width** of its page or surface, with a maximum width on large windows ([container](../sources/m3/components_button-groups.md#container)).
 - Both: **one line, never wrapped**; trailing buttons may collapse into an overflow menu at the end on small windows; the main action stays the most prominent at every breakpoint; don't stretch icon buttons beyond "wide" ([adaptive design](../sources/m3/components_button-groups.md#resizing), [presentation](../sources/m3/components_button-groups.md#presentation)).
+- **States**: an unselected button shows enabled, disabled, hovered, focused and pressed; a connected group's selected button shows enabled, hovered, focused and pressed. **Neither group has an error state** ([states](../sources/m3/components_button-groups.md#states)).
+- **Labels**: each button's label follows the buttons' label rule above: one line, **never wrapped or truncated** ([labeling elements](../sources/m3/components_button-groups.md#labeling-elements), [buttons → label text](../sources/m3/components_buttons.md#label-text)).
 - **Keyboard and names**: the group's container takes no focus and needs no label. **Tab** reaches the group, landing on its first button; **arrow keys** move between its buttons; **Space** or **Enter** activates. Each button is named like any button or icon button ([initial focus](../sources/m3/components_button-groups.md#initial-focus), [keyboard navigation](../sources/m3/components_button-groups.md#keyboard-navigation), [labeling elements](../sources/m3/components_button-groups.md#labeling-elements)).
+
+Open: the sources don't say what a connected group does when its labels don't fit a small window, beyond trailing buttons collapsing into an overflow menu ([presentation](../sources/m3/components_button-groups.md#presentation)), or whether a connected group placed beside a label in a row spans the rest of that row ([container](../sources/m3/components_button-groups.md#container)).
 
 ## Split button
 
