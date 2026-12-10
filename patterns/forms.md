@@ -22,6 +22,7 @@ Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). Component values 
 
 - **An asterisk after the label of every required field**, in the label's colour when required text has its own ([required text indicator](../sources/m3/components_text-fields.md#required-text-indicator)).
 - **Explain the asterisk once**, in a single note at the start of the form, or in the field's supporting text ([same](../sources/m3/components_text-fields.md#required-text-indicator)).
+- **A form whose every field is required marks none**, and has no note (a sign-in: email and password). The page's text doesn't say so; its examples show it: the login screen's Username and Password carry no asterisk or note, while the required-indicator example marks a required field beside an optional one (Sign up: Username\* with "\*required" under it, Phone number unmarked). Read from the pictures on m3.material.io, 2026-12-10 ([outlined text fields](../sources/m3/components_text-fields.md#outlined-text-fields), [required text indicator](../sources/m3/components_text-fields.md#required-text-indicator)).
 - **The accessible name includes the asterisk** (Username*) ([labeling elements](../sources/m3/components_text-fields.md#labeling-elements)).
 
 ## Errors
