@@ -2,6 +2,14 @@
 
 Each version is a git tag (`vX.Y.Z`) on `main`; `npm run sync` copies a tagged version into a project. A minor version adds rules, files or sections; a patch version fixes or completes existing rules.
 
+## 0.2.2 (2026-12-10)
+
+A form whose every field is required ([#22](https://github.com/Ivaneyko/m3-rules/issues/22)).
+
+### Changed
+
+- **Required fields** in `patterns/forms.md` and `components/inputs.md`: a form whose every field is required (a sign-in) marks none and has no note, as the text-field page's login example shows; marks are for forms that mix required and optional fields.
+
 ## 0.2.1 (2026-11-30)
 
 Button group rules a project needs when building a connected group ([#20](https://github.com/Ivaneyko/m3-rules/issues/20), [#21](https://github.com/Ivaneyko/m3-rules/pull/21)).
