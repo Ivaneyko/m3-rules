@@ -151,7 +151,7 @@ Other sizes: icon 24; 8 between an inline icon and its text; 4 between text and 
 
 The divider is `outline-variant` (the page; the Compose tokens no longer give a divider colour).
 
-Open: the page's measurements table gives container heights of **47** and **63**, with the divider inside the height; the Compose tokens give 48 and 64 (`ContainerHeight`, `LargeContainerHeight`). Check the tabs specs page in a browser before choosing ([measurements](../sources/m3/components_tabs.md#measurements)).
+The page's measurements table gives 47 and 63; its specs picture (content version `2026-12-17_12-20-16`, read 2026-12-20) shows **48** and **64** with the divider inside, as the Compose tokens do (`ContainerHeight`, `LargeContainerHeight`) ([measurements](../sources/m3/components_tabs.md#measurements)).
 
 - **Related content at the same level**, never sequential content read in order (chapters) ([usage](../sources/m3/components_tabs.md#usage), [related content](../sources/m3/components_tabs.md#related-content)).
 - **Primary** tabs sit at the top of the content pane, under the app bar, for the main content destinations; use them when there's one set. **Secondary** tabs separate content inside an area, **always below primary tabs**, when a screen needs a second level. Tabs may join an app bar, sit in a region, or be nested in cards and sheets; they control the region below them ([usage](../sources/m3/components_tabs.md#usage), [choosing the tab variant](../sources/m3/components_tabs.md#choosing-the-tab-variant), [placement](../sources/m3/components_tabs.md#placement)).

@@ -21,14 +21,16 @@ M3 Expressive restyled both variants: **no active indicator**, rounded corners, 
 
 | Part | Expressive (the page) | Baseline (*tokens*) |
 | --- | --- | --- |
-| Container | filled: `surface-container`; outlined: `outline`; corners **16** | filled: `surface-container-highest`, top corners 4, indicator 1 `on-surface-variant`, focused **2** `primary`; outlined: corners 4, `outline` 1, focused **3** `primary` |
-| Padding | sides **16** inside the field; supporting text inset 16, **2** below the field, 12 high | sides 12; supporting text inset 12, 4 below the field, 16 high |
-| Text | input `on-surface`; label, supporting text and icons `on-surface-variant` | input `on-surface` body large; label `on-surface-variant` body large, focused `primary`; supporting `on-surface-variant` body small |
-| Icons | 24 high images | 24, `on-surface-variant` |
+| Height | **56**, also the target | 56 |
+| Container | filled: `surface-container`; outlined: `outline` 1; corners **16** on all four corners | filled: `surface-container-highest`, top corners 4, indicator 1 `on-surface-variant`, focused **2** `primary`; outlined: corners 4, `outline` 1, focused **3** `primary` |
+| Padding | 8 top and bottom; sides **16**; 16 between an icon and the text; supporting text inset 16, **2** below the field, 12 high, 16 before the counter | sides 12; supporting text inset 12, 4 below the field, 16 high |
+| Focused | **no indicator and no outline change**: the label moves to the top, the caret (`primary`) and the clear icon appear | indicator or outline `primary` |
+| Hovered | the filled container darkens with the state layer; an outlined field gets a fill | state layer |
+| Error | label, supporting text and the error icon `error`; outlined: the outline `error`; filled: a red-tinted container | indicator or outline, label and supporting text `error` |
+| Text | input `on-surface`; label, placeholder, supporting text and icons `on-surface-variant` | input `on-surface` body large; label `on-surface-variant` body large, focused `primary`; supporting `on-surface-variant` body small |
+| Icons | 24; images 24 high | 24, `on-surface-variant` |
 
-([anatomy](../sources/m3/components_text-fields.md#anatomy), [color](../sources/m3/components_text-fields.md#color), [baseline measurements, both columns](../sources/m3/components_text-fields.md#measurements-1); *tokens* `FilledTextFieldTokens`, `OutlinedTextFieldTokens`)
-
-Open: the expressive update says the shape is **fully round**, while its measurements table gives **16** corners; the page's text gives no height and no focused state without the indicator (its colour list ends with `primary`), and the Compose tokens are still baseline. Check the text fields specs page in a browser before building an expressive field ([M3 Expressive update](../sources/m3/components_text-fields.md#m3-expressive-update), [measurements](../sources/m3/components_text-fields.md#measurements-1)).
+([anatomy](../sources/m3/components_text-fields.md#anatomy), [color](../sources/m3/components_text-fields.md#color), [states](../sources/m3/components_text-fields.md#states), [measurements](../sources/m3/components_text-fields.md#measurements), [baseline measurements, both columns](../sources/m3/components_text-fields.md#measurements-1); *tokens* `FilledTextFieldTokens`, `OutlinedTextFieldTokens`). The expressive height, padding, corners and states are read from the specs pictures of content version `2026-12-17_12-20-16` (the measurements, colour and states diagrams), 2026-12-20; the page's text says only "fully round" and gives 16 corners in its table, and the Compose tokens are still baseline.
 
 - **Filled by default**; outlined **only when a filled field has too little contrast** with its background. **One variant per form, never mixed on a page** ([usage](../sources/m3/components_text-fields.md#usage)).
 - **Width**: full width only on **compact**; from medium up, flexible margins, containers, columns or panes, **never across the full width** of expanded and larger windows ([usage](../sources/m3/components_text-fields.md#usage), [large screen layouts](../sources/m3/components_text-fields.md#large-screen-layouts)).
@@ -42,7 +44,7 @@ Open: the expressive update says the shape is **fully round**, while its measure
 - **Icons**: an icon button (a date picker, a microphone), valid or error icons, a **clear** button (part of the field by default), voice input, a **dropdown arrow** for a nested menu, a **24-high image** (a card type). Buttons and the field both keep their minimum targets ([icons & images](../sources/m3/components_text-fields.md#icons--images)).
 - **Read-only** fields are marked read-only in their supporting text ([read-only fields](../sources/m3/components_text-fields.md#read-only-fields)).
 - **RTL**: input, icons and supporting text mirror; icon symbols reverse only as [right-to-left](../foundations/rtl.md) says ([RTL languages](../sources/m3/components_text-fields.md#rtl-languages)).
-- **Connected fields**: **three or fewer** related fields grouped with adjusted corners and less space (set per use, not built in). Each error sits under its own field, pushing the next one down, and is **one line**; when it could wrap, use standard fields ([connected text fields](../sources/m3/components_text-fields.md#connected-text-fields), [customizing text fields](../sources/m3/components_text-fields.md#customizing-text-fields)).
+- **Connected fields**: **three or fewer** related fields grouped with adjusted corners and less space (set per use, not built in): **2** apart, corners 16 on the group's outer corners and 4 on the inner ones (standard fields keep 16 all round, 20 apart; the specs picture). Each error sits under its own field, pushing the next one down, and is **one line**; when it could wrap, use standard fields ([connected text fields](../sources/m3/components_text-fields.md#connected-text-fields), [customizing text fields](../sources/m3/components_text-fields.md#customizing-text-fields)).
 - **Active state**: the caret and the clear icon appear and the label moves up ([interaction & style](../sources/m3/components_text-fields.md#interaction--style)).
 - **Contrast**: label and input text **4.5:1** against the background and container, icons **3:1** ([interaction & style](../sources/m3/components_text-fields.md#interaction--style)).
 - **Keyboard**: **Tab** lands on a leading icon button, if any, then the field; disabled fields are skipped ([keyboard navigation](../sources/m3/components_text-fields.md#keyboard-navigation)).
@@ -130,7 +132,7 @@ M3 Expressive keeps two chips, **filter** and **input**, with new corners and co
 
 Baseline chips: 32 high, corners 8 (people chips round), label large; sides 16 without an icon, 8 with one; 8 between elements; assist and filter leading icons `primary`, assist label `on-surface` (*tokens* `AssistChipTokens`, `FilterChipTokens`, `InputChipTokens`, `SuggestionChipTokens`; [baseline chips](../sources/m3/components_chips.md#baseline-chips)).
 
-Open: the page's table gives **4** for the side padding beside an icon in expressive chips, while `ChipsTokens` give 8 (`PaddingLeadingWithLeadingIcon`, `PaddingTrailing`); check the chips specs page in a browser before choosing ([measurements](../sources/m3/components_chips.md#measurements-1)).
+The page's baseline-vs-expressive table gives 4 for "padding with icon"; the specs pictures (content version `2026-12-17_12-20-16`, read 2026-12-20) show what the tokens say: **8** from the edge to an icon, **4** between the icon and the label ([measurements](../sources/m3/components_chips.md#measurements-1)).
 
 - **Buttons for primary choices** (starting or ending a task), **chips for secondary ones** (refining results, extra options) ([usage](../sources/m3/components_chips.md#usage)).
 - **Variants**: **filter** to narrow down results (an alternative to button groups or checkboxes over a list or search results); **input** for content the person entered (a contact in To) ([choosing a chip](../sources/m3/components_chips.md#choosing-a-chip)).
