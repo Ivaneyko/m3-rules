@@ -2,7 +2,7 @@
 
 > A fundamental UI design structure that provides a standard platform for assembling key components
 
-slug: scaffold  |  updated: 2026-07-17T05:27:27.930Z
+slug: scaffold  |  updated: 2026-07-17T05:27:18.520Z
 
 <!-- section: Overview -->
 

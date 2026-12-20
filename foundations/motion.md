@@ -1,6 +1,6 @@
 # Motion
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)).
+Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)).
 
 ## Two systems
 
@@ -59,7 +59,7 @@ The spring values themselves (damping, stiffness) are in [ExpressiveMotionTokens
 
 ([tokens → duration](../sources/m3/styles_motion_easing-and-duration.md#short-durations))
 
-- **Starting pairs**: emphasized 500ms on screen; emphasized decelerate 400ms entering; emphasized accelerate 200ms exiting; standard 300ms, standard decelerate 250ms, standard accelerate 200ms ([suggested easing and duration pairs](../sources/m3/styles_motion_easing-and-duration.md#suggested-easing-and-duration-pairs)).
+- **Starting pairs**: emphasized 500ms on screen; emphasized decelerate 400ms entering; emphasized accelerate 200ms exiting; standard 300ms, standard decelerate 250ms, standard accelerate 200ms ([suggested easing and duration pairs](../sources/m3/styles_motion_easing-and-duration.md#suggested-easing--duration-pairs)).
 - **Duration grows with the area** a transition covers ([transition size](../sources/m3/styles_motion_easing-and-duration.md#transition-size)).
 - **Exits are shorter than entrances**: leaving needs less attention than what comes next ([enter vs. exit transitions](../sources/m3/styles_motion_easing-and-duration.md#enter-vs-exit-transitions)).
 - Not so fast that it's jarring, not so slow that users wait ([duration](../sources/m3/styles_motion_easing-and-duration.md#duration)).

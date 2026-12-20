@@ -1,6 +1,6 @@
 # Menus
 
-slug: menus  |  updated: 2026-07-28T07:32:19.493Z
+slug: menus  |  updated: 2026-11-23T18:36:53.462Z
 
 <!-- section: Overview -->
 
@@ -440,13 +440,13 @@ In dense products, such as on desktop, menus can open instantly to reduce motion
 _footer: Desktop menus can open instantly_
 _altText: A menu for changing a font type opens instantly on a desktop UI._
 
-### Filtering
+### Searching and filtering
 
-A menu can include a text field to filter options. This pattern is also known as autocomplete. 
+A menu can be paired with a text field to help people choose the right option. This pattern is also known as a combo box or autocomplete.
 
-As someone types, the list of menu options filters to show relevant results. This helps people quickly find the right option from a long list. 
+As text is entered, the list highlights the nearest matching value, or filters to the items matching the input.
 
-Menu items ease into their new position as the menu is filtered.
+[More on this pattern at the W3C](https://www.w3.org/WAI/ARIA/apg/patterns/combobox/)
 
 _footer: As a person types in the text field, the menu options filter to match the input_
 _altText: An animation showing a text field being typed into. As text is added, the list of menu items below filters down to show only matching options._

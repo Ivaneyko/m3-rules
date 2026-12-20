@@ -6,8 +6,8 @@
 
 **The answer must**:
 - give every field a visible label that stays visible while typing ([forms → labels](../../patterns/forms.md#labels));
-- put an asterisk after the label of every required field and explain it once, at the start of the form or in supporting text ([forms → required fields](../../patterns/forms.md#required-fields));
-- use one text field variant, filled or outlined, for the whole form ([forms → fields](../../patterns/forms.md#fields));
+- identify the required fields: with most fields required, mark the optional date of birth "Optional" in its supporting text, or put an asterisk on each required field and explain it ([forms → required fields](../../patterns/forms.md#required-fields));
+- use filled text fields, one variant for the whole form ([forms → fields](../../patterns/forms.md#fields));
 - show errors at the field, in place of its supporting text, saying how to fix them, all at once on submit ([feedback placement → field errors](../../patterns/feedback-placement.md#field-errors));
 - add an error icon and give the error message the alert role ([same](../../patterns/feedback-placement.md#field-errors));
 - use modal input or the docked date picker for the date of birth, not the modal calendar picker ([inputs → date and time pickers](../../components/inputs.md#date-and-time-pickers));

@@ -2,7 +2,7 @@
 
 > Use typography to make content readable and beautiful
 
-slug: typography  |  updated: 2026-08-28T15:09:40.768Z
+slug: typography  |  updated: 2026-11-23T18:36:53.462Z
 
 <!-- section: Overview -->
 

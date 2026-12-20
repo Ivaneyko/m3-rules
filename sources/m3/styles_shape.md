@@ -2,7 +2,7 @@
 
 > The M3 shape system includes original shapes, a corner radius scale, and built-in shape morphing
 
-slug: shape  |  updated: 2026-07-17T05:28:54.725Z
+slug: shape  |  updated: 2026-07-17T05:28:47.757Z
 
 <!-- section: Overview & principles -->
 

@@ -2,7 +2,7 @@
 
 > Foundations inform the basis of any great user interface, from accessibility standards to essential patterns for layout and interaction.
 
-slug: foundations  |  updated: 2026-07-17T05:06:20.337Z
+slug: foundations  |  updated: 2026-07-17T05:05:15.470Z
 
 <!-- section: Tab 1 -->
 

@@ -2,7 +2,7 @@
 
 > Usability focuses on making products intuitive and easy to understand for everyone
 
-slug: usability  |  updated: 2026-07-17T05:36:34.121Z
+slug: usability  |  updated: 2026-07-17T05:36:26.485Z
 
 <!-- section: Overview -->
 

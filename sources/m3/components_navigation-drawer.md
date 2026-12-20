@@ -1,6 +1,6 @@
 # Navigation drawer
 
-slug: navigation-drawer  |  updated: 2026-07-30T05:22:52.002Z
+slug: navigation-drawer  |  updated: 2026-07-30T07:35:20.442Z
 
 <!-- section: Overview -->
 

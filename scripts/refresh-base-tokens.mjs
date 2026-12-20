@@ -19,7 +19,7 @@ const FILES = [
   'tokens/MotionTokens.kt',
   'tokens/StandardMotionTokens.kt',
   'tokens/ExpressiveMotionTokens.kt',
-  'tokens/StateTokens.kt',
+  'tokens/StateLayerTokens.kt',
   'tokens/ColorSchemeKeyTokens.kt'
 ];
 

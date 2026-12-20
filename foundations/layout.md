@@ -1,6 +1,6 @@
 # Layout
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
+Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
 
 ## Breakpoints
 

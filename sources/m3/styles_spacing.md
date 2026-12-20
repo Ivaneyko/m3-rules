@@ -2,7 +2,7 @@
 
 > Spacing is the distance around and between component and layout elements
 
-slug: spacing  |  updated: 2026-07-17T05:30:24.800Z
+slug: spacing  |  updated: 2026-07-17T05:30:14.238Z
 
 <!-- section: Overview -->
 

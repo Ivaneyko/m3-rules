@@ -2,7 +2,7 @@
 
 > The motion physics system makes a UI expressive and easy to use
 
-slug: motion-overview  |  updated: 2026-07-17T05:25:55.367Z
+slug: motion-overview  |  updated: 2026-07-17T05:24:35.674Z
 
 <!-- section: How it works -->
 

@@ -30,7 +30,7 @@
 **Task**: "Let customers filter products by colour and material."
 
 **The answer must**:
-- use filter chips named by what they include, with a check mark when selected ([inputs → chips](../../components/inputs.md#chips));
+- use filter chips named by what they include, selection shown by more than colour (the selected shape and colour, optionally a check mark) ([inputs → chips](../../components/inputs.md#chips));
 - place the filters outside the grid of cards, applying to all of them ([containment → cards](../../components/containment.md#cards)).
 
 **The answer must not**:

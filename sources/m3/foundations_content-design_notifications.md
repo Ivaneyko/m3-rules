@@ -2,7 +2,7 @@
 
 > Notifications help people see information they need or want at the right time
 
-slug: notifications  |  updated: 2026-07-17T05:27:27.225Z
+slug: notifications  |  updated: 2026-07-17T05:27:18.520Z
 
 <!-- section: Tab 1 -->
 

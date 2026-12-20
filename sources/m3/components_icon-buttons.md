@@ -1,6 +1,6 @@
 # Icon buttons
 
-slug: icon-buttons  |  updated: 2026-07-17T07:05:22.141Z
+slug: icon-buttons  |  updated: 2026-07-17T07:05:03.790Z
 
 <!-- section: Overview -->
 

@@ -2,7 +2,7 @@
 
 > Design tokens are the building blocks of all UI elements. The same tokens are used in designs, tools, and code.
 
-slug: design-tokens  |  updated: 2026-07-17T05:01:46.434Z
+slug: design-tokens  |  updated: 2026-07-17T05:00:37.465Z
 
 <!-- section: Overview -->
 

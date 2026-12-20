@@ -1,6 +1,6 @@
 # Badges
 
-slug: badges  |  updated: 2026-07-17T06:58:42.753Z
+slug: badges  |  updated: 2026-07-17T06:58:33.953Z
 
 <!-- section: Overview -->
 

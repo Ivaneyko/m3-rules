@@ -1,6 +1,6 @@
 # Actions: buttons, icon buttons, button groups, split button, FABs
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). Values from the Compose tokens are marked *tokens*; they're the same `md.comp.*` tokens the specs pages draw in pictures.
+Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). Values from the Compose tokens are marked *tokens*; they're the same `md.comp.*` tokens the specs pages draw in pictures.
 
 ## Buttons
 
@@ -8,13 +8,13 @@ Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 
 | Size | Height | Side padding | Icon | Icon–label gap | Outline (outlined) | Square corners | Pressed corners |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| XS | 32 | 16 | 20 | 8 | 1 | 12 | 8 |
+| XS | 32 | 12 | 20 | 4 | 1 | 12 | 8 |
 | S | 40 | 16 | 20 | 8 | 1 | 12 | 8 |
 | M | 56 | 24 | 24 | 8 | 1 | 16 | 12 |
 | L | 96 | 48 | 32 | 12 | 2 | 28 | 16 |
 | XL | 136 | 64 | 40 | 16 | 3 | 28 | 16 |
 
-Round buttons are fully rounded at every size; a toggle turns from round to square when selected ([corner sizes](../sources/m3/components_buttons.md#corner-sizes); *tokens* `Button{XSmall…XLarge}Tokens` in [component-tokens](../sources/tokens/component-tokens.md#buttonsmalltokens)).
+Round buttons are fully rounded at every size; a selected round toggle takes the square corners, a selected square one turns fully round. Labels: label large (XS, S), title medium (M), headline small (L), headline large (XL) ([corner sizes](../sources/m3/components_buttons.md#corner-sizes), [when selected](../sources/m3/components_buttons.md#when-selected); *tokens* `Button{XSmall…XLarge}Tokens` in [component-tokens](../sources/tokens/component-tokens.md#buttonsmalltokens)).
 
 | Style | Container | Label and icon | Selected toggle | Elevation (rest / hover) |
 | --- | --- | --- | --- | --- |
@@ -22,9 +22,9 @@ Round buttons are fully rounded at every size; a toggle turns from round to squa
 | Tonal | `secondary-container` | `on-secondary-container` | selected `secondary` with `on-secondary` | 0 / 1 |
 | Outlined | none, `outline-variant` outline | `on-surface-variant` | selected `inverse-surface` with `inverse-on-surface` | 0 |
 | Elevated | `surface-container-low` | `primary` | selected `primary` with `on-primary` | 1 / 2 |
-| Text | none (shows only on interaction) | `primary` (the page); the Compose tokens give `on-surface-variant` | no toggle: toggle buttons don't use the text style | 0 |
+| Text | none (shows only on interaction) | `primary` | no toggle: toggle buttons don't use the text style | 0 |
 
-(*tokens* `FilledButtonTokens`, `TonalButtonTokens`, `OutlinedButtonTokens`, `ElevatedButtonTokens`, `TextButtonTokens` in [component-tokens](../sources/tokens/component-tokens.md#filledbuttontokens); the page's colour table in [buttons → color](../sources/m3/components_buttons.md#color), which also allows other roles when container and text keep 3:1). Disabled: container `on-surface` at 10%, label and icon at 38% ([foundations → states](../foundations/states.md#disabled)).
+(*tokens* `FilledButtonTokens`, `FilledTonalButtonTokens`, `OutlinedButtonTokens`, `ElevatedButtonTokens`, `TextButtonTokens` in [component-tokens](../sources/tokens/component-tokens.md#filledbuttontokens); the page's colour table in [buttons → color](../sources/m3/components_buttons.md#color), which also allows other roles when container and text keep 3:1). Disabled: container `on-surface` at 10%, label and icon at 38% ([foundations → states](../foundations/states.md#disabled)).
 
 **Guidelines** ([buttons → guidelines](../sources/m3/components_buttons.md#usage)):
 
@@ -38,6 +38,8 @@ Round buttons are fully rounded at every size; a toggle turns from round to squa
 - In dialogs, text buttons align to the **trailing edge** ([text style](../sources/m3/components_buttons.md#text-style)).
 - **Toggle buttons** are for binary choices (Save, Favorite): outlined icon when off, filled when on (or a heavier weight); the label length stays about the same in both states ([toggle buttons](../sources/m3/components_buttons.md#toggle-buttons)).
 - Icon and label stay grouped and centred as the button widens ([resizing](../sources/m3/components_buttons.md#resizing)).
+- **Across window sizes** buttons may move (end-aligned under the content on compact, start-aligned beside it on large), but **keep the same order** for screen readers and the keyboard ([resizing](../sources/m3/components_buttons.md#resizing), [presentation](../sources/m3/components_buttons.md#presentation)).
+- **Rapid clicks** (next track): on the web a modified motion curve keeps overlapping animations smooth ([rapid clicks](../sources/m3/components_buttons.md#rapid-clicks)).
 
 **Accessibility** ([buttons → accessibility](../sources/m3/components_buttons.md#use-cases)): **3:1** against the background, measured on the container (elevated, filled, tonal) or on the label (outlined, text); XS and S keep a **48×48** target; **Tab** reaches it, **Space or Enter** activates it; the accessibility label matches the visible label, with context only when needed ([interaction & style](../sources/m3/components_buttons.md#interaction--style), [keyboard navigation](../sources/m3/components_buttons.md#keyboard-navigation), [labeling elements](../sources/m3/components_buttons.md#labeling-elements), [target areas](../sources/m3/components_buttons.md#target-areas)).
 
@@ -53,7 +55,7 @@ Round buttons are fully rounded at every size; a toggle turns from round to squa
 | L | 96 | 32 | 16 / 32 / 48 | 28 | 16 | 28 | 2 |
 | XL | 136 | 40 | 32 / 48 / 72 | 28 | 16 | 28 | 3 |
 
-(*tokens* `{XSmall…XLarge}IconButtonTokens`: a selected round button turns square at the "selected round" step, a selected square one turns fully round; L lists its default padding as `Uniform`)
+(*tokens* `IconButton{XSmall…XLarge}Tokens`: a selected round button turns square at the "selected round" step, a selected square one turns fully round)
 
 | Style | Container | Icon | Selected toggle | Unselected toggle |
 | --- | --- | --- | --- | --- |
@@ -62,7 +64,7 @@ Round buttons are fully rounded at every size; a toggle turns from round to squa
 | Outlined | none, `outline-variant` outline | `on-surface-variant` | `inverse-surface` / `inverse-on-surface` | outline, `on-surface-variant` |
 | Standard | none | `on-surface-variant` | icon `primary` | icon `on-surface-variant` |
 
-(*tokens* `FilledIconButtonTokens`, `FilledTonalIconButtonTokens`, `OutlinedIconButtonTokens`, `IconButtonTokens`)
+(*tokens* `FilledIconButtonTokens`, `FilledTonalIconButtonTokens`, `OutlinedIconButtonTokens`, `StandardIconButtonTokens`)
 
 **Guidelines** ([icon buttons → guidelines](../sources/m3/components_icon-buttons.md#usage)):
 
@@ -72,16 +74,20 @@ Round buttons are fully rounded at every size; a toggle turns from round to squa
 - **Icons**: default icon buttons use filled icons; toggles use an outlined icon off and filled on. Without a filled version, a selected icon becomes **semibold** (or bold), so selection never shows by colour alone ([icon](../sources/m3/components_icon-buttons.md#icon), [icon accessibility requirements](../sources/m3/components_icon-buttons.md#icon-accessibility-requirements)).
 - Use only a few at once, for common, clear actions; many go in a toolbar or button group ([placement](../sources/m3/components_icon-buttons.md#placement)).
 - **On hover an icon button shows a tooltip** describing the action, not the icon's name ([behavior → hover](../sources/m3/components_icon-buttons.md#hover)).
+- **No toggle icon button for an action without a selected state** (an overflow menu) ([selection](../sources/m3/components_icon-buttons.md#selection)).
+- **Targets at least 48**, also inside another component; the icon **3:1** against its background; **no density by default**, only as an option whose own controls stay 48 × 48 ([target sizes](../sources/m3/components_icon-buttons.md#target-sizes), [layout & density](../sources/m3/components_icon-buttons.md#layout--density), [interaction & style](../sources/m3/components_icon-buttons.md#interaction--style)).
 - **Accessible name**: the action it performs (Add to favorites, Send message). **Tab** reaches an enabled icon button, **Space** or **Enter** activates it ([labeling elements](../sources/m3/components_icon-buttons.md#labeling-elements), [keyboard navigation](../sources/m3/components_icon-buttons.md#keyboard-navigation)).
 
 ## Button groups
 
-- **Standard group**: related buttons that react to each other; pressing one changes its width and shape, and the neighbours move. Same size and shape for all, except for hero moments or a selected button. Buttons in it are **12dp apart** (S, *tokens* `ButtonGroupSmallTokens`); the group hugs its buttons ([button groups → usage](../sources/m3/components_button-groups.md#usage), [container](../sources/m3/components_button-groups.md#container)).
+- **Standard group**: related buttons that react to each other; pressing one changes its width and shape, and the neighbours move. Same size and shape for all, except for hero moments or a selected button. Buttons in it are **XS 18, S 12, M–XL 8 apart**, keeping 48 targets (*tokens* `StandardButtonGroupSmallTokens`; [measurements](../sources/m3/components_button-groups.md#standard-button-group-1)); the group hugs its buttons ([button groups → usage](../sources/m3/components_button-groups.md#usage), [container](../sources/m3/components_button-groups.md#container)).
 - **Connected group**: selecting options, switching views or sorting. **Replaces the segmented button.** Only for **toggle buttons** in single- or multi-select; never when none can be toggled; **never mixed colour styles** ([usage](../sources/m3/components_button-groups.md#usage), [color](../sources/m3/components_button-groups.md#color)).
-  - Buttons **2dp apart** at every size, outer corners full; inner corners **XS 4, S 8, M 8, L 16, XL 20**; at S **4 while pressed**; a selected button's inner corners **50%** (round) (*tokens* `ConnectedButtonGroupSmallTokens`; [shape](../sources/m3/components_button-groups.md#connected-button-group)).
+  - Buttons **2dp apart** at every size; a round group's outer corners are full, a square group's are XS 4, S 8, M 8, L 16, XL 20; inner corners **XS 4, S 8, M 8, L 16, XL 20**; at S **4 while pressed**; a selected button's inner corners **50%** (round) (*tokens* `ConnectedButtonGroupSmallTokens`; [shape](../sources/m3/components_button-groups.md#connected-button-group)).
   - XS and S groups keep **48dp** targets and a **48dp** minimum button width ([minimum widths](../sources/m3/components_button-groups.md#minimum-widths)).
   - **Spans the width** of its page or surface, with a maximum width on large windows ([container](../sources/m3/components_button-groups.md#container)).
-- Both: **one line, never wrapped**; trailing buttons may collapse into an overflow menu at the end on small windows; the main action stays the most prominent at every breakpoint; don't stretch icon buttons beyond "wide" ([adaptive design](../sources/m3/components_button-groups.md#resizing), [presentation](../sources/m3/components_button-groups.md#presentation)).
+- **Colour**: the groups have none of their own; buttons use the filled, tonal, outlined or elevated styles. **Avoid standard icon buttons and text buttons** in a group (no container) ([anatomy → color](../sources/m3/components_button-groups.md#color)).
+- **Selection**: single-select, multi-select or selection-required ([configurations](../sources/m3/components_button-groups.md#configurations)).
+- Both: **one line, never wrapped**; several groups may be stacked, but they don't interact vertically. Widths are **fixed** per breakpoint or **flexible**; smaller, narrower buttons on compact, larger ones on large windows. Trailing buttons may collapse into an overflow menu at the end on small windows; the main action stays the most prominent at every breakpoint; don't stretch icon buttons beyond "wide" ([adaptive design](../sources/m3/components_button-groups.md#resizing), [presentation](../sources/m3/components_button-groups.md#presentation)).
 - **States**: an unselected button shows enabled, disabled, hovered, focused and pressed; a connected group's selected button shows enabled, hovered, focused and pressed. **Neither group has an error state** ([states](../sources/m3/components_button-groups.md#states)).
 - **Labels**: each button's label follows the buttons' label rule above: one line, **never wrapped or truncated** ([labeling elements](../sources/m3/components_button-groups.md#labeling-elements), [buttons → label text](../sources/m3/components_buttons.md#label-text)).
 - **Keyboard and names**: the group's container takes no focus and needs no label. **Tab** reaches the group, landing on its first button; **arrow keys** move between its buttons; **Space** or **Enter** activates. Each button is named like any button or icon button ([initial focus](../sources/m3/components_button-groups.md#initial-focus), [keyboard navigation](../sources/m3/components_button-groups.md#keyboard-navigation), [labeling elements](../sources/m3/components_button-groups.md#labeling-elements)).
@@ -90,7 +96,7 @@ Open: the sources don't say what a connected group does when its labels don't fi
 
 ## Split button
 
-A main action plus a menu of related ones ([split button → usage](../sources/m3/components_split-button.md#usage)).
+A main action plus a menu of related ones, in the button sizes XS–XL and the **elevated, filled, tonal or outlined** styles; **its colour doesn't change when selected**, only a state layer shows ([split button → usage](../sources/m3/components_split-button.md#usage), [configurations](../sources/m3/components_split-button.md#configurations), [color](../sources/m3/components_split-button.md#color)).
 
 | Size | Height | Leading button padding (start / end) | Trailing button padding | Trailing icon | Inner corners (rest / pressed) |
 | --- | --- | --- | --- | --- | --- |
@@ -100,7 +106,9 @@ A main action plus a menu of related ones ([split button → usage](../sources/m
 | L | 96 | 48 / 48 | 29 | 38 | 8 / 20 |
 | XL | 136 | 64 / 64 | 43 | 50 | 12 / 20 |
 
-The two parts are **2dp apart**, outer corners full; the trailing button's inner corners turn **50%** when open (*tokens* `SplitButton{XSmall…XLarge}Tokens`).
+The two parts are **2dp apart**, outer corners full; the trailing button's inner corners turn **50%** when open, and its icon sits optically off-centre when closed (XS and S −1, M −2, L −3, XL −6), centred when open (*tokens* `SplitButton{XSmall…XLarge}Tokens`; [measurements](../sources/m3/components_split-button.md#measurements)).
+
+- **Size by emphasis**: larger in large windows or for a hero moment; it may differ in size from the buttons beside it. It usually opens a menu; another component (a card) is allowed, an oddly modified menu isn't. Mirrored in RTL ([usage](../sources/m3/components_split-button.md#usage), [anatomy](../sources/m3/components_split-button.md#anatomy)).
 
 - The leading button: **1–2 words** and an icon. The trailing button always shows the **expand/collapse icon**, which **rotates 180°** inwards when the menu opens (standard motion scheme, not expressive) ([anatomy](../sources/m3/components_split-button.md#anatomy), [behavior](../sources/m3/components_split-button.md#behavior)).
 - The menu opens **4dp** from the button, aligned with the trailing button where possible, otherwise with one of the button's sides ([menu placement](../sources/m3/components_split-button.md#menu-placement)).
@@ -114,14 +122,16 @@ The two parts are **2dp apart**, outer corners full; the trailing button's inner
 | --- | --- | --- | --- |
 | FAB | 56 | 24 | 16 |
 | Medium FAB | 80 | 28 | 20 |
-| Large FAB | 96 | 32 | 28 |
+| Large FAB | 96 | 36 | 28 |
 
 (*tokens* `FabBaselineTokens`, `FabMediumTokens`, `FabLargeTokens`; the small FAB in `FabSmallTokens` is 40 with 12 corners)
 
-- **Colour**: tonal `primary-container` / `on-primary-container` or `secondary-container` / `on-secondary-container` (and tertiary), or the solid accent colours; **elevation 3**, 4 on hover; **0 when in a navigation rail** (*tokens* `FabPrimaryContainerTokens`, `FabSecondaryContainerTokens`; [M3 Expressive update](../sources/m3/components_floating-action-button.md#m3-expressive-update); [foundations → elevation](../foundations/elevation.md#levels)).
+- **Colour**: tonal `primary-container` / `on-primary-container` or `secondary-container` / `on-secondary-container` (and tertiary), or the solid accent colours (`primary` / `on-primary` and the others); **elevation 3**, 4 on hover; **0 when in a navigation rail** (*tokens* `FabPrimaryContainerTokens`, `FabSecondaryContainerTokens`, `Fab{Primary,Secondary,Tertiary}Tokens`; [M3 Expressive update](../sources/m3/components_floating-action-button.md#m3-expressive-update); [foundations → elevation](../foundations/elevation.md#levels)).
 - **For the screen's most important, constructive action** (create, favourite, share, start); **never** a minor, destructive, overflow or unclear action, or a control that belongs in a toolbar ([actions](../sources/m3/components_floating-action-button.md#actions)).
 - **At most one per screen**, and not on every screen ([usage](../sources/m3/components_floating-action-button.md#usage)). Never on a card or another component of its own ([adaptive design](../sources/m3/components_floating-action-button.md#adaptive-design)).
-- **Placement**: lower right on compact and medium; on expanded, upper left, as in the navigation rail ([adaptive design](../sources/m3/components_floating-action-button.md#adaptive-design)).
+- **Placement**: lower right on compact and medium; on expanded, upper left, as in the navigation rail. It may be aligned left, centre or right, above the navigation bar or nested in it, in front of all content ([adaptive design](../sources/m3/components_floating-action-button.md#adaptive-design), [usage](../sources/m3/components_floating-action-button.md#usage)).
+- **Surface FABs are no longer recommended.** With a non-default colour, the state layer takes the icon's colour. The icon has **3:1** against the container, and the container stands out from the surface ([M3 Expressive update](../sources/m3/components_floating-action-button.md#m3-expressive-update), [states](../sources/m3/components_floating-action-button.md#states), [interaction & style](../sources/m3/components_floating-action-button.md#interaction--style), [container](../sources/m3/components_floating-action-button.md#container)).
+- **Never disabled**: an unavailable action has no FAB ([interaction & style](../sources/m3/components_floating-action-button.md#interaction--style)).
 - **Size by context**: the **FAB (56)** is best in compact windows where other actions may be on screen; the **medium FAB** for most other cases, in compact and medium windows; the **large FAB** on tablets and larger ([usage](../sources/m3/components_floating-action-button.md#usage), [adaptive design](../sources/m3/components_floating-action-button.md#adaptive-design)).
 - **Motion**: it **stays in place on scroll**; it appears by expanding from its centre; on a layout change it disappears and reappears, **only if relevant**, in the same place if possible; switching **tabs** hides it briefly and brings it back as the new content settles, never animated with the content. It may expand into a surface (container transform) or a FAB menu ([appearing](../sources/m3/components_floating-action-button.md#appearing), [scrolling](../sources/m3/components_floating-action-button.md#scrolling), [moving across tabs](../sources/m3/components_floating-action-button.md#moving-across-tabs), [expanding](../sources/m3/components_floating-action-button.md#expanding)).
 - **Accessibility**: named by its action (Compose a new message); **early in the focus order** (on mobile, after the app bar and navigation bar, before the content); a tooltip on focus on the web; **Tab** reaches it, **Space** or **Enter** activates. It may cover part of another element but **never hides a focus indicator** ([labeling elements](../sources/m3/components_floating-action-button.md#labeling-elements), [focus](../sources/m3/components_floating-action-button.md#focus), [keyboard navigation](../sources/m3/components_floating-action-button.md#keyboard-navigation), [layout & position](../sources/m3/components_floating-action-button.md#layout--position)).
@@ -132,10 +142,16 @@ The two parts are **2dp apart**, outer corners full; the trailing button's inner
 | Size | Height | Side padding | Icon | Icon–label gap | Corners |
 | --- | --- | --- | --- | --- | --- |
 | Small | 56 | 16 | 24 | 8 | 16 |
-| Medium | 80 | 26 | 28 | 16 | 20 |
-| Large | 96 | 28 | 32 | 20 | 28 |
+| Medium | 80 | 26 | 28 | 12 | 20 |
+| Large | 96 | 28 | 36 | 16 | 28 |
 
-(*tokens* `ExtendedFab{Small,Medium,Large}Tokens`; colour `primary-container` / `on-primary-container`, elevation 3, 4 on hover, in `ExtendedFabPrimaryTokens`.) The baseline and surface extended FABs are no longer recommended ([extended FAB → M3 Expressive update](../sources/m3/components_extended-fab.md#m3-expressive-update)).
+Margins **16** ([extended FAB → measurements](../sources/m3/components_extended-fab.md#measurements)). (*tokens* `ExtendedFab{Small,Medium,Large}Tokens`; labels label large, title large, headline small. Colour: `primary-container` / `on-primary-container` by default, or the secondary and tertiary containers, or `primary` / `on-primary` and the other solid accents; elevation 3, 4 on hover; *tokens* `ExtendedFabPrimaryContainerTokens`, `ExtendedFabSecondaryContainerTokens`, `ExtendedFabPrimaryTokens`; [extended FAB → color](../sources/m3/components_extended-fab.md#color).) The baseline and surface extended FABs are no longer recommended; the small one replaces the baseline ([extended FAB → M3 Expressive update](../sources/m3/components_extended-fab.md#m3-expressive-update)).
+
+Open: the page says the small extended FAB's type changed from label large to **title medium**, while `ExtendedFabSmallTokens` give label large ([baseline variants](../sources/m3/components_extended-fab.md#baseline-variants)).
+
+- **Size**: the large one can suit a compact window with one prominent action; medium or large in larger windows ([choosing a size](../sources/m3/components_extended-fab.md#choosing-a-size)).
+- **Position**: on compact and medium at the bottom, centred or at the trailing edge; from expanded up at the **bottom right in both LTR and RTL**, or in the navigation rail. Its elements mirror in RTL ([breakpoints](../sources/m3/components_extended-fab.md#breakpoints), [right-to-left languages](../sources/m3/components_extended-fab.md#right-to-left-languages)).
+- **Motion**: it expands onto the screen (enter and exit) and can expand into any surface (container transform) ([appearing](../sources/m3/components_extended-fab.md#appearing), [expanding](../sources/m3/components_extended-fab.md#expanding)).
 
 - For **long scrolling views** that need the action always available (checkout), or when a label explains the action better than an icon ([usage](../sources/m3/components_extended-fab.md#usage)).
 - **One per screen**; never one option among several actions (use filled buttons) ([additional emphasis](../sources/m3/components_extended-fab.md#additional-emphasis)).
@@ -155,7 +171,5 @@ Replaces the speed dial and stacked small FABs ([FAB menu → M3 Expressive upda
 - The colour set (primary, secondary, tertiary) matches the FAB's ([color sets](../sources/m3/components_fab-menu.md#color-sets)).
 - The FAB turns into the **close button**; items enter with the enter-and-exit transition from the FAB's top trailing corner ([appearing](../sources/m3/components_fab-menu.md#appearing)).
 - **Focus** stays on the close button when it opens, then runs from the top item to the bottom; **Tab** moves on, **Space** or **Enter** activates. **On the web** follow the FAB and [menu](inputs.md#menus) rules, with the FAB named after the menu it opens. It never hides a focus indicator. On short windows the items scroll behind the close button ([initial focus](../sources/m3/components_fab-menu.md#initial-focus), [keyboard navigation](../sources/m3/components_fab-menu.md#keyboard-navigation), [web](../sources/m3/components_fab-menu.md#web), [appearing](../sources/m3/components_fab-menu.md#appearing), [scrolling](../sources/m3/components_fab-menu.md#scrolling)).
-- Margins **16dp**, **24dp** on large and extra-large windows. **On the web it is a menu component** ([adaptive layout](../sources/m3/components_fab-menu.md#adaptive-layout)).
-- Sizes (*tokens* `FabMenuBaselineTokens`): close button 56, fully round, icon 20; items 56 high, 24 side padding, icon 24, 8 icon–label gap, **4 between items**, fully round.
-
-Open: the tokens give FAB menu items elevation level 3, while the elevation page lists "FAB menu (list items)" at level 0 ([elevation → component elevation](../sources/m3/styles_elevation.md#component-elevation)).
+- Margins **16dp**, **24dp** on large and extra-large windows; it stays anchored to the same corner at every size, with a FAB size suited to the window. **On the web it is a menu component**, opening **4** from the FAB with the baseline menu's states and specs ([adaptive layout](../sources/m3/components_fab-menu.md#adaptive-layout), [measurements](../sources/m3/components_fab-menu.md#measurements)).
+- Sizes (*tokens* `FabMenuBaselineTokens`): close button 56, fully round, icon 20, elevation 3, 8 from the items; items 56 high, 24 side padding, icon 24, title medium, 8 icon–label gap, **4 between items**, fully round, elevation 0 (as the [elevation page](../sources/m3/styles_elevation.md#component-elevation) lists them).

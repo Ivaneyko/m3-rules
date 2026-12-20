@@ -2,7 +2,7 @@
 
 > Resources and guidance for immersive extended reality (XR) devices
 
-slug: xr-design  |  updated: 2026-07-17T07:32:25.090Z
+slug: xr-design  |  updated: 2026-07-17T07:32:19.166Z
 
 <!-- section: Overview -->
 

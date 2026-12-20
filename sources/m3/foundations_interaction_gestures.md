@@ -2,7 +2,7 @@
 
 > Gestures are all the ways people interact with UI elements using touch
 
-slug: gestures  |  updated: 2026-07-17T05:06:24.826Z
+slug: gestures  |  updated: 2026-07-17T05:05:15.470Z
 
 <!-- section: Tab 1 -->
 

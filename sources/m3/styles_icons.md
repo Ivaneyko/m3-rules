@@ -2,7 +2,7 @@
 
 > Icons are small symbols to easily identify actions and categories
 
-slug: icons  |  updated: 2026-07-17T05:07:23.551Z
+slug: icons  |  updated: 2026-07-17T05:07:13.788Z
 
 <!-- section: Overview -->
 

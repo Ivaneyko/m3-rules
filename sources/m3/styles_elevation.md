@@ -2,7 +2,7 @@
 
 > Elevation is the distance between two surfaces on the z-axis
 
-slug: elevation  |  updated: 2026-07-17T05:03:59.318Z
+slug: elevation  |  updated: 2026-12-01T21:06:02.547Z
 
 <!-- section: Overview -->
 
@@ -29,7 +29,6 @@ Status
 Design
  |
 [Design Kit (Figma)](https://www.figma.com/community/file/1035203688168086460)
-
  |
 Available
  |
@@ -37,25 +36,21 @@ Available
 Implementation
  |
 [Flutter](https://api.flutter.dev/flutter/material/ElevationOverlay-class.html)
-
  |
 Available
  |
- |
+
 [Jetpack Compose](https://developer.android.com/develop/ui/compose/designsystems/material3?_gl=1*zh4ff1*_up*MQ..*_ga*MTQ4NTEwOTIzLjE3NDA0MDY2Njk.*_ga_6HH9YJMN9M*MTc0MDQwNjY2OC4xLjAuMTc0MDQwNjY2OC4wLjAuNjU3NTAyNDY.#elevation)
-
  |
 Available
  |
- |
+
 [MDC - Android](https://github.com/material-components/material-components-android/blob/d56070586102b66486f7f8697de077c3d7689922/docs/theming/Color.md#using-surface-colors)
-
  |
 Available
  |
- |
-[MWC - Web](https://github.com/material-components/material-web/blob/919fe12badcfee4dcd72c390c0869dd8f996b51c/docs/components/elevation.md)
 
+[MWC - Web](https://github.com/material-components/material-web/blob/919fe12badcfee4dcd72c390c0869dd8f996b51c/docs/components/elevation.md)
  |
 Available
  |
@@ -72,7 +67,7 @@ _altText: Diagram of 2 concentric squares. The inner square is at 12dp and has a
 _footer: M3: Using color instead of shadows to communicate elevation_
 _altText: Diagram of 2 concentric squares without shadows. Instead, the inner square is at level and tonally darker than the outer square, which is at level 2._
 
-## All surfaces and components have elevation values
+## All surfaces & components have elevation values
 
 Surfaces at different elevations do the following:
 
@@ -122,11 +117,11 @@ To successfully depict elevation, a surface must show:
 - Distance from other surfaces
 
 _footer: - Two overlapping surfaces with distinct tonal values - Two overlapping surfaces with the same tonal values separated via shadow - Two overlapping surfaces with the same tonal values separated via scrim_
-_altText: 3 images. The first shows a violet square overlapping a white square. The second shows 2 overlapping squares with the same color, but with shadows beneath the top square. The third shows a violet square overlapping a dark gray square._
+_altText: 3 images. The first shows a  violet square overlapping a white square. The second shows 2 overlapping squares with the same color, but with shadows beneath the top square. The third shows a violet square overlapping a dark gray square._
 
 ### Tonal difference
 
-Tonal difference between surfaces helps to express the tactile quality of Material surfaces. They show where one surface ends and another begins by separating different parts of a UI into identifiable components. For example, the edges of an app bar show that it's separate from a grid list, communicating to the user that the grid list scrolls independently of the app bar.
+Tonal difference between surfaces helps to express the tactile quality of Material surfaces. It shows where one surface ends and another begins by separating different parts of a UI into identifiable components. For example, the edges of an app bar show that it's separate from a list, communicating to a person that the list scrolls independently of the app bar.
 
 By default, Material 3's surfaces use tonal difference to indicate separation. Other methods can be used to indicate edges, such as:
 
@@ -174,14 +169,14 @@ When it comes to applying shadows, less is more. The fewer levels in your UI, th
 
 ### When to use visible shadows
 
-#### **Protect elements**
+#### Protect elements
 
 When a background is patterned or visually busy, the hairline style might not provide sufficient protection. In these cases, use elevation to separate and emphasize elements such as cards, chips, or buttons.
 
 _footer: Interactive elements are emphasized with elevation_
 _altText: Buttons with shadows separating them from a background image._
 
-#### **Encourage interaction**
+#### Encourage interaction
 
 Elements can temporarily lift on focus, selection, or another kind of interaction, like swipe. A raised element can also lower when a higher element appears.
 
@@ -205,18 +200,18 @@ Elevation levels can be implemented with tokens. Surface tint color is deprecate
 
 ## Component elevation
 
-Most components have a default elevation. Component elevation is only used to determine where the component sits in relation to other components, including when hovered or focused (which usually raises elevation by one level). Elevation has no shadow or value of its own by default.
+Most components have a default elevation. Component elevation is only used to determine where the component sits in relation to other components, including when hovered or focused, which usually raises elevation by one level. Elevation has no shadow or value of its own by default.
 
 Resting level
  |
 Component
  |
-DP Height
+dp height
  |
 
 5
  |
-(not assigned as resting level) 
+(not assigned as resting level)
  |
 12dp
  |

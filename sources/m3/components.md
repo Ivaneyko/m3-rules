@@ -2,7 +2,7 @@
 
 > Components are interactive building blocks for creating a user interface. They can be organized into categories based on their purpose: Action, containment, communication, navigation, selection, and text input.
 
-slug: components  |  updated: 2026-11-17T00:48:39.995Z
+slug: components  |  updated: 2026-11-17T00:43:22.935Z
 
 <!-- section: Tab 1 -->
 

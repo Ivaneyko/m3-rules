@@ -2,7 +2,7 @@
 
 > Ensure text is helpful, clear, and resilient to change
 
-slug: writing-and-text  |  updated: 2026-07-17T05:36:35.129Z
+slug: writing-and-text  |  updated: 2026-07-17T05:36:26.485Z
 
 <!-- section: Best practices -->
 

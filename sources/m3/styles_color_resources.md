@@ -2,7 +2,7 @@
 
 > Use color tools and tutorials to quickly create and apply color palettes
 
-slug: color-resources  |  updated: 2026-07-17T04:58:29.062Z
+slug: color-resources  |  updated: 2026-07-17T04:58:21.083Z
 
 <!-- section: Tab 1 -->
 

@@ -1,6 +1,6 @@
 # Choosing a component for a task
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). This file picks the component; the component file then gives its values and rules. Where a message goes (field error, snackbar, dialog) is in [feedback placement](feedback-placement.md).
+Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). This file picks the component; the component file then gives its values and rules. Where a message goes (field error, snackbar, dialog) is in [feedback placement](feedback-placement.md).
 
 ## Actions, by emphasis
 
@@ -20,7 +20,7 @@ Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). This file picks t
 
 - **One high-emphasis button per screen**, for the primary action; the layout makes every other button visibly less important ([hierarchy](../sources/m3/components_all-buttons.md#hierarchy)).
 - **Pairs step down one level**: filled next to text or outlined, outlined next to text. A single important action is a filled button on its own. **Side by side, not stacked**, when there's room ([placement](../sources/m3/components_all-buttons.md#placement)).
-- **Chips aren't buttons**: a button is a persistent step forward (no more than three together); chips are dynamic options in a set ([chips → chips aren't buttons](../sources/m3/components_chips.md#chips-arent-buttons); [inputs → chips](../components/inputs.md#chips)).
+- **Buttons for primary choices, chips for secondary ones**: a button starts or ends a task; chips refine results or offer extra options. **A single action is an XS button, not an assist or suggestion chip** ([chips → usage](../sources/m3/components_chips.md#usage), [chips vs. buttons in expressive](../sources/m3/components_chips.md#chips-vs-buttons-in-expressive); [inputs → chips](../components/inputs.md#chips)).
 - **A link inside body text is a link**, not a text button ([buttons → text style](../sources/m3/components_buttons.md#text-style)).
 - **Page actions in the bar at the top**: an app bar holds one action, two at most; more actions go in a **toolbar** ([app bars → usage](../sources/m3/components_app-bars.md#usage); [navigation → app bars](../components/navigation.md#app-bars)).
 
@@ -28,7 +28,7 @@ Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). This file picks t
 
 The table is in [inputs → choosing a selection control](../components/inputs.md#choosing-a-selection-control): checkboxes for several options, radio buttons for one of five or fewer, a menu for one where space matters, a switch for a standalone setting that applies at once, a connected button group for two opposing options, filter chips to filter a collection.
 
-- **Chip variants**: **assist** for a smart or automated action (Add to calendar), **filter** to filter a collection, **input** for a piece of information the user entered (a recipient), **suggestion** for a generated suggestion (a reply) ([chips → variants](../sources/m3/components_chips.md#variants)).
+- **Chip variants**: **filter** to narrow down results, **input** for content the person entered (a recipient). Assist and suggestion chips are baseline only; M3 Expressive replaces them with XS buttons ([chips → choosing a chip](../sources/m3/components_chips.md#choosing-a-chip), [variants](../sources/m3/components_chips.md#variants)).
 - **Dates**: a modal date picker swipes months, so **a distant date such as a date of birth uses modal input or the docked picker** ([inputs → date and time pickers](../components/inputs.md#date-and-time-pickers)).
 
 ## Navigation

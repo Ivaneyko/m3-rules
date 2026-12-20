@@ -2,7 +2,7 @@
 
 > Layout is the visual and strategic arrangement of elements on a screen
 
-slug: layout-overview  |  updated: 2026-08-18T21:59:38.343Z
+slug: layout-overview  |  updated: 2026-08-18T21:59:31.203Z
 
 <!-- section: Overview -->
 

@@ -2,7 +2,7 @@
 
 > Effective alt text describes the meaning and context of images for screen reader users
 
-slug: alt-text  |  updated: 2026-07-17T04:53:47.324Z
+slug: alt-text  |  updated: 2026-07-17T04:53:39.998Z
 
 <!-- section: Tab 1 -->
 

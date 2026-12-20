@@ -2,12 +2,16 @@
 
 > Read the latest and greatest about Material Design
 
-slug: blog  |  updated: 2026-11-18T15:37:09.276Z
+slug: blog  |  updated: 2026-12-17T11:01:33.768Z
 
 <!-- section: Tab 1 -->
 
 ## Featured
 
+_footer: Create expressive, adaptive UIs for any screen with Material's latest updates_
+_altText: Dec 17, 2026_
+_link: https://m3.material.io/blog/2026-wrapped_
+
 _footer: Build production-ready UIs with expressive components, theming, and improved accessibility_
 _altText: Nov 18, 2026_
 _link: https://m3.material.io/blog/compose-material-3-is-stable_
@@ -15,26 +19,26 @@ _link: https://m3.material.io/blog/compose-material-3-is-stable_
 _footer: Use AI tools to visualize your design explorations in real time_
 _altText: Nov 16, 2026_
 _link: https://m3.material.io/blog/enhance-your-component-designs-with-parametric-prototyping_
-
-_footer: Material’s latest updates make it easier to create expressive, adaptive products_
-_altText: May 19, 2026_
-_link: https://m3.material.io/blog/whats-new-at-io26_
 
 _footer: Material’s latest evolution helps you make products even more engaging and easier to use_
 _altText: May 13, 2025_
 _link: https://m3.material.io/blog/building-with-m3-expressive_
 
-## Read more on Google Design
+## Inside Google Design
 
-_footer: How dynamic cues help people discover, learn, and master evolving features in Google’s AI assistant_
-_link: https://design.google/library/gemini-ai-visual-design_
+_footer: See the craft and strategy behind the brand’s new visual language_
+_link: https://design.google/library/google-ai-era-visual-identity_
 
-_footer: How seven design problems shaped Google’s iconic typeface — from inception to going open-source_
-_link: https://design.google/library/google-sans-flex-font_
+_footer: Check out a conversation about Gemini’s exploration into generative UI, human agency, and the future of creativity_
+_link: https://design.google/library/the-next-interface-gemini_
 
 ## All Material blog posts
 
 ## 2026
+
+_footer: Create expressive, adaptive UIs for any screen with Material's latest updates_
+_altText: Dec 17, 2026_
+_link: https://m3.material.io/blog/2026-wrapped_
 
 _footer: Build production-ready UIs with expressive components, theming, and improved accessibility_
 _altText: Nov 18, 2026_
@@ -44,13 +48,13 @@ _footer: Use AI tools to visualize your design explorations in real time_
 _altText: Nov 16, 2026_
 _link: https://m3.material.io/blog/enhance-your-component-designs-with-parametric-prototyping_
 
-_footer: Material’s latest updates make it easier to create expressive, adaptive products_
-_altText: May 19, 2026_
-_link: https://m3.material.io/blog/whats-new-at-io26_
-
 _footer: Start migrating to Compose to get the latest from Material_
 _altText: May 19, 2026_
 _link: https://m3.material.io/blog/material-is-compose-first_
+
+_footer: Material’s latest updates make it easier to create expressive, adaptive products_
+_altText: May 19, 2026_
+_link: https://m3.material.io/blog/whats-new-at-io26_
 
 ## 2025
 

@@ -2,7 +2,7 @@
 
 > There are 26 standard color roles organized into six groups: primary, secondary, tertiary, error, surface, and outline
 
-slug: color-roles  |  updated: 2026-07-27T13:48:22.900Z
+slug: color-roles  |  updated: 2026-07-27T13:48:17.896Z
 
 <!-- section: Tab 1 -->
 

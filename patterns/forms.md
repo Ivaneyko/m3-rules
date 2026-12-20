@@ -1,36 +1,39 @@
 # Forms: fields, labels, required fields, errors and submitting
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). Component values are in [inputs](../components/inputs.md); where errors go is in [feedback placement](feedback-placement.md#field-errors).
+Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Component values are in [inputs](../components/inputs.md); where errors go is in [feedback placement](feedback-placement.md#field-errors).
 
 ## Fields
 
-- **Text fields must look interactive**, with their state (blank, filled, error) visible at a glance; labels and error messages brief and easy to act on ([text fields](../sources/m3/components_text-fields.md)).
-- **One variant per form**: filled and outlined work the same, so choose by the app's style and by what stands out from buttons and nearby content. Both may appear on one screen only in **separate regions** (a filled form with an outlined field in a dialog over it), **never side by side or in the same form** ([choosing text fields](../sources/m3/components_text-fields.md#choosing-text-fields-1), [using both text field variants on the same screen](../sources/m3/components_text-fields.md#using-both-text-field-variants-on-the-same-screen)).
+- **A field's state** (empty, populated, error) is **visible at a glance**; labels and error messages are brief and actionable ([text fields](../sources/m3/components_text-fields.md)).
+- **Filled fields by default**, outlined only when filled ones have too little contrast with the background; **one variant per form, never mixed on a page** ([text fields → usage](../sources/m3/components_text-fields.md#usage)).
 - **The right control for each answer**: checkboxes for several options, radio buttons for one of five or fewer (listed vertically, one always selected), a select (a text field with a menu) for one where space matters, a date picker for a date ([inputs → choosing a selection control](../components/inputs.md#choosing-a-selection-control), [inputs → select](../components/inputs.md#select-text-field-with-a-menu), [inputs → date and time pickers](../components/inputs.md#date-and-time-pickers)).
 - **No switches for values saved by a Submit button**: a switch takes effect at once, without Save ([switch → usage](../sources/m3/components_switch.md#usage)).
-- **Help the user enter the right value**: a **prefix** (currency) or **suffix** (unit, email domain), and a **character counter** when there's a limit ([prefix text](../sources/m3/components_text-fields.md#prefix-text), [suffix text](../sources/m3/components_text-fields.md#suffix-text), [supporting text & character counter](../sources/m3/components_text-fields.md#supporting-text--character-counter)).
-- **Supporting text** says how the value is used, ideally on one line, shown all the time or only on focus ([supporting text & character counter](../sources/m3/components_text-fields.md#supporting-text--character-counter)).
-- **Read-only** fields look like the others and are clearly labelled read-only ([read-only fields](../sources/m3/components_text-fields.md#read-only-fields)).
+- **Help the user enter the right value**: a **prefix** (currency) or **suffix** (unit, maximum, email domain), and a **character or word counter** when there's a limit ([prefix & suffix text](../sources/m3/components_text-fields.md#prefix--suffix-text), [supporting text & counters](../sources/m3/components_text-fields.md#supporting-text--counters)).
+- **Supporting text** ideally on one line (it may wrap), **always visible** ([supporting text & counters](../sources/m3/components_text-fields.md#supporting-text--counters)).
+- **Read-only** fields are marked read-only in their supporting text ([read-only fields](../sources/m3/components_text-fields.md#read-only-fields)).
+- **Connected fields** group **three or fewer** related fields (personal details in a sign-up form); never more ([inputs → text fields](../components/inputs.md#text-fields), [connected text fields](../sources/m3/components_text-fields.md#connected-text-fields)).
 
 ## Labels
 
-- **Every field has a label** saying what's asked, **always visible** (it moves to the top of the field once there's input), aligned with the input, short, **never truncated, never on two lines** ([label text](../sources/m3/components_text-fields.md#label-text)).
-- **An adjacent label** may replace the field's own, aligned to the leading edge of the field ([adjacent label](../sources/m3/components_text-fields.md#adjacent-label)).
+- **Every field has a label** saying what's asked, **always visible** (it moves to the top of the field when focused or filled), aligned with the input, short, **never truncated, never on two lines** ([label text](../sources/m3/components_text-fields.md#label-text)).
 - **Every radio button and switch has its own label**; tapping a radio button's label selects it ([inputs → radio button](../components/inputs.md#radio-button), [inputs → switch](../components/inputs.md#switch)).
 
 ## Required fields
 
-- **An asterisk after the label of every required field**, in the label's colour when required text has its own ([required text indicator](../sources/m3/components_text-fields.md#required-text-indicator)).
-- **Explain the asterisk once**, in a single note at the start of the form, or in the field's supporting text ([same](../sources/m3/components_text-fields.md#required-text-indicator)).
-- **A form whose every field is required marks none**, and has no note (a sign-in: email and password). The page's text doesn't say so; its examples show it: the login screen's Username and Password carry no asterisk or note, while the required-indicator example marks a required field beside an optional one (Sign up: Username\* with "\*required" under it, Phone number unmarked). Read from the pictures on m3.material.io, 2026-12-10 ([outlined text fields](../sources/m3/components_text-fields.md#outlined-text-fields), [required text indicator](../sources/m3/components_text-fields.md#required-text-indicator)).
-- **The accessible name includes the asterisk** (Username*) ([labeling elements](../sources/m3/components_text-fields.md#labeling-elements)).
+**Every required field is clearly identified**, by one of these ([indicating required text fields](../sources/m3/components_text-fields.md#indicating-required-text-fields)):
+
+- **A note** saying all fields are required (or all optional), for a form whose fields are all one kind (a sign-in).
+- **"Required" or "Optional" as supporting text**; when most fields are required, mark the optional ones.
+- **An asterisk** on each required field, with an explanation of the asterisk, ideally in the same colour.
+
+**The accessible name includes the asterisk** when the label has one ([asterisks in required fields](../sources/m3/components_text-fields.md#asterisks-in-required-fields)).
 
 ## Errors
 
 - **Inline at the field, in place of its supporting text, saying how to fix it**; checkboxes and radio buttons get a message next to them ([feedback placement → field errors](feedback-placement.md#field-errors)).
 - **All errors at once**, so everything can be fixed before trying again ([dialogs → error messages](../sources/m3/components_dialogs.md#error-messages)).
 - **A failure unrelated to the fields** (no network) goes in a basic dialog when submitting fails ([same](../sources/m3/components_dialogs.md#error-messages)).
-- **Space the fields** so a wrapped two-line error doesn't push content ([error text](../sources/m3/components_text-fields.md#error-text)).
+- **Space the fields at least 20 apart** so an error or supporting text doesn't move what's around; a longer error may wrap when the spacing adjusts ([space for text between standard fields](../sources/m3/components_text-fields.md#space-for-text-between-standard-fields), [error text](../sources/m3/components_text-fields.md#error-text)).
 
 ## Submitting
 
@@ -41,12 +44,11 @@ Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). Component values 
 
 ## Layout
 
-- **Full width on compact**; from medium up, fields sit within flexible margins or a container, with minimum and maximum widths, and **never across the full width of a large screen** ([text fields → adaptive design](../sources/m3/components_text-fields.md#adaptive-design)).
-- **Density is opt-in**, never the default: dense fields drop below **48 × 48** targets, so offer a denser layout as a choice, with its own controls at least 48 × 48 ([avoid applying density by default](../sources/m3/components_text-fields.md#avoid-applying-density-by-default)).
-- Aim for **3:1** contrast between an outlined field's outline and the background ([text fields → interaction & style](../sources/m3/components_text-fields.md#interaction--style)).
+- **Full width only on compact**; from medium up, fields sit within flexible margins, containers, columns or panes, and **never across the full width** of expanded and larger windows ([text fields → usage](../sources/m3/components_text-fields.md#usage), [large screen layouts](../sources/m3/components_text-fields.md#large-screen-layouts)).
+- **Contrast**: label and input text **4.5:1** against the background and container, icons **3:1** ([text fields → interaction & style](../sources/m3/components_text-fields.md#interaction--style)).
 
 ## Accessibility
 
-- **Tab** reaches every enabled field ([text fields → keyboard navigation](../sources/m3/components_text-fields.md#keyboard-navigation)).
-- **Supporting text is announced with the field**; the counter as "Character count, 5/20" ([labeling elements](../sources/m3/components_text-fields.md#labeling-elements)).
-- **Interactive icons are named by what they do** and change name with state (Show password, Hide password); a decorative error icon is "Error" ([same](../sources/m3/components_text-fields.md#labeling-elements)).
+- **Tab** reaches a leading icon button, then the field; disabled fields are skipped ([text fields → keyboard navigation](../sources/m3/components_text-fields.md#keyboard-navigation)).
+- **Supporting text is the field's description** (`aria-describedby`); an error uses the **alert** role; the counter reads current and total ("148 of 200 characters entered") ([supporting text](../sources/m3/components_text-fields.md#supporting-text), [errors](../sources/m3/components_text-fields.md#errors), [counters](../sources/m3/components_text-fields.md#counters)).
+- **Icon buttons are named by what they do** and change name with state (Show password, Hide password); a status icon by its status (Error) ([icons & buttons](../sources/m3/components_text-fields.md#icons--buttons)).

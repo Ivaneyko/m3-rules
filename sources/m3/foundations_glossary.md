@@ -2,7 +2,7 @@
 
 > Get to know the key terms and concepts behind Material, from A to Z
 
-slug: material-a-z  |  updated: 2026-09-28T10:25:36.597Z
+slug: material-a-z  |  updated: 2026-09-28T10:00:22.719Z
 
 <!-- section: Tab 1 -->
 

@@ -1,6 +1,6 @@
 # Where feedback goes: field errors, snackbars, dialogs and waits
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). This file picks where a message or a wait indicator goes; the component files give the values ([feedback](../components/feedback.md), [containment → dialogs](../components/containment.md#dialogs), [inputs → text fields](../components/inputs.md#text-fields)).
+Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). This file picks where a message or a wait indicator goes; the component files give the values ([feedback](../components/feedback.md), [containment → dialogs](../components/containment.md#dialogs), [inputs → text fields](../components/inputs.md#text-fields)).
 
 ## Choosing the place
 
@@ -21,11 +21,11 @@ Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). This file picks w
 ## Field errors
 
 - **Inline, where the error occurs**, always. Text fields have built-in error text; checkboxes and radio buttons need the message added next to them ([dialogs → error messages](../sources/m3/components_dialogs.md#error-messages)).
-- **Below the field, in place of its supporting text**, until the value is fixed. Swapping keeps the layout from jumping; **never show error text as well as supporting text**. A long error may wrap, with enough space between fields that it doesn't push content ([text fields → error text](../sources/m3/components_text-fields.md#error-text), [filled text field error states](../sources/m3/components_text-fields.md#filled-text-field-error-states)).
+- **Below the field, in place of its supporting text**, until the value is fixed. Swapping keeps the layout from jumping; **never show error text as well as supporting text**. A long error may wrap when the spacing between fields adjusts; avoid very long errors ([text fields → error text](../sources/m3/components_text-fields.md#error-text)).
 - **Say how to fix it**: with one possible error, how to avoid it; with several, how to avoid the most likely one. Brief, naming the cause and the fix ([error text](../sources/m3/components_text-fields.md#error-text), [dialogs → error messages](../sources/m3/components_dialogs.md#error-messages)).
 - **Show every error at once**, so people fix everything before trying again ([dialogs → error messages](../sources/m3/components_dialogs.md#error-messages)).
-- **Not by colour alone**: an **error icon** is strongly recommended as a second cue; its accessible name is "Error" ([error icon](../sources/m3/components_text-fields.md#error-icon), [icons & images](../sources/m3/components_text-fields.md#icons--images), [labeling elements](../sources/m3/components_text-fields.md#labeling-elements)).
-- **Announced**: the error message gets the **alert** role. When the field has supporting text too, its accessible description reads the supporting text first, then the error ([labeling elements](../sources/m3/components_text-fields.md#labeling-elements)).
+- **Not by colour alone**: an **error icon** as a second cue; its accessible name is "Error" ([error icon](../sources/m3/components_text-fields.md#error-icon), [icons & buttons](../sources/m3/components_text-fields.md#icons--buttons)).
+- **Announced**: the error message gets the **alert** role and replaces the supporting text ([errors](../sources/m3/components_text-fields.md#errors)).
 
 ## Snackbar or dialog
 

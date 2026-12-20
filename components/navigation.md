@@ -1,6 +1,6 @@
 # Navigation: app bars, navigation bar, navigation rail, navigation drawer, tabs and toolbars
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)). Which navigation component goes with which window size: [layout → navigation by breakpoint](../foundations/layout.md#navigation-by-breakpoint).
+Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)). Which navigation component goes with which window size: [layout → navigation by breakpoint](../foundations/layout.md#navigation-by-breakpoint).
 
 ## Replaced in M3 Expressive
 
@@ -30,11 +30,11 @@ Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 | Leading icon, headline | `on-surface` |
 | Trailing icons, subtitle | `on-surface-variant` |
 | Icons | 24; avatar 32 |
-| Search container | `surface-container`; search text `on-surface-variant` |
+| Search container | `surface-container`, on scroll `surface-container-highest`; search text `on-surface-variant`; 56 high, fully round, 8 padding at each end (*tokens* `AppBarTokens.Search…`, `AppBarSmallTokens.Search…`) |
 
 ([app bars → color](../sources/m3/components_app-bars.md#color), [headline](../sources/m3/components_app-bars.md#headline), [subtitle](../sources/m3/components_app-bars.md#subtitle-1); *tokens* `AppBarTokens`, `AppBarSmallTokens`, `AppBarMediumFlexibleTokens`, `AppBarLargeFlexibleTokens`)
 
-- **Content and actions for the current page**: navigation (Back, Menu), a headline, images and **one action, two at most**. The main action changes or leaves the whole page (Send, Save, Edit). Many actions go in a **toolbar**; avoid an overflow menu in the app bar ([usage](../sources/m3/components_app-bars.md#usage)).
+- **Content and actions for the current page**: navigation (Back, Menu), a headline, images and **one action, two at most**; global controls such as search or notifications are allowed. Don't change the headline's or subtitle's size. Medium and large flexible bars hug their text, so a subtitle makes them taller. An app bar may animate on and off screen with another bar of controls, such as a row of chips ([app bars](../sources/m3/components_app-bars.md), [anatomy](../sources/m3/components_app-bars.md#anatomy), [subtitle](../sources/m3/components_app-bars.md#subtitle)). The main action changes or leaves the whole page (Send, Save, Edit). Many actions go in a **toolbar**; avoid an overflow menu in the app bar ([usage](../sources/m3/components_app-bars.md#usage)).
 - **Choosing a variant**: **search** on a home page where search is central; **small** in dense layouts or once the page scrolls; **medium flexible** for a larger headline; **large flexible** to emphasise the headline ([usage](../sources/m3/components_app-bars.md#usage)).
 - **Emphasis**: to stress the main action, make **one** trailing icon button filled or tonal (default or wide). **Never more than one filled or tonal button** ([usage](../sources/m3/components_app-bars.md#usage), [trailing icon buttons](../sources/m3/components_app-bars.md#trailing-icon-buttons)).
 - **Container**: **square corners**, the **default height** (never shorter), **always 100% of the window width**; don't move it or change its shape ([container](../sources/m3/components_app-bars.md#container), [resizing](../sources/m3/components_app-bars.md#resizing)).
@@ -43,7 +43,7 @@ Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 - **Trailing icon buttons**: up to **two**, the most used nearest the leading edge; filled icons where possible. Don't use them to open a menu of more actions ([trailing icon buttons](../sources/m3/components_app-bars.md#trailing-icon-buttons)).
 - **Logo**: an image can replace the text in a small app bar and sits above the text in the others ([adding logos](../sources/m3/components_app-bars.md#adding-logos)).
 - **Search app bar**: the text always contains **Search** (Search, Search inbox, Search Photos). Selecting it opens the **search view**. Besides an avatar, up to **two** trailing icons on mobile, up to **four** on larger screens, inside or outside the search bar. The leading element may be a logo, but **never a logo that opens an expanded rail**. The search container fills the space between the elements up to **312**, then grows to fill only **50%** of it. On a darker background the container may use `surface-bright`; any other colours need **3:1** contrast between text and container ([search app bar](../sources/m3/components_app-bars.md#search-app-bar-1), [buttons in search app bar](../sources/m3/components_app-bars.md#buttons-in-search-app-bar), [large screens](../sources/m3/components_app-bars.md#large-screens), [alternate color options](../sources/m3/components_app-bars.md#alternate-color-options), [resizing](../sources/m3/components_app-bars.md#resizing)).
-- **Scrolling**: the app bar starts in the background colour and **fills with `surface-container` on scroll**, with no drop shadow (*tokens* also give an on-scroll elevation of level 2, `OnScrollContainerElevation`). It can stay or hide and come back. A transparent app bar on scroll is allowed if its icon buttons have a container fill. Medium and large flexible app bars may compress into a small one and stay small until the page is back at the top; **never transform into a search app bar** ([scrolling](../sources/m3/components_app-bars.md#scrolling), [differences from M2](../sources/m3/components_app-bars.md#differences-from-m2)).
+- **Scrolling**: the app bar starts in the background colour and **fills with `surface-container` on scroll**, with no drop shadow (*tokens* also give an on-scroll elevation of level 2, `OnScrollContainerElevation`). It can stay or hide and come back. A transparent app bar on scroll is allowed if its icon buttons have a container fill (narrow ones, such as Back, take less room). Medium and large flexible app bars may compress into a small one and stay small until the page is back at the top; **never transform into a search app bar** ([scrolling](../sources/m3/components_app-bars.md#scrolling), [differences from M2](../sources/m3/components_app-bars.md#differences-from-m2)).
 - **Narrow windows**: trailing actions may collapse into an overflow menu and come back at larger sizes ([resizing](../sources/m3/components_app-bars.md#resizing)).
 - **Right-to-left**: the layout mirrors ([presentation](../sources/m3/components_app-bars.md#presentation)).
 - **Accessibility**: the headline's label matches its text, with extra context if needed to say which page this is. Initial focus is on the leading button; **Tab** moves between elements, **Space** or **Enter** activates. Icon buttons are labelled by the action they take ([use cases](../sources/m3/components_app-bars.md#use-cases), [initial focus](../sources/m3/components_app-bars.md#initial-focus), [keyboard navigation](../sources/m3/components_app-bars.md#keyboard-navigation), [labeling elements](../sources/m3/components_app-bars.md#labeling-elements)).
@@ -74,7 +74,7 @@ Open conflict: the page lists "no shadow" as a change from M2, while *tokens* gi
 - **Placement**: always at the **bottom** of the window. A **FAB sits above it**, right-aligned, never covering it. Dialogs, sheets, the on-screen keyboard and the like may cover it for the length of a flow, **never permanently** ([container](../sources/m3/components_navigation-bar.md#container), [placement](../sources/m3/components_navigation-bar.md#placement)).
 - **Navigating**: selecting a destination uses the **top-level** transition; the destination either keeps its state (scroll, tab, inline search) or resets, chosen per product. **Selecting the active destination scrolls to the top**. **No swiping between destinations** ([navigation](../sources/m3/components_navigation-bar.md#navigation)).
 - **Scrolling** may hide the bar and bring it back, **but not while a screen reader is on** ([scrolling](../sources/m3/components_navigation-bar.md#scrolling)).
-- **Selection motion**: the icon fills and the indicator expands from the icon's centre, on one axis only ([selection](../sources/m3/components_navigation-bar.md#selection)).
+- **Selection motion**: the icon fills and the indicator expands from the icon's centre, on one axis only. On hover a reduced indicator appears; a tap or click sends a ripple through it ([selection](../sources/m3/components_navigation-bar.md#selection), [interaction & style](../sources/m3/components_navigation-bar.md#interaction--style)).
 - **Text scaling**: the bar grows taller with larger text and labels may wrap; the full label stays visible up to **2×** ([text scaling and truncation](../sources/m3/components_navigation-bar.md#text-scaling-and-truncation)).
 - **Keyboard**: initial focus on the first item; **Tab** moves between items, **Space** or **Enter** selects. The accessible name is the destination name, more descriptive when the visible label is ambiguous (Library → Music library) ([initial focus](../sources/m3/components_navigation-bar.md#initial-focus), [keyboard navigation](../sources/m3/components_navigation-bar.md#keyboard-navigation), [labeling elements](../sources/m3/components_navigation-bar.md#labeling-elements)).
 
@@ -108,7 +108,7 @@ Open conflict: the page lists "no shadow" as a change from M2, while *tokens* gi
 - **Icons** are filled when active, outlined otherwise, semibold when no filled version exists; no more than two colours ([icons](../sources/m3/components_navigation-rail.md#icons), [interaction & style](../sources/m3/components_navigation-rail.md#interaction--style)).
 - **Label**: required, **one word**. Avoid wrapping; if needed, break between words or hyphenate. **Never truncated, never shrunk** ([label text](../sources/m3/components_navigation-rail.md#label-text)).
 - **Badges**: on the icon's upper right in the collapsed rail, **next to the label** in the expanded one ([badges](../sources/m3/components_navigation-rail.md#badges)).
-- **Expanding** makes the page content adjust to fit ([presentation](../sources/m3/components_navigation-rail.md#presentation)).
+- **Expanding** makes the page content adjust to fit ([presentation](../sources/m3/components_navigation-rail.md#presentation)). An expanded rail either collapses to the collapsed rail or hides; when it hides, the content takes the space but the menu icon stays reachable. The rail sits **in the same place on every screen** ([configurations](../sources/m3/components_navigation-rail.md#configurations), [placement](../sources/m3/components_navigation-rail.md#placement), [navigation rail](../sources/m3/components_navigation-rail.md)).
 - **Scrolling**: the destinations stay fixed while content scrolls vertically. With horizontal scrolling the rail may scroll away or stay; if it stays, separate it with a divider or elevation level 1 ([scrolling](../sources/m3/components_navigation-rail.md#scrolling)).
 - **Selection** uses the top-level transition; the icon fills and the indicator expands from the icon's centre ([selection](../sources/m3/components_navigation-rail.md#selection)).
 - **Text scaling**: items grow taller and labels may wrap; the full label stays visible up to **2×** ([text scaling and truncation](../sources/m3/components_navigation-rail.md#text-scaling-and-truncation)).
@@ -124,12 +124,15 @@ M3 Expressive replaces it with the **expanded navigation rail**; use these value
 | Container | full height, 360 wide; standard: corners 0, 16, 16, 0 |
 | Active indicator | 336 × 56, corners 28, 12 padding |
 | Items | icon 24, label start-aligned, 28 padding left and right, 0 between items |
+| Colour | sheet `surface-container-low`; active indicator `secondary-container`, its icon and label `on-secondary-container`; others `on-surface-variant`; modal scrim |
 
 ([standard](../sources/m3/components_navigation-drawer.md#standard-navigation-drawer), [modal navigation drawer measurements](../sources/m3/components_navigation-drawer.md#modal-navigation-drawer))
 
 - For **5 or more** top-level destinations, two or more levels of hierarchy, or quick moves between unrelated destinations; **never with another primary navigation** (a navigation bar); one destination is always active ([usage](../sources/m3/components_navigation-drawer.md#usage)).
 - Short **section labels** may group destinations ([section label](../sources/m3/components_navigation-drawer.md#section-label-optional)).
-- **Modal**: a scrim blocks the rest of the app and closes the drawer when clicked ([scrim](../sources/m3/components_navigation-drawer.md#scrim-modal-only), [closing](../sources/m3/components_navigation-drawer.md#closing)).
+- **Standard** on expanded, large and extra-large windows (permanent, or opened and closed from a menu icon); **modal** mainly on compact and medium. On the web, below 320 wide, swap it for a navigation bar ([usage](../sources/m3/components_navigation-drawer.md#usage), [compact breakpoint](../sources/m3/components_navigation-drawer.md#compact-breakpoint)).
+- **Modal**: opened from outside it (a menu icon); a scrim blocks the rest of the app; it closes on choosing an item, clicking the scrim or swiping towards its edge ([modal navigation drawer](../sources/m3/components_navigation-drawer.md#modal-navigation-drawer-1), [scrim](../sources/m3/components_navigation-drawer.md#scrim-modal-only), [closing](../sources/m3/components_navigation-drawer.md#closing)).
+- **Labels** don't wrap or shrink (truncate if they must); icons on **every** destination or none; full-width dividers between groups, never between single destinations; it scrolls on its own ([label text and icons](../sources/m3/components_navigation-drawer.md#label-text-and-icons), [divider](../sources/m3/components_navigation-drawer.md#divider-optional), [scrolling](../sources/m3/components_navigation-drawer.md#scrolling)).
 - **Selected** destinations use a **filled icon**, the others outlined ([visual indicators](../sources/m3/components_navigation-drawer.md#visual-indicators)).
 - **Keyboard**: focus starts on the **first destination**; **arrows** move between destinations; **Space** or **Enter** selects one and moves focus to the section it opens. Each item is named by its destination, more descriptive when the text is ambiguous (Recents) ([initial focus](../sources/m3/components_navigation-drawer.md#initial-focus), [keyboard navigation](../sources/m3/components_navigation-drawer.md#keyboard-navigation), [labeling elements](../sources/m3/components_navigation-drawer.md#labeling-elements)).
 
@@ -137,7 +140,7 @@ M3 Expressive replaces it with the **expanded navigation rail**; use these value
 
 | Part | Primary | Secondary |
 | --- | --- | --- |
-| Container | `surface`, height 48 (label only) or 64 (icon and label) | `surface`, height 48 |
+| Container | `surface`, height 48 (label only) or 64 (icon and label), *tokens* | `surface`, height 48, *tokens* |
 | Active indicator | `primary`, 3 high, corners 3, 3, 0, 0, inset 2 each side, at least 24 long | `primary`, 2 high |
 | Active label and icon | `primary` | `on-surface` |
 | Inactive label and icon | `on-surface-variant` | `on-surface-variant` |
@@ -146,16 +149,18 @@ M3 Expressive replaces it with the **expanded navigation rail**; use these value
 
 Other sizes: icon 24; 8 between an inline icon and its text; 4 between text and a badge; a badge overlaps a stacked icon by 6 ([tabs → measurements](../sources/m3/components_tabs.md#measurements), [primary tabs color](../sources/m3/components_tabs.md#primary-tabs-color), [secondary tabs color](../sources/m3/components_tabs.md#secondary-tabs-color); *tokens* `PrimaryNavigationTabTokens`, `SecondaryNavigationTabTokens`).
 
-Open conflict: the page gives the divider `outline-variant`; *tokens* give `surface-variant` (`SecondaryNavigationTabTokens.DividerColor`).
+The divider is `outline-variant` (the page; the Compose tokens no longer give a divider colour).
+
+Open: the page's measurements table gives container heights of **47** and **63**, with the divider inside the height; the Compose tokens give 48 and 64 (`ContainerHeight`, `LargeContainerHeight`). Check the tabs specs page in a browser before choosing ([measurements](../sources/m3/components_tabs.md#measurements)).
 
 - **Related content at the same level**, never sequential content read in order (chapters) ([usage](../sources/m3/components_tabs.md#usage), [related content](../sources/m3/components_tabs.md#related-content)).
-- **Primary** tabs sit at the top of the content pane, under the app bar, for the main content destinations; use them when there's one set. **Secondary** tabs separate content inside an area, **always below primary tabs**, when a screen needs a second level ([usage](../sources/m3/components_tabs.md#usage), [choosing the tab variant](../sources/m3/components_tabs.md#choosing-the-tab-variant), [placement](../sources/m3/components_tabs.md#placement)).
+- **Primary** tabs sit at the top of the content pane, under the app bar, for the main content destinations; use them when there's one set. **Secondary** tabs separate content inside an area, **always below primary tabs**, when a screen needs a second level. Tabs may join an app bar, sit in a region, or be nested in cards and sheets; they control the region below them ([usage](../sources/m3/components_tabs.md#usage), [choosing the tab variant](../sources/m3/components_tabs.md#choosing-the-tab-variant), [placement](../sources/m3/components_tabs.md#placement)).
 - **Navigation bar vs tabs**: the navigation bar for distinct pages, tabs for related content within a page ([navigation bar → usage](../sources/m3/components_navigation-bar.md#usage)).
 - **Container**: full window width, one equal section per tab, a divider on the bottom edge; content may scroll under it ([container](../sources/m3/components_tabs.md#container)).
-- **At most four tabs**; five or more is cramped. Fixed tabs take the width of the widest tab, with a fluid margin, aligned to the centre or the leading edge ([responsive layout](../sources/m3/components_tabs.md#responsive-layout)).
+- **At most four tabs**; five or more is cramped. Fixed tabs take the width of the widest tab, with a fluid margin, aligned to the centre or the leading edge ([adaptive design → compact](../sources/m3/components_tabs.md#compact)).
 - **Labels**: short, in one row, related to the title above; a second line with truncation only if needed; **avoid truncating**. Consistent padding on every tab ([label](../sources/m3/components_tabs.md#label)).
 - **Icons**: simple and recognisable. **Either every tab has an icon or none does**. Icon-only tabs need globally recognised icons ([icon](../sources/m3/components_tabs.md#icon-optional)).
-- **Badges**: up to **four characters** including "+"; they update or disappear once the tab's content is seen ([badges](../sources/m3/components_tabs.md#badges-optional)).
+- **Badges**: up to **four characters** including "+"; they update or disappear once the tab's content is seen ([badge](../sources/m3/components_tabs.md#badge-optional)).
 - **Active tab**: an underline plus a colour change of its text and icon ([active indicator](../sources/m3/components_tabs.md#active-indicator)).
 - **Fixed tabs** show the whole set; tap a tab or swipe the content area. **Avoid other swipeable content** (maps, swipe-to-delete lists) under fixed tabs ([fixed tabs](../sources/m3/components_tabs.md#fixed-tabs), [swipe within the content area](../sources/m3/components_tabs.md#swipe-within-the-content-area)).
 - **Scrollable tabs** when the set doesn't fit: longer labels and more tabs, each as wide as its label; the first tab starts **52** from the leading edge to show there's more. **Never loop** the set ([scrollable tabs](../sources/m3/components_tabs.md#scrollable-tabs), [label](../sources/m3/components_tabs.md#label), [interaction & style](../sources/m3/components_tabs.md#interaction--style)).
@@ -167,19 +172,25 @@ Open conflict: the page gives the divider `outline-variant`; *tokens* give `surf
 
 | Part | Docked | Floating |
 | --- | --- | --- |
-| Container | `surface-container`, square corners, full window width, height 64 | full corners, height 64, elevated by default |
-| Padding | 16 at each end; 32 between items by default (*tokens* 4–32) | 8 at each end, 4 between items; 16 from the window edge |
-| Standard colours | `surface-container` | `surface-container` |
-| Vibrant colours | — | container `primary-container`; unselected buttons `on-primary-container`; selected buttons `surface-container` with `on-surface` |
+| Container | square corners, full window width, height 64 | full corners, height 64 (64 wide when vertical), elevated by default (*tokens* level 3) |
+| Padding | at least 16 at each end; 32 between items by default (*tokens* 4–32) | 8 at each end, 4 between items; 16 from the window edge, 24 when vertical |
 
-([toolbars → color](../sources/m3/components_toolbars.md#color), [measurements](../sources/m3/components_toolbars.md#measurements), [container](../sources/m3/components_toolbars.md#container), [elevation](../sources/m3/components_toolbars.md#elevation); *tokens* `DockedToolbarTokens`, `FloatingToolbarTokens`)
+| Colours (both variants) | Standard | Vibrant |
+| --- | --- | --- |
+| Container | `surface-container` | `primary-container` |
+| Standard icon buttons | `primary` (the page); *tokens* `on-surface-variant` | `on-primary-container` |
+| Selected (toggle tonal) buttons | `secondary-container` / `on-secondary-container` | `surface-container` / `on-surface` |
+| Filled buttons | `primary` / `on-primary` | `primary` / `on-primary` |
+
+([toolbars → color](../sources/m3/components_toolbars.md#color), [measurements](../sources/m3/components_toolbars.md#measurements), [container](../sources/m3/components_toolbars.md#container), [elevation](../sources/m3/components_toolbars.md#elevation), [M3 Expressive update](../sources/m3/components_toolbars.md#m3-expressive-update); *tokens* `DockedToolbarTokens`, `FloatingToolbarTokens`, `StandardToolbarTokens`, `VibrantToolbarTokens`)
 
 - **Actions for the current page**, more than an app bar holds; it can show more on larger windows. Actions that don't fit go in a menu ([usage](../sources/m3/components_toolbars.md#usage)).
 - **Docked** for global actions that stay the same across pages; **floating** for actions tied to the content or the page ([usage](../sources/m3/components_toolbars.md#usage)).
 - **Standard** colours keep attention on the content; **vibrant** draws it to the controls, or signals a temporary mode such as editing ([usage](../sources/m3/components_toolbars.md#usage)).
 - **Not with a navigation bar**: both live at the bottom. Show the navigation bar on primary pages and a toolbar on the pages under them. **Never a docked toolbar together with other bottom elements**. A floating toolbar may act as tabs between related pages, but never alongside a navigation bar ([toolbars & navigation bars](../sources/m3/components_toolbars.md#toolbars--navigation-bars), [position & orientation](../sources/m3/components_toolbars.md#position--orientation)).
 - **Slots** hold icon buttons, buttons, text fields, images or custom components. Keep the controls consistent and not too many. **Emphasise one action at a time** (a filled or tonal icon button, a wide button, another colour role, or a paired FAB), **never a filled button and a FAB together** ([flexibility & slots](../sources/m3/components_toolbars.md#flexibility--slots-1), [floating toolbar with FAB](../sources/m3/components_toolbars.md#floating-toolbar-with-fab)).
-- **Targets** at least **48 × 48** ([container](../sources/m3/components_toolbars.md#container)).
+- **Targets** at least **48 × 48**; not too many controls ([container](../sources/m3/components_toolbars.md#container)).
+- **With a FAB**: a floating toolbar may sit next to a FAB for the view's highest-priority action ([floating toolbar with FAB](../sources/m3/components_toolbars.md#floating-toolbar-with-fab)). The toolbar container itself has no interactions ([interaction & style](../sources/m3/components_toolbars.md#interaction--style)).
 - **Docked**: only at the **bottom**, full width, **square corners**. Items evenly spaced on compact; centred, or a key action centred with the rest at the edges, from medium up. On the web and large screens it may be rounded, placed elsewhere and split with dividers; shrink its height only when vertical space is short ([container](../sources/m3/components_toolbars.md#container), [position & orientation](../sources/m3/components_toolbars.md#position--orientation), [docked](../sources/m3/components_toolbars.md#docked)).
 - **Floating**: **fully on screen**, never past the window or pane edge; only as wide as its items, overflow in the trailing slot. Horizontal at least **16** from the edge; vertical (larger windows) at least **24**, without wide icon buttons, on the edge **opposite the navigation rail** (use the centred rail then). **No square icon buttons** in it. Elevation may go when the content behind is visually distinct ([container](../sources/m3/components_toolbars.md#container), [elevation](../sources/m3/components_toolbars.md#elevation), [position & orientation](../sources/m3/components_toolbars.md#position--orientation), [floating](../sources/m3/components_toolbars.md#floating), [flexibility & slots](../sources/m3/components_toolbars.md#flexibility--slots-1)).
 - **Compact windows**: one toolbar only; avoid vertical toolbars unless the screen is simple. Larger windows may use several floating toolbars on opposite edges, styled to show their hierarchy ([floating](../sources/m3/components_toolbars.md#floating), [presentation](../sources/m3/components_toolbars.md#presentation)).

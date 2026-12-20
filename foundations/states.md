@@ -1,6 +1,6 @@
 # Interaction states and selection
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
+Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
 
 ## The states
 
@@ -13,7 +13,7 @@ Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` 
 | Pressed | A tap or click (also by keyboard or voice) | 10% |
 | Dragged | The element is pressed and moved | 16% |
 
-([states](../sources/m3/foundations_interaction_states.md#state-layer-tokens--values); the same values in [StateTokens.kt](../sources/tokens/base/StateTokens.kt))
+([states](../sources/m3/foundations_interaction_states.md#state-layer-tokens--values); the same values in [StateLayerTokens.kt](../sources/tokens/base/StateLayerTokens.kt))
 
 ## State layers
 

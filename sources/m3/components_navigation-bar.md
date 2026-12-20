@@ -1,11 +1,11 @@
 # Navigation bar
 
-slug: navigation-bar  |  updated: 2026-07-28T07:36:27.700Z
+slug: navigation-bar  |  updated: 2026-08-18T05:24:51.350Z
 
 <!-- section: Overview -->
 
 -
-Use navigation bars in compact or medium window sizes
+Use navigation bars in compact or medium breakpoints
 
 -
 Can contain 3-5 destinations of equal importance
@@ -13,7 +13,7 @@ Can contain 3-5 destinations of equal importance
 -
 Destinations don't change. They should be consistent across app screens.
 
-_footer: Navigation bar for compact and medium window sizes_
+_footer: Navigation bar for compact and medium breakpoints_
 _altText: Two navigation bars of different widths with 4 destinations._
 
 ## Availability & resources
@@ -35,7 +35,7 @@ Added **flexible**navigation bar
 Shorter height
 
 -
-Can be used in medium window sizes with horizontal navigation items
+Can be used in medium breakpoints with horizontal navigation items
 
 Color:
 
@@ -141,7 +141,7 @@ Available
 
 ## Tokens & specs
 
-Use the table's menu to switch between token sets for the navigation bar and the nav items. [](/m3/pages/navigation-bar/specs#3425f33a-0b11-492a-ae5a-40d63f939384)[Learn about design tokens](/m3/pages/design-tokens/overview/)
+Use the table's menu to switch between token sets for the navigation bar and the nav items. [Learn about design tokens](/m3/pages/design-tokens/overview/)
 
 ## Anatomy
 

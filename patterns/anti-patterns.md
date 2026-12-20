@@ -1,6 +1,6 @@
 # Anti-patterns: UI that looks like Material but isn't
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). A review checklist: each line is a mistake, the rule it breaks, and where the rule is. A review walks the whole list against the screen.
+Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). A review checklist: each line is a mistake, the rule it breaks, and where the rule is. A review walks the whole list against the screen.
 
 ## Outdated components
 
@@ -44,7 +44,7 @@ Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). A review checklis
 
 - **Several high-emphasis buttons** on one screen; a filled button and a FAB emphasised together ([component selection → actions](component-selection.md#actions-by-emphasis); [all buttons → hierarchy](../sources/m3/components_all-buttons.md#hierarchy)).
 - **An elevated button on a plain background** (only for patterned ones) ([all buttons → choosing buttons](../sources/m3/components_all-buttons.md#choosing-buttons)).
-- **Chips used as buttons**, or buttons used as chips ([inputs → chips](../components/inputs.md#chips); [chips aren't buttons](../sources/m3/components_chips.md#chips-arent-buttons)).
+- **Chips for primary choices**, or **assist and suggestion chips** in a new design (they become XS buttons) ([inputs → chips](../components/inputs.md#chips); [chips vs. buttons in expressive](../sources/m3/components_chips.md#chips-vs-buttons-in-expressive)).
 - **Underlined text buttons**, or text buttons used as links in body text ([actions → buttons](../components/actions.md#buttons); [buttons → text style](../sources/m3/components_buttons.md#text-style)).
 - **Icon-only buttons with no accessible name or tooltip**, or a name that repeats the role ("Edit button") ([icons and accessibility → accessibility labels](../foundations/icons-and-accessibility.md#accessibility-labels); [do not include the element name in labels](../sources/m3/foundations_designing.md#do-not-include-the-element-name-in-labels)).
 - **Targets under 48 × 48** (44 for a pointer), or under 8 apart ([icons and accessibility → targets](../foundations/icons-and-accessibility.md#targets); [touch and pointer target sizes](../sources/m3/foundations_designing.md#touch-and-pointer-target-sizes)).
@@ -68,11 +68,11 @@ Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). A review checklis
 ## Forms
 
 - **Placeholder text instead of a label**, a label that disappears, is truncated or wraps ([forms → labels](forms.md#labels); [text fields → label text](../sources/m3/components_text-fields.md#label-text)).
-- **Filled and outlined fields mixed in one form** ([forms → fields](forms.md#fields); [using both text field variants on the same screen](../sources/m3/components_text-fields.md#using-both-text-field-variants-on-the-same-screen)).
-- **Asterisks never explained**, or only some required fields marked ([forms → required fields](forms.md#required-fields); [required text indicator](../sources/m3/components_text-fields.md#required-text-indicator)).
+- **Filled and outlined fields mixed on a page**, or outlined fields where filled ones have enough contrast ([forms → fields](forms.md#fields); [text fields → usage](../sources/m3/components_text-fields.md#usage)).
+- **Required fields not identified**, or asterisks never explained ([forms → required fields](forms.md#required-fields); [indicating required text fields](../sources/m3/components_text-fields.md#indicating-required-text-fields)).
 - **Errors in a banner or snackbar** instead of at the field, shown one at a time, shown under the supporting text instead of replacing it, or shown by red alone ([feedback placement → field errors](feedback-placement.md#field-errors); [dialogs → error messages](../sources/m3/components_dialogs.md#error-messages)).
 - **A switch inside a form saved by Submit** ([forms → fields](forms.md#fields); [switch → usage](../sources/m3/components_switch.md#usage)).
-- **Fields across the full width of a large screen**, dense fields by default ([forms → layout](forms.md#layout); [text fields → adaptive design](../sources/m3/components_text-fields.md#adaptive-design)).
+- **Fields across the full width** of an expanded or larger window ([forms → layout](forms.md#layout); [text fields → large screen layouts](../sources/m3/components_text-fields.md#large-screen-layouts)).
 
 ## Layout and structure
 

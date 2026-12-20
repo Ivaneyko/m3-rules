@@ -1,6 +1,6 @@
 # Buttons
 
-slug: common-buttons  |  updated: 2026-07-24T06:19:49.216Z
+slug: common-buttons  |  updated: 2026-12-08T15:10:05.334Z
 
 <!-- section: Overview -->
 
@@ -22,7 +22,7 @@ Two shape options: round and square
 -
 Keep labels concise and use sentence case
 
-_footer: - Elevated button - Filled button - Filled tonal button - Outlined button - Text button_
+_footer: - Elevated button  - Filled button  - Tonal button  - Outlined button  - Text button_
 _altText: 5 variants of buttons._
 
 ## Availability & resources
@@ -470,7 +470,7 @@ _altText: Filled button as wide as layout grid._
 _footer: A button container’s width shouldn’t be narrower than its label text_
 _altText: Filled button with label text overflowing the container._
 
-_footer: A: Default button; B: Toggle (unselected); C: Toggle (selected) for five button styles, in order of emphasis:  - Elevated button - Filled button - Filled tonal button - Outlined button - Text button_
+_footer: A: Default button; B: Toggle (unselected); C: Toggle (selected) for five button styles, in order of emphasis:  - Elevated button  - Filled button  - Tonal button  - Outlined button  - Text button_
 _altText: Diagram of button styles and toggle behaviors._
 
 A button group is a collection of buttons that relate to each other and can respond to one another. Both buttons and icon buttons can be used inside a button group.
@@ -599,7 +599,7 @@ _altText: Filled “pause” button in a music app._
 The **tonal** button style is useful in contexts where a lower-priority button requires slightly more emphasis than an outline would give, such as **Next** in an onboarding flow. Tonal buttons use the secondary color mapping.
 
 _footer: The tonal style has less emphasis than filled or emphasis_
-_altText: Shopping app with 2 tonal-style filled buttons._
+_altText: Shopping app with 2 tonal buttons._
 
 ### Outlined style
 

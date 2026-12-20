@@ -1,6 +1,6 @@
 # Side sheets
 
-slug: side-sheets  |  updated: 2026-07-28T07:57:48.089Z
+slug: side-sheets  |  updated: 2026-07-28T07:57:43.329Z
 
 <!-- section: Overview -->
 

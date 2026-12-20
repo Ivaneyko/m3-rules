@@ -2,7 +2,7 @@
 
 > Watches have special design considerations and interaction patterns
 
-slug: watches  |  updated: 2026-07-17T05:36:36.316Z
+slug: watches  |  updated: 2026-07-17T05:36:26.485Z
 
 <!-- section: Overview -->
 

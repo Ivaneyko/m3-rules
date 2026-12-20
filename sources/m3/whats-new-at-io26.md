@@ -2,7 +2,7 @@
 
 > Material’s latest updates make it easier to create expressive, adaptive products
 
-slug: whats-new-at-io2026  |  updated: 2026-07-08T11:13:50.193Z
+slug: whats-new-at-io2026  |  updated: 2026-07-07T12:02:04.591Z
 
 <!-- section: Tab 1 -->
 

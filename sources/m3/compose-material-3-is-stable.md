@@ -2,7 +2,7 @@
 
 > Includes expressive components, theming, improved accessibility, and more
 
-slug: compose-material-3-is-stable  |  updated: 2026-11-18T20:00:54.575Z
+slug: compose-material-3-is-stable  |  updated: 2026-11-18T19:54:37.878Z
 
 <!-- section: Tab 1 -->
 

@@ -1,6 +1,6 @@
 # Divider
 
-slug: divider  |  updated: 2026-07-17T07:13:07.955Z
+slug: divider  |  updated: 2026-12-03T16:23:15.925Z
 
 <!-- section: Overview -->
 
@@ -8,25 +8,28 @@ slug: divider  |  updated: 2026-07-17T07:13:07.955Z
 - Only use dividers if items can’t be grouped with open space
 - Use dividers to group things, not separate individual items
 
-_footer: Dividers separating items in a list_
-_altText: Screen shot of five stacked dividers_
+_footer: Dividers organize content in a list for easy scanning_
+_altText: A mobile app with a list of 5 podcasts, each separated by a divider._
 
 ## Availability & resources
 
 ## Differences from M2
 
-- Color: New color mappings and compatibility with dynamic color
-- Configurations: Ability to have vertical dividers
+-
+Color: New color mappings and compatibility with dynamic color
+
+-
+Configurations: Ability to have vertical dividers
 
 _footer: Dividers have new color mappings_
-_altText: Screen shot of three dividers_
+_altText: Inbox with 3 emails, separated by GM3 dividers._
 
 <!-- section: Specs -->
 
 _footer: - Divider_
-_altText: Diagram of divider set on horizontal line_
+_altText: Diagram of divider set on horizontal line._
 
-## Tokens and specs
+## Tokens & specs
 
 Browse the component elements, attributes, tokens, and their values.
 
@@ -34,30 +37,58 @@ Browse the component elements, attributes, tokens, and their values.
 
 Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. [Learn more about design tokens](/m3/pages/design-tokens/overview/825906c9-6eed-47d1-8812-450910c1356e)
 
-_footer: Divider color roles used for light and dark schemes:  - Outline variant_
-_altText: Divider on light background and dark background._
+_footer: Divider color role in light and dark themes:  - Outline variant_
+_altText: 2 dividers, in light and dark themes._
 
 ## Measurements
 
-_footer: Measurements_
-_altText: Divider's measurement._
+_footer: A divider can be any width_
+_altText: Measurement diagram of a divider with 1dp thickness and flexible width._
 
-Attribute | Value |
-Divider full-width
- | 100% |
-Divider inset left margin
- | 16dp |
-Divider inset right margin
- | 0dp |
-Divider middle-inset left margin
- | 16dp |
-Divider middle-inset right margin
- | 16dp |
-Space between divider & supporting-text
- | 4dp |
-Divider right margin
- | 8dp |
-Divider bottom margin | 8dp |
+Attribute
+ |
+Value
+ |
+
+Divider full width
+ |
+100%
+ |
+
+Divider inset leading margin
+ |
+16dp
+ |
+
+Divider inset trailing margin
+ |
+0dp
+ |
+
+Divider middle-inset leading margin
+ |
+16dp
+ |
+
+Divider middle-inset trailing margin
+ |
+16dp
+ |
+
+Space between divider & supporting text
+ |
+4dp
+ |
+
+Divider top margin
+ |
+8dp
+ |
+
+Divider bottom margin
+ |
+8dp
+ |
 
 <!-- section: Guidelines -->
 
@@ -66,7 +97,7 @@ _altText: Inbox app using full-width dividers to separate messages._
 
 ## Usage
 
-Dividers are one way to visually group components and create hierarchy. They can also be used to imply nested parent/child relationships.
+Dividers are one way to visually group components and create hierarchy. They can also be used to imply nested parent and child relationships.
 
 The divider can be used in two ways: 
 
@@ -76,10 +107,10 @@ Full width
 -
 Inset
 
-_footer: Full-width divider_
+_footer: Full-width dividers_
 _altText: Inbox app using full-width dividers to separate messages._
 
-_footer: Inset divider_
+_footer: Inset dividers_
 _altText: Music app using inset dividers to separate songs in a playlist._
 
 ## Anatomy
@@ -97,7 +128,7 @@ Full-width dividers can also separate interactive areas from non-interactive are
 
 They are used to group visual elements together, and indicate when elements are related to each other from an interaction perspective.
 
-_footer: Full-width dividers to indicate separation of content_
+_footer: Use full-width dividers to visually separate unrelated content_
 _altText: Inbox messages visually separated by full-width dividers for improved readability._
 
 _footer: Use full-width divider lines to separate interactive and non-interactive areas of a container such as a card_
@@ -134,7 +165,7 @@ To separate nested content items, use inset dividers
 _footer: Use a combination of inset and full-width dividers to reflect the hierarchy of information_
 _altText: Dividers used to show content hierarchy: full-width for sections, inset for related items._
 
-List items with repetitive formats may not require an inset divider, in which using only the margin between items is acceptable.
+List items with repetitive formats may not require an inset divider. Using only the margin between items is acceptable.
 
 _footer: Content may not require a divider line_
 _altText: List with repetitive item formats. Visual separation achieved through margins only._

@@ -2,7 +2,7 @@
 
 > Static color schemes emphasize brand and uniformity, while dynamic schemes emphasize content or user settings to make products feel more personal
 
-slug: choosing-a-scheme  |  updated: 2026-07-17T04:58:33.154Z
+slug: choosing-a-scheme  |  updated: 2026-07-17T04:58:21.083Z
 
 <!-- section: Tab 1 -->
 

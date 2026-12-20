@@ -1,6 +1,6 @@
 # Loading indicator
 
-slug: loading-indicator  |  updated: 2026-07-29T13:35:08.589Z
+slug: loading-indicator  |  updated: 2026-07-29T13:35:03.854Z
 
 <!-- section: Overview -->
 
