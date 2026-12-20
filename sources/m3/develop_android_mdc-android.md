@@ -2,7 +2,7 @@
 
 > Modular and customizable code for building Android products.
 
-slug: mdc-android  |  updated: 2026-08-04T11:11:59.907Z
+slug: mdc-android  |  updated: 2026-08-04T11:11:55.548Z
 
 <!-- section: Tab 1 -->
 

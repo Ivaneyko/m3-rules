@@ -1,6 +1,6 @@
 # Progress indicators
 
-slug: progress-indicators  |  updated: 2026-07-29T13:37:52.778Z
+slug: progress-indicators  |  updated: 2026-07-29T13:37:47.883Z
 
 <!-- section: Overview -->
 

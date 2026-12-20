@@ -2,7 +2,7 @@
 
 > Learn how Material 3 Expressive components adapt to extended reality devices
 
-slug: xr-components  |  updated: 2026-07-17T07:32:25.430Z
+slug: xr-components  |  updated: 2026-07-17T07:32:19.166Z
 
 <!-- section: Overview -->
 

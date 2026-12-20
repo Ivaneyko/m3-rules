@@ -2,7 +2,7 @@
 
 > Canonical layout examples are designs for common screen layouts across all breakpoints
 
-slug: canonical-examples  |  updated: 2026-07-17T04:57:39.159Z
+slug: canonical-examples  |  updated: 2026-07-17T04:57:22.302Z
 
 <!-- section: Overview -->
 

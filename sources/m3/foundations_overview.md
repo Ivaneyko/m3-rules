@@ -2,7 +2,7 @@
 
 > Accessible design enables users with diverse abilities to navigate, understand, and enjoy a UI
 
-slug: overview  |  updated: 2026-07-17T05:27:26.725Z
+slug: overview  |  updated: 2026-07-17T05:27:18.520Z
 
 <!-- section: Principles -->
 

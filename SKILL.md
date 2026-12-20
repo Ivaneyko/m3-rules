@@ -49,7 +49,7 @@ M3 publishes exact values, and a plausible number that isn't M3's looks exactly 
 
 ## Reading sources
 
-The rule files in `foundations/`, `components/` and `patterns/` answer a task; `sources/` (about 46,000 lines) is the evidence behind them, not something to read. In a project that uses these rules:
+The rule files in `foundations/`, `components/` and `patterns/` answer a task; `sources/` (about 48,000 lines) is the evidence behind them, not something to read. In a project that uses these rules:
 
 1. **Answer from the rule files.** Don't open `sources/` to repeat what a rule already says.
 2. **Ask before opening `sources/`.** When a rule leaves the question open, a value looks wrong, or no rule covers it, stop and ask the user first, naming the exact file and section and why: "The rules don't give the tabs divider's colour for dark mode. May I read `sources/m3/components_tabs.md` → *Primary tabs color*?" Wait for a yes.
@@ -70,5 +70,13 @@ Expressive is an update of Material 3, not a new version. It replaces some compo
 | Bottom app bar | Docked toolbar |
 | Medium and large app bars | Medium flexible and large flexible app bars |
 | Indeterminate circular progress | Loading indicator |
+| Assist and suggestion chips | XS buttons (filter and input chips stay, restyled) |
+| Baseline navigation bar and rail | Flexible navigation bar, collapsed navigation rail |
+| Small FAB, surface FABs and extended FABs | FAB or medium FAB; the colour styles |
+| Baseline list | Expressive list |
+| Divided search | Contained search |
+| Baseline input and dial time pickers | Expressive scroll, input and dial time pickers |
 
-([Building with M3 Expressive](sources/m3/building-with-m3-expressive.md): "M3 Expressive isn't a new version of the system"; [segmented buttons](sources/m3/components_segmented-buttons.md), [navigation drawer](sources/m3/components_navigation-drawer.md), [breakpoints](sources/m3/foundations_layout_breakpoints.md) for the modal rail on compact and medium, [app bars](sources/m3/components_app-bars.md), [toolbars](sources/m3/components_toolbars.md), [loading indicator](sources/m3/components_loading-indicator.md))
+Text fields, menus and buttons have expressive styles too; their baseline versions are still available ([Building with M3 Expressive](sources/m3/building-with-m3-expressive.md) lists 20+ new or updated components).
+
+([Building with M3 Expressive](sources/m3/building-with-m3-expressive.md): "M3 Expressive isn't a new version of the system"; [segmented buttons](sources/m3/components_segmented-buttons.md), [navigation drawer](sources/m3/components_navigation-drawer.md), [breakpoints](sources/m3/foundations_layout_breakpoints.md) for the modal rail on compact and medium, [app bars](sources/m3/components_app-bars.md), [toolbars](sources/m3/components_toolbars.md), [loading indicator](sources/m3/components_loading-indicator.md), [chips](sources/m3/components_chips.md#m3-expressive-update), [navigation bar](sources/m3/components_navigation-bar.md#m3-expressive-update), [navigation rail](sources/m3/components_navigation-rail.md#m3-expressive-update), [FAB](sources/m3/components_floating-action-button.md#m3-expressive-update), [lists](sources/m3/components_lists.md#variants), [search](sources/m3/components_search.md#style), [time pickers](sources/m3/components_time-pickers.md#baseline-variants), [text fields](sources/m3/components_text-fields.md#m3-expressive-update), [menus](sources/m3/components_menus.md#variants))

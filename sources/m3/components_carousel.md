@@ -1,6 +1,6 @@
 # Carousel
 
-slug: carousel  |  updated: 2026-08-18T17:48:11.944Z
+slug: carousel  |  updated: 2026-11-23T18:36:53.462Z
 
 <!-- section: Overview -->
 
@@ -259,17 +259,27 @@ Carousels display a scrollable list of items. Carousel items emphasize visuals, 
 
 There are four carousel layouts:
 
-- Multi-browse
-- Uncontained
-- Hero
-- Full-screen
+-
+Multi-browse
+
+-
+Uncontained
+
+-
+Hero
+
+-
+Full-screen
 
 All of these layouts can be centered, though center-aligned hero is the most common centered carousel.
 
 Carousels can scroll in two ways:
 
-- **Default**: Standard scrolling. Recommended for uncontained layouts.
-- **Snap-scrolling**: Scrolled items snap to the carousel's layout. Recommended for multi-browse, hero, and full-screen layouts
+-
+**Default**: Standard scrolling. Recommended for uncontained layouts.
+
+-
+**Snap-scrolling**: Scrolled items snap to the carousel's layout. Recommended for multi-browse, hero, and full-screen layouts
 
 _footer: A carousel can contain different sized items_
 _altText: Contained carousel with a large, medium, and small item. Text is hidden on the small item._

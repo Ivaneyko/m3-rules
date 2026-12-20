@@ -2,7 +2,7 @@
 
 > UX writing and information design make UIs easy to use
 
-slug: content-overview  |  updated: 2026-07-17T05:27:26.453Z
+slug: content-overview  |  updated: 2026-07-17T05:27:18.520Z
 
 <!-- section: Overview -->
 

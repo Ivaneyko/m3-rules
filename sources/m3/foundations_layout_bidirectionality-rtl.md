@@ -2,7 +2,7 @@
 
 > Design products that adapt to languages that read right-to-left (RTL)
 
-slug: bidirectionality-rtl  |  updated: 2026-08-05T08:56:11.377Z
+slug: bidirectionality-rtl  |  updated: 2026-08-05T08:56:06.988Z
 
 <!-- section: Tab 1 -->
 

@@ -1,6 +1,6 @@
 # Radio button
 
-slug: radio-button  |  updated: 2026-07-17T07:17:47.331Z
+slug: radio-button  |  updated: 2026-08-04T10:48:45.543Z
 
 <!-- section: Overview -->
 

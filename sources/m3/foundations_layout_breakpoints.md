@@ -2,7 +2,7 @@
 
 > Breakpoints ensure layouts work across a wide range of devices
 
-slug: breakpoints  |  updated: 2026-11-17T21:08:25.668Z
+slug: breakpoints  |  updated: 2026-12-15T19:11:27.711Z
 
 <!-- section: Overview -->
 
@@ -575,7 +575,7 @@ A two-pane layout is often best for expanded breakpoints. However, a single-pane
 _footer: At an expanded breakpoint, reserve single-pane layouts for information-dense content_
 _altText: A single pane covers most of the expanded screen except for the navigation area and margins._
 
-When using a [fixed-and-flexible](/m3/pages/scaffold/panes#92371c3b-587d-4c6f-8105-05b69dcec81a) layout, the fixed pane should have a width of 360dp by default.
+When using a [fixed-and-flexible](https://carbon.corp.google.com/m3/pages/scaffold/panes#92371c3b-587d-4c6f-8105-05b69dcec81a) layout, the fixed pane should have a width of 360dp by default.
 
 _footer: In a fixed-and-flexible layout, the fixed pane is 360dp by default_
 _altText: A 2-pane layout at an expanded breakpoint. The fixed pane starts at 360dp, then expands to a single-pane layout._

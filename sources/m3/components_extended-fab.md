@@ -1,6 +1,6 @@
 # Extended FABs
 
-slug: extended-fab  |  updated: 2026-07-27T13:55:35.429Z
+slug: extended-fab  |  updated: 2026-07-27T13:55:30.401Z
 
 <!-- section: Overview -->
 

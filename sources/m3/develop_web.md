@@ -2,7 +2,7 @@
 
 > Material Web is Google’s component library for building applications that work in any web framework.
 
-slug: web  |  updated: 2026-07-17T05:36:33.730Z
+slug: web  |  updated: 2026-07-17T05:36:26.485Z
 
 <!-- section: Tab 1 -->
 

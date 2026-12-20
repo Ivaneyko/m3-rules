@@ -2,7 +2,7 @@
 
 > UI text should be understandable by anyone, anywhere
 
-slug: style-guide  |  updated: 2026-08-04T07:53:19.197Z
+slug: style-guide  |  updated: 2026-08-04T07:53:14.777Z
 
 <!-- section: UX writing best practices -->
 

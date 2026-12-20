@@ -2,7 +2,7 @@
 
 > Start migrating to Compose to get the latest from Material
 
-slug: material-is-compose-first  |  updated: 2026-07-08T11:13:50.193Z
+slug: material-is-compose-first  |  updated: 2026-07-07T07:15:33.028Z
 
 <!-- section: Tab 1 -->
 

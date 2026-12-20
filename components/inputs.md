@@ -1,6 +1,6 @@
 # Selection and input: text fields, select, checkbox, radio, switch, chips, menus, slider, search, scroll fields, pickers
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)).
+Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)).
 
 ## Choosing a selection control
 
@@ -17,48 +17,51 @@ Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 
 ## Text fields
 
-| Part | Filled | Outlined |
+M3 Expressive restyled both variants: **no active indicator**, rounded corners, a compact layout, the outlined field's label placed **inside** like the filled one, the label `on-surface-variant` instead of `primary`, the filled container `surface-container`. Expressive fields are recommended for new designs; baseline ones are still available ([text fields → M3 Expressive update](../sources/m3/components_text-fields.md#m3-expressive-update), [baseline variants](../sources/m3/components_text-fields.md#baseline-variants)).
+
+| Part | Expressive (the page) | Baseline (*tokens*) |
 | --- | --- | --- |
-| Height | 56, also the target | 56, also the target |
-| Padding | 8 top and bottom; sides 16 without icons, 12 with icons; 16 between an icon and the text | sides 16 without icons, 12 with icons; 16 between an icon and the text |
-| Label | vertically centred when empty | vertically centred when empty; when populated it sits in the outline with 4 on each side |
-| Supporting text | 4 below the field; 16 between it and the character counter | same |
-| Container | `surface-container-highest`, top corners 4 | none, corners 4, `outline` 1 thick |
-| Focused | indicator `primary`, **2** high (1 at rest, `on-surface-variant`) | outline `primary`, **2** thick |
-| Error | indicator, label and supporting text `error` | outline, label and supporting text `error` |
-| Text | input `on-surface` body large; label `on-surface-variant` body large; supporting `on-surface-variant` body small | same |
-| Icons | 24, `on-surface-variant` | same |
+| Container | filled: `surface-container`; outlined: `outline`; corners **16** | filled: `surface-container-highest`, top corners 4, indicator 1 `on-surface-variant`, focused **2** `primary`; outlined: corners 4, `outline` 1, focused **3** `primary` |
+| Padding | sides **16** inside the field; supporting text inset 16, **2** below the field, 12 high | sides 12; supporting text inset 12, 4 below the field, 16 high |
+| Text | input `on-surface`; label, supporting text and icons `on-surface-variant` | input `on-surface` body large; label `on-surface-variant` body large, focused `primary`; supporting `on-surface-variant` body small |
+| Icons | 24 high images | 24, `on-surface-variant` |
 
-([text fields → filled measurements](../sources/m3/components_text-fields.md#filled-text-field-measurements), [outlined measurements](../sources/m3/components_text-fields.md#outlined-text-field-measurements); colours *tokens* `FilledTextFieldTokens`, `OutlinedTextFieldTokens`)
+([anatomy](../sources/m3/components_text-fields.md#anatomy), [color](../sources/m3/components_text-fields.md#color), [baseline measurements, both columns](../sources/m3/components_text-fields.md#measurements-1); *tokens* `FilledTextFieldTokens`, `OutlinedTextFieldTokens`)
 
-- **Filled or outlined**: the same function; choose by the app's style, by what suits the UI, and by what stands out most from buttons and nearby content. Outlined has less emphasis, which simplifies forms where many fields sit together. **Both may appear on one screen, but never mixed within one section** ([text fields → usage](../sources/m3/components_text-fields.md#usage), [choosing text fields](../sources/m3/components_text-fields.md#choosing-text-fields-1)).
-- **Label**: every field has one, **always visible**, aligned with the input, **never truncated or on two lines**. A field may skip its own label only when an **adjacent label** at its leading edge names it ([label text](../sources/m3/components_text-fields.md#label-text), [adjacent label](../sources/m3/components_text-fields.md#adjacent-label)).
-- **Required fields** (when the form also has optional ones; a form of only required fields marks none, [forms → required fields](../patterns/forms.md#required-fields)): an **asterisk** after the label, on **every** required field, **explained** either in supporting text or **in one note at the start of the form**; in the label's colour when the label has its own ([required text indicator](../sources/m3/components_text-fields.md#required-text-indicator)).
-- **Input**: single line, multi-line (grows) or text area (fixed height); **prefix** (currency) and **suffix** (unit, email domain) ([input text](../sources/m3/components_text-fields.md#input-text), [prefix text](../sources/m3/components_text-fields.md#prefix-text)).
-- **Supporting text** ideally one line; a **character counter** when there's a limit ([supporting text & character counter](../sources/m3/components_text-fields.md#supporting-text--character-counter)).
-- **Errors**: error text **replaces** the supporting text (so the layout doesn't jump) and says **how to avoid the error** (the most likely one when several are possible). An **error icon** is strongly recommended ([error text](../sources/m3/components_text-fields.md#error-text), [error icon](../sources/m3/components_text-fields.md#error-icon)).
-- **Icons**: optional: a signifier (a calendar opening a date picker), valid or error, **clear (only while there's text)**, voice input, a **dropdown arrow** for a nested choice; a 24-high image (a card logo). They swap sides in RTL ([icons & images](../sources/m3/components_text-fields.md#icons--images)).
-- **Read-only** fields look like normal ones and are clearly labelled read-only ([read-only fields](../sources/m3/components_text-fields.md#read-only-fields)).
-- **Width**: flexible with minimums and maximums; **never across the full width of a large screen** ([adaptive design](../sources/m3/components_text-fields.md#adaptive-design)).
-- **Density** is opt-in, never the default ([density](../sources/m3/components_text-fields.md#density)).
-- An outlined field's outline may need **3:1** against the background ([text fields → accessibility](../sources/m3/components_text-fields.md#interaction--style)).
+Open: the expressive update says the shape is **fully round**, while its measurements table gives **16** corners; the page's text gives no height and no focused state without the indicator (its colour list ends with `primary`), and the Compose tokens are still baseline. Check the text fields specs page in a browser before building an expressive field ([M3 Expressive update](../sources/m3/components_text-fields.md#m3-expressive-update), [measurements](../sources/m3/components_text-fields.md#measurements-1)).
 
-Open: the Compose tokens give a **2** outline when focused; this rule set has no page text giving another value. Check the text fields specs page in a browser before using a different one.
+- **Filled by default**; outlined **only when a filled field has too little contrast** with its background. **One variant per form, never mixed on a page** ([usage](../sources/m3/components_text-fields.md#usage)).
+- **Width**: full width only on **compact**; from medium up, flexible margins, containers, columns or panes, **never across the full width** of expanded and larger windows ([usage](../sources/m3/components_text-fields.md#usage), [large screen layouts](../sources/m3/components_text-fields.md#large-screen-layouts)).
+- **Layout of the input**: single line (scrolls sideways; not for long answers), multi-line (grows), fixed height (scrolls; on the web, use it instead of multi-line for long answers) ([layout](../sources/m3/components_text-fields.md#layout)).
+- **At least 20 between standard fields**, room for error and supporting text without moving what's around ([space for text between standard fields](../sources/m3/components_text-fields.md#space-for-text-between-standard-fields)).
+- **Label**: every field has one, **always visible**, aligned with the input, short, vertically centred when empty, moving to the top when focused or filled; **never truncated or on two lines** ([label text](../sources/m3/components_text-fields.md#label-text)).
+- **Required fields** are always identified, by one of: **a note** saying all fields are required (or optional), **"Required" or "Optional" as supporting text** (when most fields are required, mark the optional ones), or an **asterisk** on required fields with its explanation, ideally in the same colour ([indicating required text fields](../sources/m3/components_text-fields.md#indicating-required-text-fields), [forms → required fields](../patterns/forms.md#required-fields)).
+- **Prefix** (currency) and **suffix** (unit, maximum, email domain); input may be right-aligned with a suffix ([prefix & suffix text](../sources/m3/components_text-fields.md#prefix--suffix-text)).
+- **Supporting text** ideally one line (may wrap), **always visible**; a **character or word counter** when there's a limit ([supporting text & counters](../sources/m3/components_text-fields.md#supporting-text--counters)).
+- **Errors**: error text **replaces** the supporting text (so the layout doesn't jump) and says **how to fix** the error (the most likely one when several are possible); a long error may wrap if the spacing adjusts. Add an **error icon** as a second signal ([error text](../sources/m3/components_text-fields.md#error-text), [error icon](../sources/m3/components_text-fields.md#error-icon)).
+- **Icons**: an icon button (a date picker, a microphone), valid or error icons, a **clear** button (part of the field by default), voice input, a **dropdown arrow** for a nested menu, a **24-high image** (a card type). Buttons and the field both keep their minimum targets ([icons & images](../sources/m3/components_text-fields.md#icons--images)).
+- **Read-only** fields are marked read-only in their supporting text ([read-only fields](../sources/m3/components_text-fields.md#read-only-fields)).
+- **RTL**: input, icons and supporting text mirror; icon symbols reverse only as [right-to-left](../foundations/rtl.md) says ([RTL languages](../sources/m3/components_text-fields.md#rtl-languages)).
+- **Connected fields**: **three or fewer** related fields grouped with adjusted corners and less space (set per use, not built in). Each error sits under its own field, pushing the next one down, and is **one line**; when it could wrap, use standard fields ([connected text fields](../sources/m3/components_text-fields.md#connected-text-fields), [customizing text fields](../sources/m3/components_text-fields.md#customizing-text-fields)).
+- **Active state**: the caret and the clear icon appear and the label moves up ([interaction & style](../sources/m3/components_text-fields.md#interaction--style)).
+- **Contrast**: label and input text **4.5:1** against the background and container, icons **3:1** ([interaction & style](../sources/m3/components_text-fields.md#interaction--style)).
+- **Keyboard**: **Tab** lands on a leading icon button, if any, then the field; disabled fields are skipped ([keyboard navigation](../sources/m3/components_text-fields.md#keyboard-navigation)).
+- **Names**: the field is named by its label, role **input field**; supporting text is its **description** (`aria-describedby`); an error uses the **alert** role; an icon button is named by its action (Show password), a status icon by its status (Error); the counter reads current and total ("148 of 200 characters entered"); an asterisk in the label is in the name too ([labeling elements](../sources/m3/components_text-fields.md#labeling-elements), [icons & buttons](../sources/m3/components_text-fields.md#icons--buttons), [supporting text](../sources/m3/components_text-fields.md#supporting-text), [errors](../sources/m3/components_text-fields.md#errors), [counters](../sources/m3/components_text-fields.md#counters), [asterisks in required fields](../sources/m3/components_text-fields.md#asterisks-in-required-fields)).
 
 ## Select (text field with a menu)
 
-A select is a **text field** (filled or outlined, with the sizes above) whose trailing **dropdown icon** says it opens a menu of options ([text fields → icons & images](../sources/m3/components_text-fields.md#icons--images), [menus → opening menus](../sources/m3/components_menus.md#opening-menus)). M3 calls the old exposed dropdown menu just a **menu** ([menus → differences from M2](../sources/m3/components_menus.md#differences-from-m2)).
+A select is a **text field** (filled or outlined, as above) whose trailing **dropdown icon** says it opens a menu of options ([text fields → icons & images](../sources/m3/components_text-fields.md#icons--images), [menus → opening menus](../sources/m3/components_menus.md#opening-menus)). M3 calls the old exposed dropdown menu just a **menu** ([menus → differences from M2](../sources/m3/components_menus.md#differences-from-m2)).
 
 | Part | Value |
 | --- | --- |
-| Field | the text field's: 56 high, its padding, colours and states; icons 24, except a filled select's leading icon, 20 in `FilledAutocompleteTokens` |
-| Menu | corners 4 (*tokens* `MenuContainerShape`); items as in the [menu](#menus) |
+| Field | the text field's padding, colours and states; icons 24, except a filled select's leading icon, 20 in `FilledAutocompleteTokens` |
+| Menu | baseline: `surface-container`, corners 4, elevation 2 (*tokens* `MenuContainer…`); items as in the [menu](#menus) |
 
-(*tokens* `FilledAutocompleteTokens`, `OutlinedAutocompleteTokens`)
+(*tokens* `FilledAutocompleteTokens`, `OutlinedAutocompleteTokens`, which are baseline)
 
 - **While the menu is open, the element that opened it keeps its pressed state**, also when opened from the keyboard ([selecting](../sources/m3/components_menus.md#selecting)).
 - **Single-select**: choosing an item unselects the previous one. **Multi-select**: the menu stays open until it's dismissed ([single- and multi-select menus](../sources/m3/components_menus.md#single--and-multi-select-menus)).
-- **Filtering (autocomplete)**: a text field filters the options as the user types, for long lists; items ease into their new places ([filtering](../sources/m3/components_menus.md#filtering)).
+- **Searching and filtering (combo box, autocomplete)**: a text field paired with the menu; as text is entered, the menu highlights the nearest match or filters to the matching items, following the W3C combo box pattern ([searching and filtering](../sources/m3/components_menus.md#searching-and-filtering)).
 - **Long lists scroll** with a **persistent scrollbar**; a scrolling menu has no gaps, so groups use dividers ([scrolling](../sources/m3/components_menus.md#scrolling), [gaps & dividers](../sources/m3/components_menus.md#gaps--dividers-optional)).
 - **Keyboard and names**: as for every [menu](#menus): Space, Enter or the Up and Down arrows open it, the arrows move through the options, Enter or Space picks one, Esc closes it.
 - Five or fewer options that should all stay visible are radio buttons instead ([choosing a selection control](#choosing-a-selection-control)).
@@ -69,22 +72,27 @@ A select is a **text field** (filled or outlined, with the sizes above) whose tr
 | --- | --- |
 | Box | 18, corners 2, unselected outline 2, `on-surface-variant` (error: `error`) |
 | Selected | container `primary`, check `on-primary` |
-| Target | 48; focus ring `secondary` |
+| Target | 48, state layer 40; focus ring `secondary` |
+| Label | adjacent, `on-surface`, unchanged by selection or interaction |
 
-(*tokens* `CheckboxTokens`)
+(*tokens* `CheckboxTokens`; [measurements](../sources/m3/components_checkbox.md#measurements), [adjacent text label color](../sources/m3/components_checkbox.md#adjacent-text-label-color))
 
 - For **one or more** options from a list, sub-selections, or turning one item on or off on desktop (an on/off action happens at once) ([checkbox → usage](../sources/m3/components_checkbox.md#usage), [behavior](../sources/m3/components_checkbox.md#behavior)).
 - **Parent and children**: checking the parent checks all; unchecking it unchecks all; **some checked makes the parent indeterminate**, and checking an indeterminate parent checks every child ([behavior](../sources/m3/components_checkbox.md#behavior)).
+- Checkboxes rather than switches for several related options (they take less space); selecting the **label** selects the box too. On expanded windows related checkboxes may be grouped in a side sheet ([usage](../sources/m3/components_checkbox.md#usage), [interaction & style](../sources/m3/components_checkbox.md#interaction--style), [responsive layout](../sources/m3/components_checkbox.md#responsive-layout)).
+- **No density by default** (targets drop below 48 × 48); offer it as an option ([avoid applying density by default](../sources/m3/components_checkbox.md#avoid-applying-density-by-default)).
 - **Accessible name**: the adjacent text label, linked to the checkbox so a screen reader reads it and then the role ([labeling elements](../sources/m3/components_checkbox.md#labeling-elements)).
 
 Open: the checkbox page's keyboard table repeats the chips table (focus moves between chips, Backspace removes an input chip), so the snapshot has no checkbox keys of its own. Check the page in a browser ([checkbox → keyboard navigation](../sources/m3/components_checkbox.md#keyboard-navigation)).
 
 ## Radio button
 
-Icon 20; selected `primary`, unselected `on-surface-variant` (*tokens* `RadioButtonTokens`).
+Icon 20, state layer 40, target 48; selected `primary`, unselected `on-surface-variant`; adjacent label `on-surface` (*tokens* `RadioButtonTokens`; [measurements](../sources/m3/components_radio-button.md#measurements), [adjacent text label color](../sources/m3/components_radio-button.md#adjacent-text-label-color)).
 
-- **One of five or fewer** options, all visible; never nested, never for several choices ([radio button → usage](../sources/m3/components_radio-button.md#usage)).
-- **Each has its own adjacent label**; listed **vertically**, with **one always selected**; tapping the label selects it too ([adjacent label text](../sources/m3/components_radio-button.md#adjacent-label-text), [placement](../sources/m3/components_radio-button.md#placement), [behavior](../sources/m3/components_radio-button.md#behavior)).
+- **One of five or fewer** options, all visible; never nested, never for several choices. To save space a drop-down menu is possible, at the cost of extra taps ([radio button → usage](../sources/m3/components_radio-button.md#usage), [alternate selection controls](../sources/m3/components_radio-button.md#alternate-selection-controls)).
+- **Each has its own adjacent label**; listed **vertically**, never horizontally, with **one option pre-selected**; tapping the label selects it too ([adjacent label text](../sources/m3/components_radio-button.md#adjacent-label-text), [placement](../sources/m3/components_radio-button.md#placement), [behavior](../sources/m3/components_radio-button.md#behavior)).
+- Once one is selected the group **can't be cleared**: to let people opt out, add a **Not applicable** option or a separate **Clear selection**. (The accessibility tab allows a group to start with none selected; the placement guidance pre-selects one.) A choice **takes effect at once**, unless it's in a dialog or page that is saved ([interaction & style](../sources/m3/components_radio-button.md#interaction--style), [behavior](../sources/m3/components_radio-button.md#behavior)).
+- **No density by default** ([avoid applying density by default](../sources/m3/components_radio-button.md#avoid-applying-density-by-default)).
 - **Keyboard**: the group is **one Tab stop**. **Tab** lands on the selected button (the first if none is selected), **Shift+Tab** on the selected one (the last if none). **Arrows** move focus **and** selection, wrapping from last to first. **Space** selects the focused button ([keyboard navigation](../sources/m3/components_radio-button.md#keyboard-navigation), [initial focus](../sources/m3/components_radio-button.md#initial-focus)).
 - **Accessible names**: the group is a **radio group** named by its title; each button by its adjacent label ([labeling elements](../sources/m3/components_radio-button.md#labeling-elements)).
 
@@ -99,32 +107,46 @@ Icon 20; selected `primary`, unselected `on-surface-variant` (*tokens* `RadioBut
 ([switch → measurements](../sources/m3/components_switch.md#measurements); colours *tokens* `SwitchTokens`)
 
 - A **binary** setting (on/off, true/false) that **takes effect immediately, without Save**; **never two opposing options** (use a connected button group) ([switch → usage](../sources/m3/components_switch.md#usage)).
-- **Always an inline label** saying what it controls when on; an icon in the handle is optional and must be unambiguous ([label text](../sources/m3/components_switch.md#label-text), [anatomy](../sources/m3/components_switch.md#anatomy)).
+- **Always an inline label** (`on-surface`; supporting text `on-surface-variant`), short, saying what it controls when on; **never text inside the switch**. An icon in the handle is optional and must show on or off unambiguously (a check and an X, not a moon) ([label text](../sources/m3/components_switch.md#label-text), [icon](../sources/m3/components_switch.md#icon-optional), [adjacent text label color](../sources/m3/components_switch.md#adjacent-text-label-color)).
+- **A switch never replaces a button** (a call to action is a button), and never selects several options that need saving (checkboxes) ([alternate selection controls](../sources/m3/components_switch.md#alternate-selection-controls)).
+- The handle grows when pressed, dragged or toggled, and its hover area grows on hover; **no density by default** ([interaction & style](../sources/m3/components_switch.md#interaction--style), [avoid applying density by default](../sources/m3/components_switch.md#avoid-applying-density-by-default)).
 - **Keyboard**: focus lands on the **handle**; **Space** or **Enter** toggles it ([keyboard navigation](../sources/m3/components_switch.md#keyboard-navigation), [initial focus](../sources/m3/components_switch.md#initial-focus)).
 - **Accessible name**: the adjacent label. When it's ambiguous ("Photo album"), make the visible label more descriptive rather than adding different hidden text ([labeling elements](../sources/m3/components_switch.md#labeling-elements)).
 
 ## Chips
 
-| Chip | Container | Selected | Label | Icons |
-| --- | --- | --- | --- | --- |
-| Assist | flat: `outline-variant` 1; elevated: `surface-container-low`, elevation 1 | — | `on-surface` | leading 18, `primary` |
-| Filter | flat: `outline-variant` 1 (none when selected); elevated: `surface-container-low` | `secondary-container`, content `on-secondary-container` | `on-surface-variant` | leading `primary` unselected; trailing `on-surface-variant` |
-| Input | `outline-variant` 1 | `secondary-container` / `on-secondary-container` | `on-surface-variant` | leading 18 or avatar 24 (round); trailing 18 |
-| Suggestion | flat: `outline-variant` 1; elevated: `surface-container-low` | — | `on-surface-variant` | leading 18, `primary` |
+M3 Expressive keeps two chips, **filter** and **input**, with new corners and colours. **Assist and suggestion chips are no longer recommended: use XS buttons** ([actions](actions.md#buttons)), square, outlined or elevated. Baseline chips are still available but lack the new shape and colour ([chips → M3 Expressive update](../sources/m3/components_chips.md#m3-expressive-update), [variants](../sources/m3/components_chips.md#variants), [chips vs. buttons in expressive](../sources/m3/components_chips.md#chips-vs-buttons-in-expressive)).
 
-All **32** high, **8** corners, label large (*tokens* `AssistChipTokens`, `FilterChipTokens`, `InputChipTokens`, `SuggestionChipTokens`). Label start-aligned; side padding **16** without an icon, **8** on a side with an icon; **8** between elements. An input chip with an avatar: left padding 4, right padding 8 (the page's labels) ([assist](../sources/m3/components_chips.md#assist-chip-measurements), [filter](../sources/m3/components_chips.md#filter-chip-measurements), [input](../sources/m3/components_chips.md#input-chip-measurements), [suggestion chip measurements](../sources/m3/components_chips.md#suggestion-chip-measurements)).
+| Part | Filter and input chips (expressive) |
+| --- | --- |
+| Container | **32** high; corners **12** unselected, **full** when selected, 8 while pressed; outlined: `outline-variant` 1 (none when selected); elevated: `surface-container-low` |
+| Selected | `secondary-container`; label and icons `on-secondary-container` |
+| Unselected | label and icons `on-surface-variant`, label large |
+| Icons | leading 18; avatar 24, round; trailing 18 |
+| People chip | an input chip with an avatar, **fully round** selected and unselected |
+| Padding | sides **16** (filter) or **12** (input) without an icon, **8** beside an icon, **4** beside an avatar; **4** between elements |
 
-- **Chips aren't buttons**: chips are dynamic, contextual options in a **set** (forking paths); buttons are persistent steps forward (no more than 3 together) ([chips → chips aren't buttons](../sources/m3/components_chips.md#chips-arent-buttons)).
-- **Variants**: **assist** for smart or automated actions (start with a verb: Add to calendar; may change Save → Saved); **filter** for filtering a collection; **input** for pieces of information the user entered (a contact in To); **suggestion** for generated suggestions (a reply) ([variants](../sources/m3/components_chips.md#variants)).
-- **Label 20 characters or fewer**, button typography; drop articles to save space ([label text](../sources/m3/components_chips.md#label-text)).
-- **Elevate only over an image or busy background**; on a plain page use the outline; **never use elevation for the pressed state** (use the ripple) ([container](../sources/m3/components_chips.md#container)).
-- **Trailing icon**: input and filter chips only; **required on input chips (remove)**, optional on filter chips (remove or open a menu). A secondary action needs a **48×48** target, for example with an 88 minimum chip width ([trailing icon](../sources/m3/components_chips.md#trailing-icon-optional-input-and-filter-chips-only)).
-- **Filter chips**: nouns for what to **include** (never "Exclude images"); selected ones show a leading **check mark**; all chip sets on a page are **either single-select or multi-select**; on compact the **whole chip** opens its menu; **never a single option**; more than two rows scroll sideways ([filter chips](../sources/m3/components_chips.md#filter-chips)).
-- **Input chips** can be edited (back to text), selected and deleted with Backspace, reordered or moved; inline in a field, in a list, or scrolling sideways ([input chips](../sources/m3/components_chips.md#input-chips), [placement](../sources/m3/components_chips.md#placement)).
-- **Assist chips** sit after the primary content ([assist chips](../sources/m3/components_chips.md#assist-chips)).
-- **Keyboard**: **Tab** reaches the chip or chip group, **arrows** move between chips, **Space** or **Enter** activates, selects or deselects, **Backspace** or **Delete** removes a focused input chip ([keyboard navigation](../sources/m3/components_chips.md#keyboard-navigation)).
-- **Accessible names**: the chip's label text; icons and images inside are hidden. A remove action gets its own name, "Remove {chip}". A chip with only a remove icon is **one** focusable element; a chip with a second action (select and remove) is **two** ([labeling elements](../sources/m3/components_chips.md#labeling-elements), [input chip remove action](../sources/m3/components_chips.md#input-chip-remove-action)).
-- **Show that chips are interactive** by something besides their look: a label before the set (Select type) or page context (Filter results) ([showing chip interactivity](../sources/m3/components_chips.md#showing-chip-interactivity)).
+(*tokens* `ChipsTokens`; [measurements](../sources/m3/components_chips.md#measurements), [configurations](../sources/m3/components_chips.md#configurations), [baseline vs. expressive values](../sources/m3/components_chips.md#measurements-1))
+
+Baseline chips: 32 high, corners 8 (people chips round), label large; sides 16 without an icon, 8 with one; 8 between elements; assist and filter leading icons `primary`, assist label `on-surface` (*tokens* `AssistChipTokens`, `FilterChipTokens`, `InputChipTokens`, `SuggestionChipTokens`; [baseline chips](../sources/m3/components_chips.md#baseline-chips)).
+
+Open: the page's table gives **4** for the side padding beside an icon in expressive chips, while `ChipsTokens` give 8 (`PaddingLeadingWithLeadingIcon`, `PaddingTrailing`); check the chips specs page in a browser before choosing ([measurements](../sources/m3/components_chips.md#measurements-1)).
+
+- **Buttons for primary choices** (starting or ending a task), **chips for secondary ones** (refining results, extra options) ([usage](../sources/m3/components_chips.md#usage)).
+- **Variants**: **filter** to narrow down results (an alternative to button groups or checkboxes over a list or search results); **input** for content the person entered (a contact in To) ([choosing a chip](../sources/m3/components_chips.md#choosing-a-chip)).
+- **Label 20 characters or fewer**; drop articles to save space ([label text](../sources/m3/components_chips.md#label-text)).
+- **Elevate only over an image or busy background**; on a plain page use the outline; **never use elevation for the pressed state** (use the ripple) ([shadows & elevation](../sources/m3/components_chips.md#shadows--elevation)).
+- **Multi-action**: a filter chip may select (left target) and open a menu (right); an input chip selects (left) and removes (right). **Each action has a 48×48 target**; a multi-action chip is at least **88** wide ([multi-action component](../sources/m3/components_chips.md#multi-action-component), [trailing icon](../sources/m3/components_chips.md#trailing-icon)).
+- **Trailing icon**: **required on input chips (remove)**, optional on filter chips (remove or open a menu); its target never gets in the way of the chip's main action ([trailing icon](../sources/m3/components_chips.md#trailing-icon)).
+- **Filter chips**: nouns for what to **include** (never "Exclude images"); a leading **check mark** may show selection; all chip sets on a page are **either single-select or multi-select**; on compact the **whole chip** opens its menu; **never a single option** ([filter chips](../sources/m3/components_chips.md#filter-chips)).
+- **Input chips**: text the person types becomes chips; editable when selected; **Backspace** before a chip selects it, a second Backspace deletes it; reorder or move between fields; may expand (container transform) to show more ([input chips](../sources/m3/components_chips.md#input-chips)).
+- **Placement**: in a **set**, **8** apart, keeping 48×48 targets; the set scrolls sideways when space is tight, otherwise wraps to the next line; a label that can't fit truncates. Overflowing chips in a text field behave like text: unfocused it shows the start, tapping it jumps to the end. The trailing icon sits at the end side (left in RTL) ([placement](../sources/m3/components_chips.md#placement), [RTL languages](../sources/m3/components_chips.md#rtl-languages)).
+- **Too many for one row**: a leading **Show all** button that reflows the set (pushing content down), or one that opens a menu of all options (content stays put) ([reflow methods](../sources/m3/components_chips.md#reflow-methods)).
+- **Density** is opt-in, never the default ([avoid applying density by default](../sources/m3/components_chips.md#avoid-applying-density-by-default)).
+- **Contrast**: the label **3:1** against the background ([interaction & style](../sources/m3/components_chips.md#interaction--style)).
+- **Keyboard**: **Tab** reaches the chip or chip set, **arrows** move between chips, **Space** or **Enter** activates, selects or deselects, **Backspace** or **Delete** removes a focused input chip ([keyboard navigation](../sources/m3/components_chips.md#keyboard-navigation)).
+- **Roles and names**: role **button**, except single-select chips, role **radio button**; named by the label text; extra actions such as **Remove** get their own label. Only one chip has focus at a time ([labeling elements](../sources/m3/components_chips.md#labeling-elements), [selection](../sources/m3/components_chips.md#selection), [input chip remove action](../sources/m3/components_chips.md#input-chip-remove-action)).
+- **Show that chips are interactive** by something besides their look: a label before the set (Select type), page context (Filter results), the **`outline`** role instead of `outline-variant` (3:1), or an action label or leading icon ([showing chip interactivity](../sources/m3/components_chips.md#showing-chip-interactivity)).
 
 ## Menus
 
@@ -154,20 +176,29 @@ Baseline menu: **112–280** wide, corners 4; items **48** high, 12 side padding
 - **Adaptive**: on compact windows consider a **bottom sheet** instead (more room for items and long labels); on medium and larger windows a menu in context works best and may use submenus ([compact breakpoints](../sources/m3/components_menus.md#compact-breakpoints), [other breakpoints](../sources/m3/components_menus.md#other-breakpoints)).
 - **Motion**: an enter and exit transition tied to the element that opened it, which shows its pressed state; dense products (desktop) may open menus instantly ([appearing](../sources/m3/components_menus.md#appearing)).
 - **Keyboard**: **Tab** reaches the menu; **Space** or **Enter** opens a closed menu or submenu and picks the focused item; **Up** and **Down** open a closed menu and move through an open one; **Left** and **Right** open and close a submenu; a **letter** jumps to the next item starting with it; **Esc** closes. Disabled items take focus but can't be picked; dividers and gaps never take focus ([keyboard navigation](../sources/m3/components_menus.md#keyboard-navigation), [interactability](../sources/m3/components_menus.md#interactability)).
-- **Accessible names**: an item is named by its text; an icon beside the text is **decorative** (hidden) ([labeling elements](../sources/m3/components_menus.md#labeling-elements)).
+- **Selected items** change shape and colour (3:1 against unselected ones); add another cue, such as a **check mark** ([interaction & style](../sources/m3/components_menus.md#interaction--style)).
+- **Focus** goes to the **first item** when it opens; it closes on a choice, **Esc**, a click outside or the system back ([focus](../sources/m3/components_menus.md#focus-1)).
+- Items may show keyboard commands; a text field's dropdown uses dividers rather than groups; **density** on the web only, by reducing top and bottom padding ([menu items](../sources/m3/components_menus.md#menu-items), [gaps & dividers](../sources/m3/components_menus.md#gaps--dividers-optional), [density](../sources/m3/components_menus.md#density)).
+- **Accessible names**: an item is named by its text, role **menu item** on the web; an icon beside the text is **decorative** (hidden) ([labeling elements](../sources/m3/components_menus.md#labeling-elements)).
 
 ## Search
 
 | Part | Value |
 | --- | --- |
 | Search bar | 56 high, **360–720** wide, fully round, `surface-container-high`, elevation 3; label start-aligned; 4 between the icons' targets and the label; text `on-surface` body large; leading icon `on-surface`, trailing `on-surface-variant`; avatar 30 |
-| Search view | `surface-container-high`; docked: **360–720** wide, **240** high up to **⅔** of the screen, corners 28, header 56; full-screen: full width and height, corners 0, header 72 |
+| Focused search, contained style | full-screen: full width and height, background `surface-container-low`, the bar 56 high with 12 margins; docked: **360–720** wide, **240** high up to **⅔** of the screen, `surface-container-high`, the bar fully round, the results 2 below it with corners 12; bar padding 16 at each end, 4 between the icons' targets and the label |
+| Focused search, divided style (baseline) | a divider (`outline`) between the bar and the results; docked corners 28, header 56; full-screen corners 0, header 72 |
 
-([search → measurements](../sources/m3/components_search.md#measurements); colours *tokens* `SearchBarTokens`, `SearchViewTokens`)
+([search → measurements](../sources/m3/components_search.md#measurements), [focused search](../sources/m3/components_search.md#focused-search), [color](../sources/m3/components_search.md#color); colours and the contained values *tokens* `SearchBarTokens`, `SearchViewTokens`)
+
+**Contained** is the recommended style; **divided** is baseline, not recommended ([style](../sources/m3/components_search.md#style)).
 
 - **Entry points**: a **search bar** to search one view ("Search your messages"); a **search app bar** when search is the main, global function; a **search icon button** when it's secondary ([search → usage](../sources/m3/components_search.md#usage)).
 - **Focused search**: suggestions may show before typing, results while typing or after; both in a **list**, optionally with icons, category labels, avatars and filter chips; gaps group them ([usage](../sources/m3/components_search.md#usage), [gaps](../sources/m3/components_search.md#gaps)).
-- **Layouts**: **docked** (a list below the bar, a scrim over the content) or **full-screen** ([placement](../sources/m3/components_search.md#placement)).
+- **Layouts**: **docked** (a list below the bar, a scrim over the content), best on medium and expanded windows, or **full-screen**, the default on compact; swap between them by window size ([focused search layouts](../sources/m3/components_search.md#focused-search-layouts), [adaptive design](../sources/m3/components_search.md#adaptive-design)).
+- When search is the primary action, focused search can be its own destination in the navigation bar ([focused search](../sources/m3/components_search.md#focused-search-1)).
+- **Icons**: leading, a navigation icon button (menu, back) or a non-functional search icon; trailing, **one or two** (voice search, location or profile, an overflow menu, a decorative search icon), an avatar with at most one other; focused search may show a **clear** icon. The **back** icon releases focus and dismisses suggestions ([icons & icon buttons](../sources/m3/components_search.md#icons--icon-buttons), [behavior → focused search](../sources/m3/components_search.md#focused-search-3)).
+- **Hinted text** says what can be searched (Search your messages) and is replaced by the input. The bar stays in its pane, near what it searches, and scales with it ([text](../sources/m3/components_search.md#text), [adaptive design](../sources/m3/components_search.md#adaptive-design)).
 - The bar sits at the **top**; margins **24 unfocused, 12 focused** in the contained style (recommended), keeping its shape ([anatomy](../sources/m3/components_search.md#search-bar-container)).
 - **Running a search**: type and press **Enter**, or pick a suggestion or result. Results are a list below the bar that scrolls beneath it; the query stays visible but loses focus; a search icon or a **Results** label says what's shown. The bar either scrolls away and comes back on scrolling up, or stays fixed at the top ([search results](../sources/m3/components_search.md#search-results), [scroll](../sources/m3/components_search.md#scroll)).
 - **Keyboard**: **Tab** and **Shift+Tab** move between elements, starting at the first one (often a leading icon button or the field); **Space** or **Enter** activates the field; **arrows** move through the results ([keyboard navigation](../sources/m3/components_search.md#keyboard-navigation), [initial focus](../sources/m3/components_search.md#initial-focus)).
@@ -180,7 +211,7 @@ Baseline menu: **112–280** wide, corners 4; items **48** high, 12 side padding
 | --- | --- |
 | Track | 16 high, fully round; active `primary`, inactive `secondary-container` |
 | Handle | 4 wide, 44 high, `primary`, 6 from the track |
-| Stops | 4 dots, `secondary-container` |
+| Stops | 4 dots; `on-secondary-container` on the inactive track, `on-primary` on the active one (*tokens* `InactiveStopIndicatorContainerColor`, `ActiveStopIndicatorContainerColor`) |
 | Value | `inverse-surface` / `inverse-on-surface`, label large |
 
 (*tokens* `SliderTokens`, which match the XS size below; M3 Expressive also adds sizes XS–XL and vertical sliders, [M3 Expressive update](../sources/m3/components_sliders.md#m3-expressive-update))
@@ -199,7 +230,11 @@ Handle 4 wide and value label 48 × 44 at every size ([sliders → measurements]
 - **Standard** (from zero), **centred** (zero or default in the middle), **range** (min and max); **no vertical range sliders** ([usage](../sources/m3/components_sliders.md#usage)).
 - The value shows while dragging (one at a time on a range); not needed when shown elsewhere; a separate text field may mirror it and comes right after it in tab order ([value](../sources/m3/components_sliders.md#value)).
 - **Stops** for preset values (the handle snaps); not too many. A stop at the end of the inactive track keeps 3:1 contrast ([stop indicators](../sources/m3/components_sliders.md#stop-indicators)).
-- Values increase left to right, reversed in RTL ([track](../sources/m3/components_sliders.md#track)).
+- Values increase left to right, reversed in RTL; active and inactive tracks are always the same size ([track](../sources/m3/components_sliders.md#track), [size](../sources/m3/components_sliders.md#size)).
+- **Sizes**: larger ones for bigger targets and emphasis; **XL only for a hero moment** where the slider is the page's focus. S–XL are presets on Android Views only, tokens elsewhere ([size](../sources/m3/components_sliders.md#size), [configurations](../sources/m3/components_sliders.md#configurations)).
+- **Inset icon**: standard sliders of size **M, L or XL** only (track 40 or more), never on centred or range sliders; it moves to the inactive track when the active one is too short, and may change at zero (volume → mute) ([inset icon](../sources/m3/components_sliders.md#inset-icon)).
+- Icons or text outside the slider (− and +) can show the range instead of stops ([stop indicators](../sources/m3/components_sliders.md#stop-indicators)).
+- While pressed or dragged the handle **narrows** and the value appears ([interaction & style](../sources/m3/components_sliders.md#interaction--style)).
 - **Input**: drag the handle, select a point on the track, or use the keyboard ([select & drag](../sources/m3/components_sliders.md#select--drag), [select jump](../sources/m3/components_sliders.md#select-jump), [select & arrow](../sources/m3/components_sliders.md#select--arrow)).
 - **Keyboard**: **Tab** lands on the **handle**; **arrows** change the value by one value or stop; **Space** with the arrows by a larger interval; **Home** and **End** jump to the first and last values ([keyboard navigation](../sources/m3/components_sliders.md#keyboard-navigation), [focus and navigation](../sources/m3/components_sliders.md#focus-and-navigation)).
 - **Accessible name**: the adjacent label; role **slider** ([labeling elements](../sources/m3/components_sliders.md#labeling-elements)).
@@ -215,7 +250,7 @@ New in M3 Expressive: a vertical list of values the user scrolls or types into, 
 | Medium | 3 | 144 |
 | Large | 4 | 186 |
 
-([sizing](../sources/m3/components_scroll-fields.md#sizing))
+([sizing](../sources/m3/components_scroll-fields.md#sizing)) Colours: container `surface-container-lowest` with an `outline`; values `on-surface`; the selected field, its active value and the cursor `primary`. It supports high contrast mode ([color](../sources/m3/components_scroll-fields.md#color), [high contrast](../sources/m3/components_scroll-fields.md#high-contrast)).
 
 - **For picking from a list**, best for numbers: distance, weight, temperature; next to other controls (a button group) for finer filters. **For a time, use a time picker** ([usage](../sources/m3/components_scroll-fields.md#usage)).
 - **Label each field** when several sit side by side and track different values ([usage](../sources/m3/components_scroll-fields.md#usage)).
@@ -237,13 +272,21 @@ New in M3 Expressive: a vertical list of values the user scrolls or types into, 
   ([docked date picker](../sources/m3/components_date-pickers.md#docked-date-picker-1), [modal date picker](../sources/m3/components_date-pickers.md#modal-date-picker-1), [modal date input](../sources/m3/components_date-pickers.md#modal-date-input-1))
 - Modal date picker (*tokens* `DatePickerModalTokens`): 360×568, `surface-container-high`, corners 28, elevation 3; days 40, round; selected `primary` / `on-primary`; today outlined 1 `primary`; range `secondary-container`; years 72 × 36 with a round state layer.
 - Modal date input (*tokens* `DateInputModalTokens`): 328×512, corners 28, header 120.
+- **Fixed size**: docked and modal date pickers don't scale up on larger windows ([responsive layout](../sources/m3/components_date-pickers.md#responsive-layout)).
+- When a date needs no calendar, the modal date input can be the default view, or a form can use a text field with hint text ([modal date input → usage](../sources/m3/components_date-pickers.md#usage-1)). A range picker scrolls months vertically ([date range selection](../sources/m3/components_date-pickers.md#date-range-selection)).
+- All targets **48 × 48**; no added density ([interaction & style](../sources/m3/components_date-pickers.md#interaction--style)).
 - **Time pickers** ([time pickers → usage](../sources/m3/components_time-pickers.md#usage)):
   - **Scroll**: compact, inline or on a sheet, menu or dialog; keeps surrounding content visible.
   - **Input**: keyboard entry, inline or modal; **both other pickers toggle to it** (keyboard icon) for accessible entry.
   - **Dial**: the most engaging, **modal only**; not for granular values (milliseconds).
   - Follows the **24-hour** setting (no AM/PM, an inner dial).
   - **Only when any minute can be chosen**; preset times use something simpler, such as buttons.
-- Dial picker (*tokens* `TimePickerTokens`): `surface-container-high`, corners 28, elevation 3; dial 256, `surface-container-highest`; selector `primary`, handle 48.
+- **M3 Expressive** added the scroll picker and restyled input and dial pickers (higher-contrast fields and dial selector, expressive AM/PM buttons, no "Select time" label); **baseline input and dial pickers are no longer recommended**. Expressive colours: fields `surface-container-lowest` with `on-surface` values, selected `primary-container` / `on-primary-container`, the dial selector `primary` ([time pickers → M3 Expressive update](../sources/m3/components_time-pickers.md#m3-expressive-update), [baseline variants](../sources/m3/components_time-pickers.md#baseline-variants), [color](../sources/m3/components_time-pickers.md#color)).
+- **Placement**: **inline** whenever possible (it can show and hide); on touch devices a scroll picker in a **menu** when inline won't fit; a modal only when the UI is too busy, with a container in front of a scrim (inline needs no container) ([placement](../sources/m3/components_time-pickers.md#placement), [container](../sources/m3/components_time-pickers.md#container-modal)).
+- **Adaptive**: scroll and input pickers resize evenly to their container; a dial picker **never scrolls or gets cut off**: it swaps to the horizontal layout with more width or less height, or to a scroll or input picker when height is very limited or zoomed in ([adaptive design](../sources/m3/components_time-pickers.md#adaptive-design)).
+- **Behaviour**: the dial opens with the hour selected, then moves to minutes; input errors show below the picker, highlighting the wrong field; a modal closes on **OK** (confirm) or **Cancel** or the scrim (discard). The input toggle is always present: keyboard icon to input, clock icon back to the dial, swipe icon back to scroll ([behavior](../sources/m3/components_time-pickers.md#behavior), [toggling to input selector](../sources/m3/components_time-pickers.md#toggling-to-input-selector), [input toggle button](../sources/m3/components_time-pickers.md#input-toggle-button)).
+- **Customising**: larger or narrower type needs taller scroll fields, keeping neighbouring values at least half visible; custom colours keep contrast for active and inactive values ([customization](../sources/m3/components_time-pickers.md#customization)).
+- Baseline dial picker (*tokens* `TimePickerTokens`): `surface-container-high`, corners 28, elevation 3; dial 256, `surface-container-highest`; selector `primary`, handle 48.
 - **Date picker behaviour**: the docked picker offers typing and the calendar at once and opens **just below its field**; the modal picker swipes months and scrolls years, and tapping the year opens the year list; months and years also step with back and next arrows or a dropdown. A **range** picks a start and an end date, with the days between joined by a subtle highlight. A modal picker closes on **OK**, **Cancel** or a click outside, and keeps focus until then; the full-screen one adds a close (X) button and **Save** ([docked behavior](../sources/m3/components_date-pickers.md#behavior), [month selection](../sources/m3/components_date-pickers.md#month-selection), [date range selection](../sources/m3/components_date-pickers.md#date-range-selection), [selection](../sources/m3/components_date-pickers.md#selection), [appearing and disappearing](../sources/m3/components_date-pickers.md#appearing-and-disappearing)).
 - **Date input accessibility** ([date pickers → accessibility](../sources/m3/components_date-pickers.md#date-entry-methods)):
   - Two ways in: **typing in the field**, or the picker, whose **only entry point is the calendar icon**; each input is its own Tab stop.
@@ -257,7 +300,7 @@ New in M3 Expressive: a vertical list of values the user scrolls or types into, 
   - **Text input is required** next to the scroll and dial pickers (the built-in toggle) ([interaction & style](../sources/m3/components_time-pickers.md#interaction--style)).
   - Targets: a scroll field's inactive values **48** high; AM/PM, the input toggle and each dial item **48 × 48** ([targets](../sources/m3/components_time-pickers.md#targets)).
   - **Focus** starts on the **hour** field. **Tab** and **Shift+Tab** move between hour, minute and AM/PM; **arrows** move between hours or minutes, switch AM and PM, and step a scroll field; **Space** or **Enter** activates, allows typing a number, and confirms. On the dial, focus starts at hour 12 or minute 0; **Right** or **Down** go clockwise, **Left** or **Up** counter-clockwise ([keyboard navigation](../sources/m3/components_time-pickers.md#keyboard-navigation), [initial focus](../sources/m3/components_time-pickers.md#initial-focus), [dial navigation](../sources/m3/components_time-pickers.md#dial-navigation)).
-  - **Names**: "Hour" and "Minute" for the fields; AM/PM is a **radio group**; dial values read "Hour 7 of 12" (12-hour), "Hour 23" (24-hour), "Minute 24 of 60"; the toggle reads "Toggle input picker" (or dial, scroll) ([labeling elements](../sources/m3/components_time-pickers.md#labeling-elements)).
-- Time picker sizes ([time pickers → measurements](../sources/m3/components_time-pickers.md#measurements-1)): both pickers size to their content, headline start-aligned, **24** padding on every side.
+  - **Names**: "Hour" and "Minute" for the fields, which are **text inputs** in the input picker, **rotors** in the scroll picker and **toggles** in the dial picker; AM/PM is a **radio group**; dial values read "Hour 7 of 12" (12-hour), "Hour 23" (24-hour), "Minute 24 of 60"; the toggle reads "Toggle input picker" (or dial, scroll) ([labeling elements](../sources/m3/components_time-pickers.md#labeling-elements)).
+- Baseline time picker sizes (the expressive ones are only in pictures) ([time pickers → baseline measurements](../sources/m3/components_time-pickers.md#measurements-1)): both pickers size to their content, headline start-aligned, **24** padding on every side.
   - **Input**: hour and minute fields 96 × 72; the AM/PM selector 52 × 72.
   - **Dial**: hour and minute selectors 96 × 80 (114 wide in the vertical 24-hour layout); the AM/PM selector 52 × 80 in its vertical layout, 216 × 38 in its horizontal one; dial 256, its handle 48, centre dot 8, track 2.

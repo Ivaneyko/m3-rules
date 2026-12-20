@@ -2,7 +2,7 @@
 
 > Building for everyone with everyone
 
-slug: building-for-all  |  updated: 2026-07-17T04:57:38.755Z
+slug: building-for-all  |  updated: 2026-07-17T04:57:22.302Z
 
 <!-- section: User needs -->
 

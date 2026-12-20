@@ -1,6 +1,6 @@
 # Toolbars
 
-slug: toolbars  |  updated: 2026-07-28T08:14:45.120Z
+slug: toolbars  |  updated: 2026-07-28T08:14:38.340Z
 
 <!-- section: Overview -->
 

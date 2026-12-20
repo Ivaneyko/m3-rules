@@ -1,6 +1,6 @@
 # Sliders
 
-slug: sliders  |  updated: 2026-07-17T07:13:18.037Z
+slug: sliders  |  updated: 2026-07-17T07:12:59.594Z
 
 <!-- section: Overview -->
 

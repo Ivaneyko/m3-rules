@@ -2,7 +2,7 @@
 
 > Styles are the visual aspects of a UI that give it a distinct look and feel. They can be customized by changing your Material theme.
 
-slug: styles  |  updated: 2026-07-17T05:32:35.561Z
+slug: styles  |  updated: 2026-07-17T05:32:30.021Z
 
 <!-- section: Tab 1 -->
 

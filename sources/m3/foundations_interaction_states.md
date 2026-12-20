@@ -2,7 +2,7 @@
 
 > States show the interaction status of a component or UI element
 
-slug: interaction-states  |  updated: 2026-07-17T05:30:22.307Z
+slug: interaction-states  |  updated: 2026-07-17T05:30:14.238Z
 
 <!-- section: Overview -->
 

@@ -2,7 +2,7 @@
 
 > Selection is how people interact with UI elements or choose which items to act on
 
-slug: selection  |  updated: 2026-07-17T05:28:53.854Z
+slug: selection  |  updated: 2026-11-30T22:14:35.585Z
 
 <!-- section: Tab 1 -->
 
@@ -12,8 +12,19 @@ slug: selection  |  updated: 2026-07-17T05:28:53.854Z
 
 ## Resources
 
-Type | Link | Status |
-Design | [Design Kit (Figma)](http://goo.gle/m3-design-kit) | Available |
+Type
+ |
+Link
+ |
+Status
+ |
+
+Design
+ |
+[Design Kit (Figma)](https://goo.gle/m3-design-kit)
+ |
+Available
+ |
 
 ## Selection indicators
 
@@ -46,7 +57,7 @@ The following components use an active indicator to represent which item is curr
 
 The color and shape of the active indicator varies between components. In these components, only one item should be selected at a time.
 
-_footer: Selected components with active indicators:  - Tab - Navigation drawer_
+_footer: Selected components with active indicators:  - Tab  - Expanded navigation rail_
 _altText: Tabs and navigation drawer with one destination item selected. Selection is identified with an active indicator._
 
 ## Types of selection
@@ -61,7 +72,7 @@ On touch devices, select items using:
 _footer: Items in a list selected via touch_
 _altText: Touch used to select 3 list items one after another._
 
-### Entering and exiting selection mode
+### Entering & exiting selection mode
 
 To select an item and enter selection mode, long press the item or use a shortcut, such as tapping the item’s avatar. To select additional items, tap each of them.
 
@@ -72,7 +83,7 @@ _altText: List items are tapped to select and unselect them._
 
 ### Larger selections
 
-To select multiple items simultaneously, long press and drag across items. Don’t use this gesture combination if it is already in use to pick up and move items, like cards.
+To select multiple items simultaneously, long press and drag across items. Don’t use this gesture combination if it's already in use to pick up and move items, like cards.
 
 _footer: **Long press** and **drag** can be used together to select items in batches_
 _altText: Long press and drag used to select multiple images in a photo feed._

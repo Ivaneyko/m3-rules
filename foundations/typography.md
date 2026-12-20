@@ -1,6 +1,6 @@
 # Typography
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). On the web `1sp` is `1px`.
+Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). On the web `1sp` is `1px`.
 
 ## The type scale
 
@@ -55,7 +55,7 @@ All values from [TypeScaleTokens.kt](../sources/tokens/base/TypeScaleTokens.kt),
 
 ## Typefaces
 
-- Two typeface tokens: **brand** for the larger styles (display, headline; the tokens also give title large the brand face) to focus on expression, and **plain** for the smaller ones (body, label) to focus on readability. Roboto is the default for both ([customize the typeface](../sources/m3/styles_typography.md#customize-the-typeface), [TypeScaleTokens.kt](../sources/tokens/base/TypeScaleTokens.kt)).
+- Two typeface tokens: **brand** for the larger styles (display, headline; the tokens also give title large the brand face) to focus on expression, and **plain** for the smaller ones (body, label) to focus on readability. Roboto is the default for both ([customize the typeface](../sources/m3/styles_typography.md#customize-the-typeface), [TypeScaleTokens.kt](../sources/tokens/base/TypeScaleTokens.kt)). The Compose tokens also name **Roboto Flex** as the variable brand and plain face and add a **semibold** (600) weight ([TypefaceTokens.kt](../sources/tokens/base/TypefaceTokens.kt)).
 - Replacing Roboto is allowed, to express a brand ([customize the typeface](../sources/m3/styles_typography.md#customize-the-typeface)).
 - When customising styles: change the brand and plain tokens for a new typeface, adjust line height and letter spacing, and **avoid changing the type size**, which affects how components render and reflow. Do the same for the emphasized styles. A customised scale may stop receiving Material's typography token updates ([customizing type styles](../sources/m3/styles_typography.md#customizing-type-styles)).
 - When a product needs other sizes, it may add, remove or change styles. Material's scale is Major Second (1.125) from a 14 base; keep clear differences between sizes ([customizing your type scale](../sources/m3/styles_typography.md#customizing-your-type-scale)).

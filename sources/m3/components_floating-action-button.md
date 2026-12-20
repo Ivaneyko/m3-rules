@@ -1,6 +1,6 @@
 # FABs
 
-slug: fab  |  updated: 2026-07-27T13:59:42.096Z
+slug: fab  |  updated: 2026-12-02T22:38:27.797Z
 
 <!-- section: Overview -->
 
@@ -264,7 +264,7 @@ The FAB is the smallest size, and is best used in compact windows where other ac
 
 The medium FAB is recommended for most situations, and works best in compact and medium windows. Use it for important actions without taking up too much space. 
 
-A large FAB is useful in any window size when the layout calls for a clear and prominent primary action, but is best suited for expanded and larger breakpoints, where its size helps draw attention.
+A large FAB is useful in any breakpoint when the layout calls for a clear and prominent primary action, but is best suited for expanded and larger breakpoints, where its size helps draw attention.
 
 _footer: Use a medium FAB in most breakpoints_
 _altText: A medium FAB over an email app UI._
@@ -375,7 +375,7 @@ While FABs should be relevant to screen content, they aren't attached to the sur
 **Reappearance**The FAB should only reappear if it's relevant to the new screen. It should reappear in the same position, if possible.
 
 _footer: FAB animating on screen_
-_altText: FAB appearing from the bottom of the screen, moving to a position above the  navigation bar._
+_altText: FAB appearing from the bottom of the screen, moving to a position above the navigation bar._
 
 ### Expanding
 

@@ -2,6 +2,27 @@
 
 Each version is a git tag (`vX.Y.Z`) on `main`; `npm run sync` copies a tagged version into a project. A minor version adds rules, files or sections; a patch version fixes or completes existing rules.
 
+## 0.3.0 (2026-12-20)
+
+The snapshot refreshed to m3.material.io content version `2026-12-17_12-20-16` and the current Compose tokens, and every component page read again in full ([#24](https://github.com/Ivaneyko/m3-rules/issues/24)).
+
+### Changed
+
+- **Chips** in `components/inputs.md`: M3 Expressive keeps filter and input chips with new corners (12, full when selected) and colours; **assist and suggestion chips become XS buttons**. Multi-action targets, placement, reflow, roles (radio button for single-select chips).
+- **Text fields**: the expressive restyle (no active indicator, rounded corners, label inside, `surface-container` fill), filled by default and outlined only for contrast, one variant per page, 20 between fields, connected fields, the alert role for errors; the baseline values kept beside them.
+- **Required fields** in `patterns/forms.md` and `components/inputs.md`: every required field is identified, by a note, "Required"/"Optional" supporting text or asterisks. This replaces 0.2.2's rule that a form of only required fields marks none.
+- **Buttons**: text buttons are `primary` in the tokens too; XS side padding 12 and icon gap 4; selected toggle shapes; button group spacing per size and no standard icon or text buttons in a group; split button colour styles; large FAB and extended FAB sizes and colour styles; surface FABs no longer recommended.
+- **Lists, cards, carousel, dialogs, sheets, dividers**: trailing icons show status only, slots, selection modes, swipe on Android Views only; cards scroll inside only on desktop; carousel item text and counts; the full-screen dialog's confirm is never disabled; bottom sheet drag handle padding 16 and resizing without dragging; side sheets always have a close button; dividers are decorative.
+- **Snackbar, tooltips, progress and loading indicators**: placement per window size, plain tooltip token sizes, circular indicators 24–240, loading indicator size and pull-to-refresh.
+- **Checkbox, radio, switch, menus, slider, search, date and time pickers**: label colours and density; radio groups can't be cleared; selected menu items and focus; slider inset icons and stop colours; contained search recommended; expressive time pickers, baseline input and dial pickers no longer recommended.
+- **Tabs, toolbars, app bars, navigation bar, rail and drawer**: tab heights and divider colour (an Open note), toolbar colours for both variants, search app bar sizes, navigation drawer colours and closing.
+- `SKILL.md` → M3 Expressive at a glance lists the newly replaced components; `foundations/typography.md` names Roboto Flex and the semibold weight from the tokens; `foundations/input-methods.md` adds text selection and Esc details.
+- `scripts/refresh-base-tokens.mjs` and `scripts/refresh-tokens.mjs` read `StateLayerTokens.kt` (androidx removed `StateTokens.kt`); `component-tokens.md` explains `MeasurementTokens`.
+
+### Open
+
+- Expressive text fields: "fully round" or 16 corners, no height, no focused state in text; chip padding beside an icon (4 or 8); tab heights (47/63 or 48/64); the small extended FAB's label (title medium or label large).
+
 ## 0.2.2 (2026-12-10)
 
 A form whose every field is required ([#22](https://github.com/Ivaneyko/m3-rules/issues/22)).

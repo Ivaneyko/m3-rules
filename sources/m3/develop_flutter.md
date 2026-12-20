@@ -2,7 +2,7 @@
 
 > A framework for building beautiful, natively compiled applications from a single codebase. Support is available for Material Design 3.
 
-slug: flutter  |  updated: 2026-07-17T05:06:20.633Z
+slug: flutter  |  updated: 2026-07-17T05:05:15.470Z
 
 <!-- section: Tab 1 -->
 

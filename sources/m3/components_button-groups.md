@@ -1,6 +1,6 @@
 # Button groups
 
-slug: button-groups  |  updated: 2026-09-16T18:25:16.117Z
+slug: button-groups  |  updated: 2026-09-16T18:22:44.866Z
 
 <!-- section: Overview -->
 

@@ -1,6 +1,6 @@
 # Segmented buttons
 
-slug: segmented-buttons  |  updated: 2026-09-16T18:18:17.328Z
+slug: segmented-buttons  |  updated: 2026-09-16T18:16:25.985Z
 
 <!-- section: Overview -->
 

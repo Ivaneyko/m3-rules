@@ -1,6 +1,6 @@
 # Color
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)).
+Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)).
 
 ## Roles, not colours
 
@@ -52,7 +52,7 @@ Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)).
   | `surface-container-low` | Elevated button, elevated card |
   | `surface-container` | Top and bottom bars |
   | `surface-container-high` | FAB, basic dialog |
-  | `surface-container-highest` | A text field's container, a switch's track when off |
+  | `surface-container-highest` | A baseline text field's container (expressive filled fields use `surface-container`, [inputs → text fields](../components/inputs.md#text-fields)), a switch's track when off |
 
   ([color roles → surface, the default mappings figure](../sources/m3/styles_color_roles.md#surface)). Each component's own role is in its component file.
 

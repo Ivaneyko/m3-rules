@@ -2,7 +2,7 @@
 
 > Create desktop experiences with adaptive layouts and multiple inputs
 
-slug: desktop  |  updated: 2026-11-16T07:30:09.666Z
+slug: desktop  |  updated: 2026-11-16T07:26:16.407Z
 
 <!-- section: Overview -->
 

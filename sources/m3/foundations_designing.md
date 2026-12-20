@@ -2,7 +2,7 @@
 
 > Implement intuitive, accessible layouts, considering structure, color, and flow
 
-slug: designing  |  updated: 2026-07-17T05:01:47.617Z
+slug: designing  |  updated: 2026-07-17T05:00:37.465Z
 
 <!-- section: Overview -->
 

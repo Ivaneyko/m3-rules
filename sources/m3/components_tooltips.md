@@ -1,6 +1,6 @@
 # Tooltips
 
-slug: tooltips  |  updated: 2026-07-17T07:03:02.412Z
+slug: tooltips  |  updated: 2026-12-03T22:59:37.700Z
 
 <!-- section: Overview -->
 
@@ -33,10 +33,10 @@ _altText: 2 variants of tooltips._
 **Shape**: Rich tooltips have more rounded corners
 
 _footer: M2: Rich tooltips have slightly rounded corners_
-_altText: GM2 rich tooltip._
+_altText: M2 rich tooltip._
 
 _footer: M3: Rich tooltips have more rounded corners and support dynamic color_
-_altText: GM3 rich tooltip._
+_altText: M3 rich tooltip._
 
 <!-- section: Specs -->
 
@@ -68,7 +68,7 @@ Value
 
 Container height
  |
-24dp
+24dp min
  |
 
 Padding
@@ -93,10 +93,25 @@ _altText: 4 color roles of a rich tooltip._
 _footer: Rich tooltip padding and size measurements_
 _altText: Measurements of a rich tooltip._
 
-Attribute | Value |
-Top padding | 12dp |
-Bottom padding | 8dp |
-Left and right padding | 16dp |
+Attribute
+ |
+Value
+ |
+
+Top padding
+ |
+12dp
+ |
+
+Bottom padding
+ |
+8dp
+ |
+
+Leading and trailing padding
+ |
+16dp
+ |
 
 ### Rich tooltip configurations
 

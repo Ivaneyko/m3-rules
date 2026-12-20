@@ -1,6 +1,6 @@
 # Search
 
-slug: search  |  updated: 2026-07-27T04:04:05.736Z
+slug: search  |  updated: 2026-12-14T10:24:23.906Z
 
 <!-- section: Overview -->
 
@@ -83,11 +83,11 @@ _altText: M3 search bar._
 _footer: When a person executes a **search**, results appear in a list below the search bar_
 _altText: Typing “Ping” into a search bar reveals a list of email results._
 
-Variant
+**Variant**
  |
-M3
+**M3**
  |
-M3 Expressive
+**M3 Expressive**
  |
 
 Search
@@ -619,7 +619,7 @@ _altText: Search suggestions in docked and full screen layouts._
 
 Search suggestions or results should swap from full-screen in compact windows to docked in larger breakpoints.
 
-_footer: Search suggestions and results should adapt to fit different window sizes_
+_footer: Search suggestions and results should adapt to fit different breakpoints_
 _altText: Animation shows search suggestions adapting from full-screen on mobile to a docked layout as the window size increases._
 
 ## Behavior

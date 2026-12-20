@@ -1,6 +1,6 @@
 # FAB menu
 
-slug: fab-menu  |  updated: 2026-07-17T06:58:41.835Z
+slug: fab-menu  |  updated: 2026-07-17T06:58:33.953Z
 
 <!-- section: Overview -->
 

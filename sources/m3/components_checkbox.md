@@ -1,6 +1,6 @@
 # Checkbox
 
-slug: checkbox  |  updated: 2026-08-12T09:53:04.800Z
+slug: checkbox  |  updated: 2026-08-12T09:52:55.631Z
 
 <!-- section: Overview -->
 

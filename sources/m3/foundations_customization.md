@@ -2,7 +2,7 @@
 
 > Customization creates unique branded products with familiar patterns and accessible interactions
 
-slug: customizing-material  |  updated: 2026-07-17T04:59:31.042Z
+slug: customizing-material  |  updated: 2026-07-17T04:59:25.540Z
 
 <!-- section: Tab 1 -->
 

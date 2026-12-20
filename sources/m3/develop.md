@@ -2,7 +2,7 @@
 
 > Implement Material Design with code and developer documentation for Jetpack Compose, Android Views, Flutter, and the web
 
-slug: develop  |  updated: 2026-11-18T16:11:06.729Z
+slug: develop  |  updated: 2026-11-18T16:07:19.050Z
 
 <!-- section: Overview -->
 

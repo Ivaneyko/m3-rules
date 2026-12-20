@@ -1,6 +1,6 @@
 # Lists
 
-slug: lists  |  updated: 2026-08-06T17:09:16.197Z
+slug: lists  |  updated: 2026-12-08T13:03:06.128Z
 
 <!-- section: Overview -->
 
@@ -152,10 +152,10 @@ _footer: **Multi-action list** items include a primary action, and one or more s
 _altText: A list with 4 items. Each item has 2 trailing icons for additional actions._
 
 _footer: A **single-select list**_
-_altText: A list with 1 item selected._
+_altText: A list with radio buttons and 1 item selected._
 
 _footer: A **multi-select list**_
-_altText: A list with 2 items selected._
+_altText: A list with checkboxes and 2 items selected._
 
 ### List interactions
 
@@ -263,13 +263,10 @@ The **leading** and **trailing** slot positions must be a smaller width than the
 1. **Leading slots** can contain:
 
 -
-Visual elements: Avatar, icon, image, or video thumbnail
+Elements: Avatar, checkbox, icon, image, radio button, switch, or video thumbnail
 
 -
-Selection controls: Checkbox, radio button, or switch
-
--
-Customizations: Badge or larger image
+Customizations: Badge* or larger image
 
 2. **Content slots** must be the largest-width slot and can contain:
 
@@ -277,7 +274,7 @@ Customizations: Badge or larger image
 Default content: Label text, supporting text
 
 -
-Optional add-ons: Badge, icon, in-line label, or more text elements
+Optional add-ons: Badge*, icon, in-line label, or more text elements
 
 -
 Avoid long lines of text to preserve readability
@@ -285,10 +282,12 @@ Avoid long lines of text to preserve readability
 3. **Trailing slots** can contain:
 
 -
-Action elements or text: Icon, icon button, or trailing text
+Elements: Checkbox, icon, icon button, radio button, or switch
 
 -
-Selection controls: Checkbox, radio button, or switch
+Trailing text
+
+* Adding badges isn't supported on web
 
 _footer: The content slot must be the largest section, placed in the middle of the list item_
 _altText: Slot diagram showing slot placement in the middle of the list._
@@ -312,7 +311,7 @@ _altText: 10 list element color roles in light mode and dark mode._
 
 ## States
 
-States are visual representations used to communicate the status of a component or an interactive element. [Learn more about interaction states](/google-material-3/pages/interaction-states/overview)[More on list focus](/m3/pages/lists/accessibility#f7e067e1-722f-40c5-a95a-63929869bf3e)
+States are visual representations used to communicate the status of a component or an interactive element. [Learn more about interaction states](/m3/pages/interaction-states/overview)[More on list focus](/m3/pages/lists/accessibility#f7e067e1-722f-40c5-a95a-63929869bf3e)
 
 ### Default list items
 
@@ -601,10 +600,12 @@ _altText: A list item with a leading image, concise label text “Art events”,
 A leading icon should provide a quick visual cue that relates to the item's label text, helping people scan the list.
 
 **Trailing icon**
-A trailing icon is often used to communicate status or indicate an action, like **Show more**.
+A trailing icon shows an item's status, like locked or pinned. It isn't interactive.
 
-_footer: - Leading icons should relate to the label text  - Trailing icons can communicate an action_
-_altText: Leading icons should relate to the label text A list of items with leading and trailing icons on a mobile device._
+To add a trailing action, use an icon button instead. Use [selection controls](/m3/pages/lists/guidelines#b40fa0fa-91da-4dd0-baa4-fe4010a7b53c) to let people select an item or turn a setting on or off.
+
+_footer: - A leading icon should relate to the label text  - A trailing icon shows status, like a locked or pinned state_
+_altText: A list of items with leading and trailing icons on a mobile device._
 
 ### Leading media
 
@@ -627,15 +628,17 @@ Use square or rectangular images for other content, such as products or videos.
 _footer: Use an expressive, circular avatar to represent a person or entity_
 _altText: List of contacts with avatars with a circular, expressive crop to indicate a person._
 
-#### Primary & secondary actions
+#### Primary & secondary action areas
 
-Use spacing to draw attention to the most important aspect of the list item, usually the primary action area or key content.
+Use size and color to draw attention to the most important aspect of the list item, usually the primary action area or key content.
+
+[More on multi-action lists](/m3/pages/lists/guidelines#db85439b-0e67-43b0-a2dc-61395738af64)
 
 _footer: The primary action takes up more space:  1. Primary action area  2. Secondary action area_
 _altText: A folder icon in the primary action area takes up the full height of the list item._
 
 _footer: Align content by importance:  1. More distinguishing content  2. Less distinguishing content_
-_altText: A list item has an avatar in the more distinguishing content position on the left, and “15 min” trailing text on the right._
+_altText: A list item has an avatar in the more distinguishing content position on the left, and “15 mins” trailing text on the right._
 
 ### Trailing text
 
@@ -809,12 +812,14 @@ Multi-action lists can support multiple nested actions within a list item.
 
 The primary action should take up the majority of the space in the leading and content positions.
 
-Place supplementary actions, like a bookmark or menu, in the trailing position.  
+Place secondary actions, like a bookmark or menu, in the trailing position.
+
+Limit trailing actions to two or three.
 
 [More on multi-action accessibility](/m3/pages/lists/accessibility#b69b89a9-7ca0-4249-b25b-2d0c85a41dc0)
 
-_footer: Place supplementary actions in the trailing position of a list item_
-_altText: A 3-item song list where each item has 2 trailing icons: a bookmark and overflow menu._
+_footer: Place secondary actions in the trailing position of a list item_
+_altText: A 3-item song list where each item has 2 trailing icon buttons: a bookmark and overflow menu._
 
 #### Non-interactive
 
@@ -949,7 +954,7 @@ _altText: List item with focus indicator and filled checkbox, selected using the
 
 ### Multi-action lists
 
-Multi-action list items contain a primary action and at least one supplementary action.  
+Multi-action list items contain a primary action and at least one secondary action.  
 
 The list item as a whole isn't selectable; only the individual actions are.
 
@@ -959,7 +964,7 @@ The list item as a whole isn't selectable; only the individual actions are.
 **Tab** to the list item, which focuses the first element
 
 -
-Move between between all focusable elements in the list using the **Up**, **Down**, **Left**, and **Right** arrow keys
+Move between between all focusable elements in the list using the  arrow keys
 
 -
 Activate a focused element using **Space** or **Enter**   

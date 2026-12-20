@@ -1,6 +1,6 @@
 # Input methods: mouse, keyboard, touch and gestures
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). Design for **touch, keyboard and mouse together**; people mix them on every kind of device ([inputs](../sources/m3/foundations_interaction_inputs.md), [external inputs for devices](../sources/m3/foundations_interaction_inputs.md#external-inputs-for-devices)).
+Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Design for **touch, keyboard and mouse together**; people mix them on every kind of device ([inputs](../sources/m3/foundations_interaction_inputs.md), [external inputs for devices](../sources/m3/foundations_interaction_inputs.md#external-inputs-for-devices)).
 
 ## Mouse, trackpad and stylus
 
@@ -17,13 +17,13 @@ Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). Design for **touc
 
 - **Cursors**: the pointer by default; a **hand** on links and linked images; **resize arrows** on the edges of resizable elements; an **I-beam** over text ([cursors](../sources/m3/foundations_interaction_inputs.md#cursors)).
 - **Editable text**: a click places the caret, a double click selects a word, a triple click a paragraph. Dragging with a mouse selects text; dragging with touch scrolls ([i-beam](../sources/m3/foundations_interaction_inputs.md#i-beam), [touch scroll & mouse text selection](../sources/m3/foundations_interaction_inputs.md#touch-scroll--mouse-text-selection)).
-- **Selected text** is highlighted in one colour, with no touch handles when selected by mouse, trackpad or stylus; touch always shows the handles ([text selection](../sources/m3/foundations_interaction_inputs.md#text-selection), [text selection with touch control](../sources/m3/foundations_interaction_inputs.md#text-selection-with-touch-control)).
+- **Selected text** is highlighted in one colour, with no touch handles when selected by mouse, trackpad or stylus; touch always shows the handles, and a mouse, trackpad or stylus gets the I-beam and the context menu even on a touch device ([text selection](../sources/m3/foundations_interaction_inputs.md#text-selection), [text selection with touch control](../sources/m3/foundations_interaction_inputs.md#text-selection-with-touch-control)).
 - A **stylus** needs no cursor unless it shows the tool (brush size or shape) ([stylus input](../sources/m3/foundations_interaction_inputs.md#stylus-input)).
 
 ## Physical keyboard
 
-- **Everything the virtual keyboard does works from a physical one**, and the virtual keyboard hides while a physical one is present ([physical keyboard](../sources/m3/foundations_interaction_inputs.md#physical-keyboard), [show and hide virtual keyboard](../sources/m3/foundations_interaction_inputs.md#show-and-hide-virtual-keyboard)).
-- **Enter** does the common action (sends a message); **Space** or the media keys play and pause; **Esc** dismisses, removes focus or clears a selection ([enter key](../sources/m3/foundations_interaction_inputs.md#enter-key), [spacebar control](../sources/m3/foundations_interaction_inputs.md#spacebar-control), [escape key](../sources/m3/foundations_interaction_inputs.md#escape-key)).
+- **Everything the virtual keyboard does works from a physical one**, and the virtual keyboard hides while a physical one is present ([physical keyboard](../sources/m3/foundations_interaction_inputs.md#physical-keyboard), [show and hide virtual keyboard](../sources/m3/foundations_interaction_inputs.md#show--hide-virtual-keyboard)).
+- **Enter** does the common action (sends a message); **Space** or the media keys play and pause; **Esc** dismisses menus, dialogs and sheets, removes focus or clears a selection, and removes the text cursor without deleting typed text ([enter key](../sources/m3/foundations_interaction_inputs.md#enter-key), [spacebar control](../sources/m3/foundations_interaction_inputs.md#spacebar-control), [escape key](../sources/m3/foundations_interaction_inputs.md#escape-key)).
 - **Tab** follows a logical order, usually left to right and top to bottom, with a visible focus ring ([tab focus](../sources/m3/foundations_interaction_inputs.md#tab-focus); [focus and keyboard](icons-and-accessibility.md#focus-and-keyboard)).
 
 ## Gestures

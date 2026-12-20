@@ -2,7 +2,7 @@
 
 > Android's modern toolkit for building native UI using Material 3
 
-slug: jetpack-compose  |  updated: 2026-11-18T16:11:06.898Z
+slug: jetpack-compose  |  updated: 2026-11-18T16:00:52.042Z
 
 <!-- section: Tab 1 -->
 

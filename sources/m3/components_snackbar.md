@@ -1,6 +1,6 @@
 # Snackbar
 
-slug: snackbar  |  updated: 2026-07-28T08:03:08.607Z
+slug: snackbar  |  updated: 2026-11-23T18:36:53.462Z
 
 <!-- section: Overview -->
 

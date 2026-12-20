@@ -2,7 +2,7 @@
 
 > When choosing the right button for an action, consider the level of emphasis each button type provides
 
-slug: all-buttons  |  updated: 2026-11-17T21:54:51.375Z
+slug: all-buttons  |  updated: 2026-11-17T21:47:49.162Z
 
 <!-- section: Tab 1 -->
 

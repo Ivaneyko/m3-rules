@@ -2,7 +2,7 @@
 
 > Supercharge your Android transitions and animations with the new M3 Expressive motion theming system.
 
-slug: m3-expressive-motion-theming  |  updated: 2026-07-08T11:13:50.193Z
+slug: m3-expressive-motion-theming  |  updated: 2026-07-08T07:37:56.799Z
 
 <!-- section: Tab 1 -->
 

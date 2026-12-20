@@ -1,13 +1,13 @@
 # Feedback: snackbar, tooltips, badges, progress and loading indicators
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)).
+Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)).
 
 ## Snackbar
 
 | Part | Value |
 | --- | --- |
-| Container | `inverse-surface`, corners 4, elevation 3, opaque |
-| Height | one line 48, two lines 68 (*tokens*); the page says 48 to **64** on compact windows ([compact breakpoint](../sources/m3/components_snackbar.md#compact-breakpoint)) |
+| Container | `inverse-surface`, corners 4, elevation 3, opaque (slight transparency only if the text stays clearly legible); keep the default colours and shape |
+| Height | one line 48, two lines 68 (*tokens* `ContainerHeight`, `LargeContainerHeight`); the page says 48 to **64** on compact windows ([compact breakpoint](../sources/m3/components_snackbar.md#compact-breakpoint)) |
 | Text | `inverse-on-surface`, body medium |
 | Action | text button, `inverse-primary`, label large |
 | Close icon | 24, `inverse-on-surface` |
@@ -17,25 +17,25 @@ Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 - **A short, low-priority update about a process** the app performed or will perform. It doesn't block the page and needs no action; high-priority messages are dialogs ([snackbar → usage](../sources/m3/components_snackbar.md#usage), [similar components](../sources/m3/components_snackbar.md#similar-components)).
 - **One at a time**; consecutive ones appear one after another, never stacked or side by side; an updated one may replace an outdated one at once ([usage](../sources/m3/components_snackbar.md#usage), [consecutive snackbars](../sources/m3/components_snackbar.md#consecutive-snackbars)).
 - **Text** about the process, **one line where possible, two at most on compact**. **No icons, no styled text, no inline links** (use a button or another component) ([text label](../sources/m3/components_snackbar.md#text-label)).
-- **At most one action**, a **text button** (Undo, Retry), in a colour distinct from the text; **never a filled or elevated button**; a Dismiss action is unnecessary. **Never the only way to reach a core task** ([container](../sources/m3/components_snackbar.md#container), [action](../sources/m3/components_snackbar.md#action)).
-- **Placement**: at the bottom, in front of the content, **above a FAB** (never in front of or behind it) and never in front of navigation or frequently used targets; never fully covering a focused element. Full width only when there's no persistent navigation. On medium and larger windows it widens for longer text (single line preferred), is left- or centre-aligned consistently, and **never flush to an edge** ([placement](../sources/m3/components_snackbar.md#placement), [responsive layout](../sources/m3/components_snackbar.md#medium--expanded-breakpoints)).
+- **At most one action**, a **text button** (Undo, Retry), in a colour distinct from the text; **never a filled or elevated button**; a Dismiss action is unnecessary. **Never the only way to reach a core task**. A long action may sit on a third line; an optional close button may show ([container](../sources/m3/components_snackbar.md#container), [action](../sources/m3/components_snackbar.md#action), [anatomy](../sources/m3/components_snackbar.md#anatomy)).
+- **Placement**: at the bottom, in front of the content, nudged up past a FAB or docked toolbar: **above a FAB** (never in front of or behind it) and never in front of navigation or frequently used targets; never fully covering a focused element. Full width only when there's no persistent navigation (it may push a FAB up). On compact it keeps a fixed distance from the sides and bottom. On medium and larger windows it widens for longer text (40–60 characters a line, single line preferred), keeps a flexible distance from the trailing edge, is left- or centre-aligned consistently, and **never flush to an edge** ([placement](../sources/m3/components_snackbar.md#placement), [responsive layout](../sources/m3/components_snackbar.md#medium--expanded-breakpoints)).
 - **Duration**: without an action it may close after **4–10 s**; **with an action it stays** until used or dismissed ([appearing and disappearing](../sources/m3/components_snackbar.md#appearing-and-disappearing)).
 - **On the web an auto-dismissing snackbar is inaccessible on its own**: also show the news **inline**, near what triggered it (Save becomes Saved), **or** give it an action so it doesn't close by itself ([accessibility requirements for web](../sources/m3/components_snackbar.md#accessibility-requirements-for-web)).
-- **Focus**: announce it through a **polite live region**, **don't move focus** to it or trap focus in it; on the web offer a documented shortcut to reach an actionable snackbar; when it closes, focus returns to the element that triggered it or the next logical one. Esc dismisses a focused snackbar ([focus](../sources/m3/components_snackbar.md#focus), [keyboard navigation](../sources/m3/components_snackbar.md#keyboard-navigation), [labeling elements](../sources/m3/components_snackbar.md#labeling-elements)).
+- **Focus**: announce it through a **polite live region**, **don't move focus** to it or trap focus in it; on the web offer a documented shortcut to reach an actionable snackbar; when it closes, focus returns to the element that triggered it or the next logical one. A snackbar shown at app launch is announced after the page title. Esc dismisses a focused snackbar ([focus](../sources/m3/components_snackbar.md#focus), [keyboard navigation](../sources/m3/components_snackbar.md#keyboard-navigation), [labeling elements](../sources/m3/components_snackbar.md#labeling-elements)).
 - Don't animate other components (a FAB) with the snackbar's animation ([consecutive snackbars](../sources/m3/components_snackbar.md#consecutive-snackbars)).
 
 ## Tooltips
 
 | Variant | Container | Text | Size |
 | --- | --- | --- | --- |
-| Plain | `inverse-surface`, corners 4 | `inverse-on-surface`, body small | 24 high, 8 padding |
+| Plain | `inverse-surface`, corners 4 | `inverse-on-surface`, body small | at least 24 high, 8 padding (the page); *tokens*: 8 at the sides, 4 top and bottom, 40–320 wide, 24–56 high, 4 from its element |
 | Rich | `surface-container`, corners 12, elevation 2 | subhead `on-surface-variant` title small; text `on-surface-variant` body medium; actions `primary` label large | padding 12 top, 8 bottom, 16 sides |
 
 ([tooltips → plain tooltip measurements](../sources/m3/components_tooltips.md#plain-tooltip-measurements), [rich tooltip measurements](../sources/m3/components_tooltips.md#rich-tooltip-measurements); *tokens* `PlainTooltipTokens`, `RichTooltipTokens`)
 
 - **Plain** tooltips label an element **without text** (icon-only buttons, fields); **not needed when the element already has a label**. **Rich** tooltips explain (definitions, a new feature) with an optional one-line subhead and **up to two text buttons**, side by side ([usage](../sources/m3/components_tooltips.md#usage), [anatomy](../sources/m3/components_tooltips.md#rich-tooltip)).
 - **Never hide critical information in a tooltip**; use a dialog ([usage](../sources/m3/components_tooltips.md#usage)).
-- Plain text stays on one line ([supporting text](../sources/m3/components_tooltips.md#supporting-text)).
+- Plain text stays on one line ([supporting text](../sources/m3/components_tooltips.md#supporting-text)). A rich tooltip's subhead is one line, summarising the message, and is **needed when the tooltip appears by itself** (on page load); its buttons are short, side by side, not stacked ([subhead](../sources/m3/components_tooltips.md#subhead-optional), [text buttons](../sources/m3/components_tooltips.md#text-buttons-optional)).
 - **Placement**: a plain tooltip sits **above** its element, **4** away when the element has a visible boundary (a button), **8** when not (text); **below** it in an app bar. A rich tooltip sits at the bottom right, never covering its element, moving in 8 steps to stay on screen; on desktop it may be centred below ([placement](../sources/m3/components_tooltips.md#placement)).
 - **Behaviour**: shown on **hover** (desktop) or **long press** (mobile), also on focus; gone **1.5 s** after leaving; **one at a time**. A **persistent** rich tooltip opens on click or on page load (introducing a feature) and stays until another element is used; **not on icon buttons** ([behavior](../sources/m3/components_tooltips.md#behavior), [interaction & style](../sources/m3/components_tooltips.md#interaction--style)).
 - **Focus** moves top to bottom through a rich tooltip's links and buttons and is never trapped there ([focus order](../sources/m3/components_tooltips.md#focus-order)).
@@ -77,14 +77,14 @@ Both fully rounded (*tokens* `BadgeTokens`). From the icon's top trailing corner
 
 (*tokens* `LinearProgressIndicatorTokens`, `CircularProgressIndicatorTokens`, `ProgressIndicatorTokens`)
 
-A linear indicator fills the width of what it sits in, inset at least **4** at each end, and **never sits in an element smaller than 40** ([measurements](../sources/m3/components_progress-indicators.md#measurements), [large screens](../sources/m3/components_progress-indicators.md#large-screens)).
+A linear indicator fills the width of what it sits in, inset at least **4** at each end, and **never sits in an element smaller than 40**. A circular one is **24–240**, the very large sizes only on large and extra-large windows, the wave scaling with it. Track thickness is 4 by default and configurable in Expressive ([measurements](../sources/m3/components_progress-indicators.md#measurements), [large screens](../sources/m3/components_progress-indicators.md#large-screens), [configurations](../sources/m3/components_progress-indicators.md#configurations)).
 
 - **One indicator for a group** of loading items, not one each ([usage](../sources/m3/components_progress-indicators.md#usage)).
 - **Linear** along the edge of what loads (the top of the page for the whole page, the expanding edge of a card); **circular** centred on what loads, or in the empty space where new items will appear, **never over existing content** ([placement](../sources/m3/components_progress-indicators.md#placement)).
 - **Determinate** must show real progress; **indeterminate** when the time is unknown; switch from indeterminate to determinate when the progress becomes known ([usage](../sources/m3/components_progress-indicators.md#usage)).
 - **The same process uses the same variant everywhere** in the product ([same](../sources/m3/components_progress-indicators.md#usage)).
-- The active indicator appears as a **dot** at the very start; shape **flat** or **wavy** (expressive, for long processes) ([active indicator](../sources/m3/components_progress-indicators.md#active-indicator)).
-- A **stop indicator** (a 4 dot at the end of a linear determinate track) is required when the track has under 3:1 contrast with its surroundings ([stop indicator](../sources/m3/components_progress-indicators.md#stop-indicator)).
+- The active indicator appears as a **dot** at the very start; linear ones run from the leading to the trailing edge, circular ones clockwise from the top; shape **flat** or **wavy** (expressive, for long processes; it makes the component taller and is less visible when tiny) ([active indicator](../sources/m3/components_progress-indicators.md#active-indicator)).
+- A **stop indicator** (a 4 dot at the end of a linear determinate track, never on indeterminate or circular ones) is required when the track has under 3:1 contrast with its container or the surface behind it ([stop indicator](../sources/m3/components_progress-indicators.md#stop-indicator)).
 - **In a button**: a circular indicator, flat in very small buttons, **in the button's label or icon colour with no track** for 3:1; not on every button in a list ([progress indicators in buttons](../sources/m3/components_progress-indicators.md#progress-indicators-in-buttons)).
 - Linear indicators mirror in RTL; circular ones don't ([right-to-left languages](../sources/m3/components_progress-indicators.md#right-to-left-languages)).
 - **Accessible name**: role **progressbar**, named by the process and what it affects (Loading news article, Refreshing page) ([labeling elements](../sources/m3/components_progress-indicators.md#labeling-elements)).
@@ -102,7 +102,10 @@ A linear indicator fills the width of what it sits in, inset at least **4** at e
 - For **short, indeterminate waits**; it **replaces the indeterminate circular progress indicator** for those ([usage](../sources/m3/components_loading-indicator.md#usage); [SKILL → M3 Expressive at a glance](../SKILL.md#m3-expressive-at-a-glance)).
 - **Never turns into a progress indicator**; to go from unknown to known progress, use an indeterminate then determinate progress indicator ([usage](../sources/m3/components_loading-indicator.md#usage)).
 - **Centred** on the page or container that loads, or in the space where new content will appear, not over existing content; may sit in a button ([placement](../sources/m3/components_loading-indicator.md#placement)).
-- Use the **contained** form over other content and for pull-to-refresh ([container](../sources/m3/components_loading-indicator.md#container-optional)).
+- **Always an ongoing process, never decoration** ([loading indicator](../sources/m3/components_loading-indicator.md)).
+- Use the **contained** form over other content and for pull-to-refresh, not directly on a surface ([container](../sources/m3/components_loading-indicator.md#container-optional)).
+- **Size**: 48 by default; scale it with the pane or window, keeping the container ratio, between 24 and 240 ([responsive layout](../sources/m3/components_loading-indicator.md#responsive-layout), [larger windows](../sources/m3/components_loading-indicator.md#larger-windows)).
+- **Pull-to-refresh** (Jetpack Compose only): at the start of lists, grids and card collections with frequent updates; refreshes only past a threshold, and stays in view until the new content shows ([pull-to-refresh](../sources/m3/components_loading-indicator.md#pull-to-refresh), [threshold requirements](../sources/m3/components_loading-indicator.md#threshold-requirements)).
 - In another component (a button) the indicator keeps **3:1** contrast against it. Pull-to-refresh needs a single-pointer alternative, such as a refresh button ([loading indicator → interaction & style](../sources/m3/components_loading-indicator.md#interaction--style)).
 - **Accessible name**: as for progress indicators: role **progressbar**, named by its purpose (Refreshing page) ([labeling elements](../sources/m3/components_loading-indicator.md#labeling-elements)).
 - Its active indicator is a looping morph of seven Material shapes ([active indicator](../sources/m3/components_loading-indicator.md#active-indicator)); the morph API isn't on the web ([foundations → shape](../foundations/shape.md#expressive-shapes-and-morphing)).

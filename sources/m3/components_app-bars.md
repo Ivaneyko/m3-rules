@@ -1,6 +1,6 @@
 # App bars
 
-slug: app-bars  |  updated: 2026-07-24T06:22:06.561Z
+slug: app-bars  |  updated: 2026-07-24T06:22:00.032Z
 
 <!-- section: Overview -->
 

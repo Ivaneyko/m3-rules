@@ -2,7 +2,7 @@
 
 > Global writing is easier to read, understand, and translate. This guidance is for all American English that is localized.
 
-slug: global-writing  |  updated: 2026-07-17T05:07:22.750Z
+slug: global-writing  |  updated: 2026-07-17T05:07:13.788Z
 
 <!-- section: Overview -->
 

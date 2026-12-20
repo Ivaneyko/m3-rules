@@ -1,10 +1,10 @@
 # Elevation
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
+Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
 
 ## Levels
 
-Elevation is the distance between two surfaces on the z-axis. Material has six levels ([elevation → applying elevation](../sources/m3/styles_elevation.md#all-surfaces-and-components-have-elevation-values); values in [ElevationTokens.kt](../sources/tokens/base/ElevationTokens.kt)):
+Elevation is the distance between two surfaces on the z-axis. Material has six levels ([elevation → applying elevation](../sources/m3/styles_elevation.md#all-surfaces--components-have-elevation-values); values in [ElevationTokens.kt](../sources/tokens/base/ElevationTokens.kt)):
 
 | Level | Distance | Used at rest by |
 | --- | --- | --- |

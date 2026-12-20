@@ -2,7 +2,7 @@
 
 > Transitions help guide people as they navigate an app
 
-slug: motion-transitions  |  updated: 2026-07-17T05:34:42.925Z
+slug: motion-transitions  |  updated: 2026-07-17T05:33:47.203Z
 
 <!-- section: Transition patterns -->
 

@@ -2,7 +2,7 @@
 
 > Material’s latest evolution helps you make products even more engaging and easier to use
 
-slug: building-with-material-3-expressive  |  updated: 2026-07-16T07:47:43.807Z
+slug: building-with-material-3-expressive  |  updated: 2026-12-15T16:13:42.579Z
 
 <!-- section: Tab 1 -->
 
@@ -40,37 +40,38 @@ Expressive designs are easier to use, with participants spotting key UI elements
 
 ### Expressive components
 
-Fourteen new or updated components now feature more configuration capabilities, shape options, emphasized text, and other expressive updates.
+20+ new or updated components now feature more configuration capabilities, shape options, emphasized text, and other expressive updates.
 
 _footer: Even the smallest elements matter. Use the new and updated expressive components to create more compelling user interfaces._
 
+*Last updated December 2026*
+
+#### New components
+
+[Button groups](https://m3.material.io/components/button-groups/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25)
+[FAB menu](https://m3.material.io/components/fab-menu/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25)
+[Loading indicator](https://m3.material.io/components/loading-indicator/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25)
+[Scroll fields](https://m3.material.io/components/scroll-fields/overview)
+[Split buttons](https://m3.material.io/components/split-button/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25)
+[Toolbars](https://m3.material.io/components/toolbars/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25)
+
+#### Updated components
+
 [App bars](https://m3.material.io/components/app-bars/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25)
-
-[Button groups](https://m3.material.io/components/button-groups/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25) **new**
-
+[Chips](https://m3.material.io/components/chips/overview)
 [Common buttons](https://m3.material.io/components/buttons/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25)
-
-[Extended FAB](https://m3.material.io/components/extended-fab/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25)
-
-[FAB menu](https://m3.material.io/components/fab-menu/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25) **new**
-
+[Extended FABs](https://m3.material.io/components/extended-fab/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25)
 [FABs](https://m3.material.io/components/floating-action-button/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25)
-
 [Icon buttons](https://m3.material.io/components/icon-buttons/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25)
-
-[Loading indicator](https://m3.material.io/components/loading-indicator/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25) **new**
-
+[Lists](https://m3.material.io/components/lists/overview)
+[Menus](https://m3.material.io/components/menus/overview)
 [Navigation bar](https://m3.material.io/components/navigation-bar/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25)
-
 [Navigation rail](https://m3.material.io/components/navigation-rail/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25)
-
 [Progress indicators](https://m3.material.io/components/progress-indicators/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25)
-
+[Search](https://m3.material.io/components/search/overview)
 [Sliders](https://m3.material.io/components/sliders/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25)
-
-[Split button](https://m3.material.io/components/split-button/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25) **new**
-
-[Toolbars](https://m3.material.io/components/toolbars/overview?utm_source=blog&utm_medium=referral&utm_campaign=IO25) **new**
+[Text fields](https://m3.material.io/components/text-fields/overview)
+[Time pickers](https://m3.material.io/components/time-pickers/overview)
 
 ### Expressive styles
 

@@ -1,8 +1,8 @@
-# Grids &amp; spacing
+# Grids & spacing
 
 > Grids and spacing organize content and actions for any layout
 
-slug: grids-spacing  |  updated: 2026-07-17T05:07:21.447Z
+slug: grids-spacing  |  updated: 2026-12-14T16:57:21.448Z
 
 <!-- section: Overview -->
 

@@ -2,17 +2,26 @@
 
 > Create accessible, personal color schemes communicating your product's hierarchy, state, and brand
 
-slug: color  |  updated: 2026-07-23T20:32:56.894Z
+slug: color  |  updated: 2026-09-25T15:27:44.928Z
 
 <!-- section: Overview -->
 
 **The Material color system includes:**
 
-- Built-in set of accessible color relationships
-- 26+ color roles mapped to Material Components
-- Built-in dark theme colors
-- Static baseline color scheme with default colors assigned to each color role
-- Dynamic color features including user-generated and content-based color
+-
+Built-in set of accessible color relationships
+
+-
+26+ color roles mapped to Material Components
+
+-
+Built-in dark theme colors
+
+-
+Static baseline color scheme with default colors assigned to each color role
+
+-
+Dynamic color features including user-generated and content-based color
 
 [Learn how the system works](/m3/pages/color/how-the-system-works)
 

@@ -1,6 +1,6 @@
 # Navigation rail
 
-slug: navigation-rail  |  updated: 2026-07-24T07:30:37.949Z
+slug: navigation-rail  |  updated: 2026-07-24T07:30:32.348Z
 
 <!-- section: Overview -->
 

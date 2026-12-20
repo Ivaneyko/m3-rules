@@ -2,7 +2,7 @@
 
 > Use AI tools to visualize your design explorations in real time
 
-slug: enhance-your-component-designs-with-parametric-prototyping  |  updated: 2026-11-16T05:44:44.967Z
+slug: enhance-your-component-designs-with-parametric-prototyping  |  updated: 2026-11-15T15:03:36.282Z
 
 <!-- section: Tab 1 -->
 
