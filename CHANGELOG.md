@@ -2,6 +2,20 @@
 
 Each version is a git tag (`vX.Y.Z`) on `main`; `npm run sync` copies a tagged version into a project. A minor version adds rules, files or sections; a patch version fixes or completes existing rules.
 
+## 0.3.1 (2026-12-20)
+
+Three of 0.3.0's Open notes settled from the specs pictures of the same content version ([#26](https://github.com/Ivaneyko/m3-rules/issues/26)).
+
+### Changed
+
+- **Expressive text fields** in `components/inputs.md`: 56 high, 8 top and bottom, 16 sides, corners 16; focus shows the caret, the raised label and the clear icon, with no indicator or outline change; hover and error states; connected fields 2 apart with 16 outer and 4 inner corners.
+- **Chips**: 8 from the edge to an icon, 4 between the icon and the label, as the tokens say.
+- **Tabs** in `components/navigation.md`: 48 and 64 high with the divider inside, as the tokens say.
+
+### Open
+
+- The small extended FAB's label style (title medium on the page, label large in the tokens); the picture doesn't show it.
+
 ## 0.3.0 (2026-12-20)
 
 The snapshot refreshed to m3.material.io content version `2026-12-17_12-20-16` and the current Compose tokens, and every component page read again in full ([#24](https://github.com/Ivaneyko/m3-rules/issues/24)).
