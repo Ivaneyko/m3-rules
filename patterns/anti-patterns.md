@@ -1,6 +1,6 @@
 # Anti-patterns: UI that looks like Material but isn't
 
-Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). A review checklist: each line is a mistake, the rule it breaks, and where the rule is. A review walks the whole list against the screen.
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). A review checklist: each line is a mistake, the rule it breaks, and where the rule is. A review walks the whole list against the screen.
 
 ## Outdated components
 
@@ -45,7 +45,7 @@ Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). A review checklis
 - **Several high-emphasis buttons** on one screen; a filled button and a FAB emphasised together ([component selection → actions](component-selection.md#actions-by-emphasis); [all buttons → hierarchy](../sources/m3/components_all-buttons.md#hierarchy)).
 - **An elevated button on a plain background** (only for patterned ones) ([all buttons → choosing buttons](../sources/m3/components_all-buttons.md#choosing-buttons)).
 - **Chips for primary choices**, or **assist and suggestion chips** in a new design (they become XS buttons) ([inputs → chips](../components/inputs.md#chips); [chips vs. buttons in expressive](../sources/m3/components_chips.md#chips-vs-buttons-in-expressive)).
-- **Underlined text buttons**, or text buttons used as links in body text ([actions → buttons](../components/actions.md#buttons); [buttons → text style](../sources/m3/components_buttons.md#text-style)).
+- **Underlined text buttons**, text buttons used as links in body text, or **links that aren't underlined** ([actions → buttons](../components/actions.md#buttons), [typography → colour and contrast](../foundations/typography.md#colour-and-contrast); [buttons → text style](../sources/m3/components_buttons.md#text-style), [typography → color & contrast](../sources/m3/styles_typography.md#color--contrast)).
 - **Icon-only buttons with no accessible name or tooltip**, or a name that repeats the role ("Edit button") ([icons and accessibility → accessibility labels](../foundations/icons-and-accessibility.md#accessibility-labels); [do not include the element name in labels](../sources/m3/foundations_designing.md#do-not-include-the-element-name-in-labels)).
 - **Targets under 48 × 48** (44 for a pointer), or under 8 apart ([icons and accessibility → targets](../foundations/icons-and-accessibility.md#targets); [touch and pointer target sizes](../sources/m3/foundations_designing.md#touch-and-pointer-target-sizes)).
 

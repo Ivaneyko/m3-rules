@@ -2,160 +2,180 @@
 
 slug: navigation-drawer  |  updated: 2026-07-30T07:35:20.442Z
 
-<!-- section: Overview -->
+## Overview
 
-starNote:The navigation drawer is no longer recommended in the Material 3 Expressive update. For those who have updated, use an [expanded navigation rail](/m3/pages/navigation-rail/overview/), which has mostly the same functionality of the navigation drawer and adapts better across breakpoints.
+**Note:** The navigation drawer is no longer recommended in the Material 3 Expressive update. For those who have updated, use an [expanded navigation rail](/m3/pages/navigation-rail/overview/), which has mostly the same functionality of the navigation drawer and adapts better across breakpoints.
 
--
-Use standard navigation drawers in expanded, large, and extra-large breakpoints
+- Use standard navigation drawers in expanded, large, and extra-large breakpoints
+- Use modal navigation drawers in compact and medium breakpoints
+- Can be open or closed by default
+- Two variants: standard and modal
+- Put the most frequent destinations at the top and group related destinations together
 
--
-Use modal navigation drawers in compact and medium breakpoints
+> **Figure:** Standard navigation drawer; Modal navigation drawer *(Picture: 2 variants of navigation drawers: standard and modal.)*
 
--
-Can be open or closed by default
+### Availability & resources
 
--
-Two variants: standard and modal
-
--
-Put the most frequent destinations at the top and group related destinations together
-
-_footer: - Standard navigation drawer - Modal navigation drawer_
-_altText: 2 variants of navigation drawers: standard and modal._
-
-## Availability & resources
-
-## M3 Expressive update
+### M3 Expressive update
 
 **May 2025**
 
 The navigation drawer is no longer recommended. Use the expanded navigation rail instead. [More on M3 Expressive](https://m3.material.io/blog/building-with-m3-expressive)
 
-## Differences from M2
+### Differences from M2
 
--
-Color: New color mappings and compatibility with dynamic color
+- Color: New color mappings and compatibility with dynamic color
+- Variants: Distinguishes two separate variants of navigation drawer: Standard and modal
+- Shape: Rounded corners at the ending edge of the drawer
+- States: Updated color and shape for indicating selected state
 
--
-Variants: Distinguishes two separate variants of navigation drawer: Standard and modal
+> **Figure:** M2: Navigation drawer had square corners and a rectangular shape indicating the active destination *(Picture: M2 navigation drawer with 4 destinations in a mail app. The active destination “Inbox” is rectangular.)*
 
--
-Shape: Rounded corners at the ending edge of the drawer
+> **Figure:** M3: Navigation drawer has rounded corners, new color mappings, and an updated style for indicating the active destination *(Picture: M3 navigation drawer with 4 destinations in a mail app. The active destination “Inbox” has rounded corners.)*
 
--
-States: Updated color and shape for indicating selected state
+## Specs
 
-_footer: M2: Navigation drawer had square corners and a rectangular shape indicating the active destination_
-_altText: M2 navigation drawer with 4 destinations in a mail app. The active destination “Inbox” is rectangular._
+**Note:** The navigation drawer is no longer recommended in the Material 3 Expressive update. For those who have updated, use an [expanded navigation rail](/m3/pages/navigation-rail/overview/), which has mostly the same functionality of the navigation drawer and adapts better across breakpoints.
 
-_footer: M3: Navigation drawer has rounded corners, new color mappings, and an updated style for indicating the active destination_
-_altText: M3 navigation drawer with 4 destinations in a mail app. The active destination “Inbox” has rounded corners._
+> **Figure:** Container; Headline; Label text; Active indicator; Badge label text; Scrim; Icon *(Picture: Navigation drawer diagram numbering 7 elements)*
 
-<!-- section: Specs -->
-
-starNote:The navigation drawer is no longer recommended in the Material 3 Expressive update. For those who have updated, use an [expanded navigation rail](/m3/pages/navigation-rail/overview/), which has mostly the same functionality of the navigation drawer and adapts better across breakpoints.
-
-_footer: - Container  - Headline  - Label text  - Active indicator  - Badge label text  - Scrim  - Icon_
-_altText: Navigation drawer diagram numbering 7 elements_
-
-## Tokens & specs
+### Tokens & specs
 
 The navigation drawer has one token set. [Learn about design tokens](/m3/pages/design-tokens/overview/)
 
-## Color
+#### Tokens: Navigation drawers (baseline) (`md.comp.navigation-drawer`)
 
-Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. [Learn more about design tokens](/m3/pages/design-tokens/overview)
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+| Enabled / Container | `modal.container.color` | `md.sys.color.surface-container-low` |
+| Enabled / Container | `standard.container.color` | `md.sys.color.surface` |
+| Enabled / Container | `modal.container.elevation` | `md.sys.elevation.level1` = 1dp |
+| Enabled / Container | `standard.container.elevation` | `md.sys.elevation.level0` = 0dp |
+| Enabled / Container | `container.height` | 100% |
+| Enabled / Container | `container.shape` | `md.sys.shape.corner.large.end` = corners 0dp 16dp 16dp 0dp (top-left, top-right, bottom-right, bottom-left) |
+| Enabled / Container | `bottom.container.shape` | `md.sys.shape.corner.large.top` = corners 16dp 16dp 0dp 0dp (top-left, top-right, bottom-right, bottom-left) |
+| Enabled / Container | `container.width` | 360dp |
+| Enabled / Label text | `active.label-text.color` | `md.sys.color.on-secondary-container` |
+| Enabled / Label text | `inactive.label-text.color` | `md.sys.color.on-surface-variant` |
+| Enabled / Label text | `label-text.font` | `md.sys.typescale.label-large.font` |
+| Enabled / Label text | `label-text.line-height` | `md.sys.typescale.label-large.line-height` = 20pt |
+| Enabled / Label text | `label-text.size` | `md.sys.typescale.label-large.size` = 14pt |
+| Enabled / Label text | `label-text.tracking` | `md.sys.typescale.label-large.tracking` = 0.1pt |
+| Enabled / Label text | `label-text.weight` | `md.sys.typescale.label-large.weight` = 500 |
+| Enabled / Label text | `active.label-text.weight` | `md.sys.typescale.label-large.weight.prominent` = 700 |
+| Enabled / Label text | `label-text.type` | `md.comp.navigation-drawer.label-text.font` = 14/20 500 tracking 0.1 |
+| Enabled / Icon | `active.icon.color` | `md.sys.color.on-secondary-container` |
+| Enabled / Icon | `inactive.icon.color` | `md.sys.color.on-surface-variant` |
+| Enabled / Icon | `icon.size` | 24dp |
+| Enabled / Headline | `headline.color` | `md.sys.color.on-surface-variant` |
+| Enabled / Headline | `headline.font` | `md.sys.typescale.title-small.font` |
+| Enabled / Headline | `headline.line-height` | `md.sys.typescale.title-small.line-height` = 20pt |
+| Enabled / Headline | `headline.size` | `md.sys.typescale.title-small.size` = 14pt |
+| Enabled / Headline | `headline.tracking` | `md.sys.typescale.title-small.tracking` = 0.1pt |
+| Enabled / Headline | `headline.weight` | `md.sys.typescale.title-small.weight` = 500 |
+| Enabled / Headline | `headline.type` | `md.comp.navigation-drawer.headline.font` = 14/20 500 tracking 0.1 |
+| Enabled / Active indicator | `active-indicator.color` | `md.sys.color.secondary-container` |
+| Enabled / Active indicator | `active-indicator.height` | 56dp |
+| Enabled / Active indicator | `active-indicator.shape` | `md.sys.shape.corner.full` = full |
+| Enabled / Active indicator | `active-indicator.width` | 336dp |
+| Enabled / Large badge label | `large-badge-label.color` | `md.sys.color.on-surface-variant` |
+| Enabled / Large badge label | `large-badge-label.font` | `md.sys.typescale.label-large.font` |
+| Enabled / Large badge label | `large-badge-label.line-height` | `md.sys.typescale.label-large.line-height` = 20pt |
+| Enabled / Large badge label | `large-badge-label.size` | `md.sys.typescale.label-large.size` = 14pt |
+| Enabled / Large badge label | `large-badge-label.tracking` | `md.sys.typescale.label-large.tracking` = 0.1pt |
+| Enabled / Large badge label | `large-badge-label.weight` | `md.sys.typescale.label-large.weight` = 500 |
+| Enabled / Large badge label | `large-badge-label.type` | `md.comp.navigation-drawer.large-badge-label.font` = 14/20 500 tracking 0.1 |
+| Hovered / Label text | `active.hover.label-text.color` | `md.sys.color.on-secondary-container` |
+| Hovered / Label text | `inactive.hover.label-text.color` | `md.sys.color.on-surface` |
+| Hovered / State layer | `active.hover.state-layer.color` | `md.sys.color.on-secondary-container` |
+| Hovered / State layer | `inactive.hover.state-layer.color` | `md.sys.color.on-surface` |
+| Hovered / State layer | `hover.state-layer.opacity` | `md.sys.state.hover.state-layer-opacity` = 0.08 |
+| Hovered / Icon | `active.hover.icon.color` | `md.sys.color.on-secondary-container` |
+| Hovered / Icon | `inactive.hover.icon.color` | `md.sys.color.on-surface` |
+| Focused / Focus indicator | `focus.indicator.color` | `md.sys.color.secondary` |
+| Focused / Focus indicator | `focus.indicator.thickness` | `md.sys.state.focus-indicator.thickness` = 3dp |
+| Focused / Focus indicator | `focus.indicator.outline.offset` | `md.sys.state.focus-indicator.inner-offset` = -3dp |
+| Focused / Label text | `active.focus.label-text.color` | `md.sys.color.on-secondary-container` |
+| Focused / Label text | `inactive.focus.label-text.color` | `md.sys.color.on-surface` |
+| Focused / State layer | `active.focus.state-layer.color` | `md.sys.color.on-secondary-container` |
+| Focused / State layer | `inactive.focus.state-layer.color` | `md.sys.color.on-surface` |
+| Focused / State layer | `focus.state-layer.opacity` | `md.sys.state.focus.state-layer-opacity` = 0.1 |
+| Focused / Icon | `active.focus.icon.color` | `md.sys.color.on-secondary-container` |
+| Focused / Icon | `inactive.focus.icon.color` | `md.sys.color.on-surface` |
+| Pressed (ripple) / Label text | `active.pressed.label-text.color` | `md.sys.color.on-secondary-container` |
+| Pressed (ripple) / Label text | `inactive.pressed.label-text.color` | `md.sys.color.on-surface` |
+| Pressed (ripple) / State layer | `active.pressed.state-layer.color` | `md.sys.color.on-secondary-container` |
+| Pressed (ripple) / State layer | `inactive.pressed.state-layer.color` | `md.sys.color.on-secondary-container` |
+| Pressed (ripple) / State layer | `pressed.state-layer.opacity` | `md.sys.state.pressed.state-layer-opacity` = 0.1 |
+| Pressed (ripple) / Icon | `active.pressed.icon.color` | `md.sys.color.on-secondary-container` |
+| Pressed (ripple) / Icon | `inactive.pressed.icon.color` | `md.sys.color.on-surface` |
 
-_footer: Navigation drawer color roles used for light and dark schemes:  - Surface container low - On surface variant - On secondary container - On secondary container - Secondary container - On secondary container - On surface variant - On surface variant - Scrim_
-_altText: Navigation drawer diagram numbering 9 color roles._
+*5 deprecated tokens left out.*
+
+### Color
+
+> **Figure:** Navigation drawer color roles used for light and dark schemes: Surface container low; On surface variant; On secondary container; On secondary container; Secondary container; On secondary container; On surface variant; On surface variant; Scrim *(Picture: Navigation drawer diagram numbering 9 color roles.)*
 
 For divider color roles, go to [divider specs](/m3/pages/divider/specs).
 
-## States
+### States
 
 States are visual representations used to communicate the status of a component or interactive element. [Learn more about interaction states](/m3/pages/interaction-states/overview)
 
-_footer: Navigation drawer states:   - Enabled - Hovered - Focused - Pressed_
-_altText: 4 navigation drawers illustrating enabled, hovered, focused, and pressed states._
+> **Figure:** Navigation drawer states: Enabled; Hovered; Focused; Pressed *(Picture: 4 navigation drawers illustrating enabled, hovered, focused, and pressed states.)*
 
 [State specs are in the tokens module above](/m3/pages/navigation-drawer/specs#6207b00f-a259-41d2-8146-b6efc6380976)
 
-## Measurements
+### Measurements
 
-### Standard navigation drawer
+#### Standard navigation drawer
 
-_footer: Element size measurements_
-_altText: Standard navigation drawer with measurements shown for various elements._
+> **Figure:** Element size measurements *(Picture: Standard navigation drawer with measurements shown for various elements.)*
 
-_footer: Padding and margins_
-_altText: Standard navigation drawer with measurements shown for padding and margins._
+> **Figure:** Padding and margins *(Picture: Standard navigation drawer with measurements shown for padding and margins.)*
 
-Attribute | Value |
-Container height
- | 100% |
-Container width
- | 360dp |
-Container shape
- | 0,16,16,0dp corner radii |
-Icon size
- | 24dp |
-Active indicator height
- | 56dp |
-Active indicator shape
- | 28dp |
-Active indicator width
- | 336dp |
-Horizontal label alignment
- | Start-aligned |
-Left padding
- | 28dp |
-Right padding
- | 28dp |
-Active indicator padding
- | 12dp |
-Padding between elements
- | 0dp |
+| Attribute | Value |
+| --- | --- |
+| Container height | 100% |
+| Container width | 360dp |
+| Container shape | 0,16,16,0dp corner radii |
+| Icon size | 24dp |
+| Active indicator height | 56dp |
+| Active indicator shape | 28dp |
+| Active indicator width | 336dp |
+| Horizontal label alignment | Start-aligned |
+| Left padding | 28dp |
+| Right padding | 28dp |
+| Active indicator padding | 12dp |
+| Padding between elements | 0dp |
 
-### Modal navigation drawer
+#### Modal navigation drawer
 
-_footer: Element size measurements_
-_altText: Modal navigation drawer with measurements shown for various elements._
+> **Figure:** Element size measurements *(Picture: Modal navigation drawer with measurements shown for various elements.)*
 
-_footer: Padding and margins_
-_altText: Modal navigation drawer with measurements shown for padding and margins._
+> **Figure:** Padding and margins *(Picture: Modal navigation drawer with measurements shown for padding and margins.)*
 
-Attribute | Value |
-Container height
- | 100% |
-Container width
- | 360dp |
-Icon size
- | 24dp |
-Active indicator height
- | 56dp |
-Active indicator shape
- | 28dp |
-Active indicator width
- | 336dp |
-Horizontal label alignment
- | Start-aligned |
-Left padding
- | 28dp |
-Right padding
- | 28dp |
-Active indicator padding
- | 12dp |
-Padding between elements
- | 0dp |
+| Attribute | Value |
+| --- | --- |
+| Container height | 100% |
+| Container width | 360dp |
+| Icon size | 24dp |
+| Active indicator height | 56dp |
+| Active indicator shape | 28dp |
+| Active indicator width | 336dp |
+| Horizontal label alignment | Start-aligned |
+| Left padding | 28dp |
+| Right padding | 28dp |
+| Active indicator padding | 12dp |
+| Padding between elements | 0dp |
 
-<!-- section: Guidelines -->
+## Guidelines
 
-starNote:The navigation drawer is no longer recommended in the Material 3 Expressive update. For those who have updated, use an [expanded navigation rail](/m3/pages/navigation-rail/overview/), which has mostly the same functionality of the navigation drawer and adapts better across breakpoints.
+**Note:** The navigation drawer is no longer recommended in the Material 3 Expressive update. For those who have updated, use an [expanded navigation rail](/m3/pages/navigation-rail/overview/), which has mostly the same functionality of the navigation drawer and adapts better across breakpoints.
 
-_altText: Navigation drawer with 4 primary destinations_
+> **Figure:** Navigation drawer with 4 primary destinations
 
-## Usage
+### Usage
 
 Navigation drawers provide access to destinations and app functionality, such as switching accounts. They can either be permanently on-screen or opened and closed by a navigation menu icon. One navigation destination is always active.
 
@@ -166,51 +186,38 @@ Navigation drawers are recommended for:
 - Quick navigation between unrelated destinations
 - Replacing the navigation rail or navigation bar on large screens
 
-_footer: Use a navigation drawer for 5 or more primary destinations, or more than 1 level of navigation hierarchy_
-_altText: Navigation drawer with multiple destinations in a mail app._
+> **Do:** Use a navigation drawer for 5 or more primary destinations, or more than 1 level of navigation hierarchy *(Picture: Navigation drawer with multiple destinations in a mail app.)*
 
 Avoid using a navigation drawer with other primary navigation components, such as a navigation bar.
 
 Instead, choose a single navigation component based on product requirements and breakpoints:
 
--
-Navigation bars for compact breakpoints
+- Navigation bars for compact breakpoints
+- Navigation rails for medium and expanded breakpoints
+- Standard navigation drawers for expanded, large and extra-large breakpoints
 
--
-Navigation rails for medium and expanded breakpoints 
-
--
-Standard navigation drawers for expanded, large and extra-large breakpoints
-
-_footer: Avoid using two navigation components on the same screen_
-_altText: Standard navigation drawer and navigation bar used together._
+> **Caution:** Avoid using two navigation components on the same screen *(Picture: Standard navigation drawer and navigation bar used together.)*
 
 There are two variants of navigation drawers:
 
--
-Standard navigation drawer
+1. Standard navigation drawer
+2. Modal navigation drawer
 
--
-Modal navigation drawer
+> **Figure:** Standard navigation drawer *(Picture: Standard navigation drawer with destinations in mail app.)*
 
-_footer: Standard navigation drawer_
-_altText: Standard navigation drawer with destinations in mail app._
+> **Figure:** Modal navigation drawer *(Picture: Modal navigation drawer with destinations and scrim.)*
 
-_footer: Modal navigation drawer_
-_altText: Modal navigation drawer with destinations and scrim._
+#### Standard navigation drawer
 
-### Standard navigation drawer
-
-Standard navigation drawers provide access to drawer destinations and app content for layouts in expanded, large, and extra-large breakpoints. 
+Standard navigation drawers provide access to drawer destinations and app content for layouts in expanded, large, and extra-large breakpoints.
 
 Standard drawers can be permanently visible (best for frequently switching destinations) or opened and closed by tapping a menu icon (best for focusing more on screen content).
 
 In medium and compact breakpoints, use modal drawers instead.
 
-_footer: Standard navigation drawer providing access to drawer destinations next to app content_
-_altText: Standard navigation drawer in a mail app with active destination “Inbox” next to app content._
+> **Figure:** Standard navigation drawer providing access to drawer destinations next to app content *(Picture: Standard navigation drawer in a mail app with active destination “Inbox” next to app content.)*
 
-### Modal navigation drawer
+#### Modal navigation drawer
 
 Modal navigation drawers use a scrim to block interaction with the rest of an app’s content, and don’t affect the screen’s layout grid.
 
@@ -218,8 +225,7 @@ Modal navigation drawers can be used in any breakpoint, but are primarily used i
 
 They can be swapped with standard drawers on expanded, large, and extra-large breakpoints.
 
-_footer: Modal navigation drawer using a scrim to block interaction with the rest of an app’s content_
-_altText: Modal navigation drawer with 1 active destination and scrim._
+> **Figure:** Modal navigation drawer using a scrim to block interaction with the rest of an app’s content *(Picture: Modal navigation drawer with 1 active destination and scrim.)*
 
 Modal navigation drawers are always opened by an action outside of the drawer, such as clicking a navigation menu icon in a navigation rail.
 
@@ -229,113 +235,95 @@ Modal drawers can be dismissed by:
 - Tapping the scrim
 - Swiping toward the drawer’s anchoring edge (for example, swiping right-to-left for a left-aligned navigation drawer)
 
-_footer: A modal drawer opened by an action such as clicking a navigation menu icon (1)_
-_altText: Diagram noting a navigation menu icon in a navigation rail._
+> **Figure:** A modal drawer opened by an action such as clicking a navigation menu icon (1) *(Picture: Diagram noting a navigation menu icon in a navigation rail.)*
 
 Modal drawers can be dismissed by tapping the scrim or swiping the drawer toward its anchoring screen edge.
 
-_footer: 1. Dismiss by tapping the scrim 2. Dismiss by swiping the drawer_
-_altText: 2 modal navigations illustrating tapping the scrim or swiping to dismiss a modal drawer_
+> **Figure:** 1. Dismiss by tapping the scrim 2. Dismiss by swiping the drawer *(Picture: 2 modal navigations illustrating tapping the scrim or swiping to dismiss a modal drawer)*
 
-## Anatomy
+### Anatomy
 
 Navigation drawers are essentially a list contained within a side sheet. They can also include headers, subheads, and dividers to organize longer lists.
 
-_footer: Navigation drawers can include headers, subheads, and dividers to organize longer lists  - Active Indicator - Icon - Label - Badge label - Sheet - Divider - Section label (optional) - Scrim_
-_altText: Navigation drawer diagram numbering 8 elements._
+> **Figure:** Navigation drawers can include headers, subheads, and dividers to organize longer lists Active Indicator; Icon; Label; Badge label; Sheet; Divider; Section label (optional); Scrim *(Picture: Navigation drawer diagram numbering 8 elements.)*
 
-### Sheet
+#### Sheet
 
 A sheet holds all navigation drawer elements. Side sheets are used as the container for standard and modal navigation drawers.
 
 Navigation drawers that open from the side are always placed on the start edge of the screen, on the left for left-to-right (LTR) languages, and on the right for right-to-left (RTL) languages.
 
-_footer: A navigation drawer opens from the left side of the screen for left-to-right languages_
-_altText: Modal navigation drawer opening from left side of screen._
+> **Do:** A navigation drawer opens from the left side of the screen for left-to-right languages *(Picture: Modal navigation drawer opening from left side of screen.)*
 
-### Divider (optional)
+#### Divider (optional)
 
 Dividers can be used to separate groups of destinations within the navigation drawer.
 
-_footer: Use full-width dividers (1) to separate groups of destinations_
-_altText: Navigation drawer using horizontal dividers to separate a group of destinations_
+> **Do:** Use full-width dividers (1) to separate groups of destinations *(Picture: Navigation drawer using horizontal dividers to separate a group of destinations)*
 
-_footer: Don’t use dividers to separate individual destinations_
-_altText: Navigation drawer using horizontal dividers to separate individual destinations_
+> **Don't:** Don’t use dividers to separate individual destinations *(Picture: Navigation drawer using horizontal dividers to separate individual destinations)*
 
-### Active indicator
+#### Active indicator
 
 The active indicator is a background shape communicating which destination of the navigation drawer is currently being displayed.
 
-_footer: The active indicator (1) is a background shape communicating which destination of the navigation drawer is currently being displayed_
-_altText: Navigation drawer diagram numbering 1 element._
+> **Figure:** The active indicator (1) is a background shape communicating which destination of the navigation drawer is currently being displayed *(Picture: Navigation drawer diagram numbering 1 element.)*
 
-### Label text and icons
+#### Label text and icons
 
 Destinations in a navigation drawer take the form of actionable list items. Each item describes its destination using label text and an optional icon.
 
-_footer: Actionable list items in a navigation drawer describe each destination using (1) an optional icon and (2) required label text_
-_altText: Navigation drawer diagram numbering 2 elements._
+> **Figure:** Actionable list items in a navigation drawer describe each destination using (1) an optional icon and (2) required label text *(Picture: Navigation drawer diagram numbering 2 elements.)*
 
 Label text should be clear and short enough that it isn’t cut off by the sheet.
 
-_footer: Navigation drawers can use text labels without icons_
-_altText: Navigation drawer using only label text for 4 destinations. Label text “Inbox” in active destination._
+> **Figure:** Navigation drawers can use text labels without icons *(Picture: Navigation drawer using only label text for 4 destinations. Label text “Inbox” in active destination.)*
 
-_footer: Keep text labels concise, but truncate them if they extend beyond the container width_
-_altText: Navigation drawer with 1 truncated text label._
+> **Do:** Keep text labels concise, but truncate them if they extend beyond the container width *(Picture: Navigation drawer with 1 truncated text label.)*
 
-_footer: Don’t wrap label text_
-_altText: Navigation drawer with 1 text label with wrapped label text._
+> **Don't:** Don’t wrap label text *(Picture: Navigation drawer with 1 text label with wrapped label text.)*
 
-_footer: Don’t shrink text size in order to fit a text label on a single line_
-_altText: Navigation drawer with 1 text label featuring smaller text._
+> **Don't:** Don’t shrink text size in order to fit a text label on a single line *(Picture: Navigation drawer with 1 text label featuring smaller text.)*
 
 Icons can supplement labels as indicators of a destination. When used, they should always be placed before text. Other app components and content should reference these icons.
 
-_footer: Use recognizable icons when conventions exist_
-_altText: Navigation drawer with active destination “Inbox” featuring recognizable icon._
+> **Do:** Use recognizable icons when conventions exist *(Picture: Navigation drawer with active destination “Inbox” featuring recognizable icon.)*
 
-_footer: Don’t apply icons to some destinations and not others. Icons should be used for all destinations, or none._
-_altText: Navigation drawer with 4 destinations, 2 with text label and icon, 2 with only text label._
+> **Don't:** Don’t apply icons to some destinations and not others. Icons should be used for all destinations, or none. *(Picture: Navigation drawer with 4 destinations, 2 with text label and icon, 2 with only text label.)*
 
-### Section label (optional)
+#### Section label (optional)
 
 Short subhead section labels can help group related destinations in the navigation drawer.
 
-_footer: Related destinations can be grouped using short subhead section labels in the navigation drawer_
-_altText: Navigation drawer showing subhead section labels._
+> **Figure:** Related destinations can be grouped using short subhead section labels in the navigation drawer *(Picture: Navigation drawer showing subhead section labels.)*
 
-### Scrim (modal only)
+#### Scrim (modal only)
 
 Modal navigation drawers use a scrim to block interaction with the rest of the app. The scrim is placed directly behind the drawer’s sheet and can be tapped or clicked to dismiss the drawer.
 
-_footer: Scrim applied behind a modal navigation drawer_
-_altText: Modal navigation drawer with scrim placed behind._
+> **Figure:** Scrim applied behind a modal navigation drawer *(Picture: Modal navigation drawer with scrim placed behind.)*
 
-## Responsive layout
+### Responsive layout
 
 A product’s navigation component should change to suit the breakpoint and form factor of the screen.
 
 Modal navigation drawers can be used at any breakpoint but are most common in compact and medium breakpoints.
 
-Standard navigation drawers are best for expanded, large, and extra-large breakpoints. 
+Standard navigation drawers are best for expanded, large, and extra-large breakpoints.
 
 Use a transition when swapping components. For example, when switching from a portrait to landscape layout, the navigation rail should transform into a navigation drawer.
 
-_footer: Standard navigation drawers change size to suit the device’s screen_
-_altText: Navigation rail changing to navigation. drawer on a larger screen_
+> **Figure:** Standard navigation drawers change size to suit the device’s screen *(Picture: Navigation rail changing to navigation. drawer on a larger screen)*
 
-### Compact breakpoint
+#### Compact breakpoint
 
 Use modal navigation drawers in compact breakpoints. Or swap the drawer for a navigation bar.
 
 On web, when the screen size is smaller than 320 CSS pixels, swap the navigation drawer for a navigation bar to ensure accessibility.
 
-_footer: Use a modal navigation drawer on mobile screens_
-_altText: Modal navigation drawer with 1 active destination._
+> **Figure:** Use a modal navigation drawer on mobile screens *(Picture: Modal navigation drawer with 1 active destination.)*
 
-### Medium & expanded breakpoints
+#### Medium & expanded breakpoints
 
 Use a modal navigation drawer alone or with a navigation rail on medium and expanded breakpoints.
 
@@ -343,57 +331,51 @@ When a navigation rail and modal navigation drawer are used together, the drawer
 
 A standard navigation drawer can be used in [single pane layouts](/m3/pages/understanding-layout/parts-of-layout) in expanded breakpoints.
 
-_footer: Use a navigation rail on tablet screens, or also allow a drawer to open and close via a menu icon_
-_altText: Navigation drawer on tablet with 1 active destination._
+> **Video:** Use a navigation rail on tablet screens, or also allow a drawer to open and close via a menu icon *(Picture: Navigation drawer on tablet with 1 active destination.)*
 
-### Large and extra-large breakpoints
+#### Large and extra-large breakpoints
 
 For web experiences on laptop and desktop devices, use either a standard navigation drawer, or a navigation rail that transitions into a modal navigation drawer.
 
-_footer: Use a standard navigation drawer on large and desktop screens_
-_altText: Navigation drawer showing 1 active destination._
+> **Figure:** Use a standard navigation drawer on large and desktop screens *(Picture: Navigation drawer showing 1 active destination.)*
 
-## Behavior
+### Behavior
 
-### Scrolling
+#### Scrolling
 
 Navigation drawers can be vertically scrolled, independent of the rest of the screen’s content and UI. If the list of navigation destinations is longer than the height of the drawer, the drawer’s contents can be scrolled within the drawer.
 
-_footer: When a navigation drawer is scrolled, the body content should remain stationary_
-_altText: A navigation drawer on the left region of an email app is scrolled vertically without disturbing the rest of the content._
+> **Video:** When a navigation drawer is scrolled, the body content should remain stationary *(Picture: A navigation drawer on the left region of an email app is scrolled vertically without disturbing the rest of the content.)*
 
-### Visibility
+#### Visibility
 
 **Dismissible standard drawers** can be used for layouts that prioritize content (such as a photo gallery) or for apps where users are unlikely to switch destinations often. They should use a visible navigation menu icon to open and close the drawer.
 
-_footer: A standard dismissible navigation drawer is opened and closed by tapping the navigation menu icon in the app bar (1), and remains open until the menu icon is tapped again (2)_
-_altText: Side-by-side standard navigation drawer opened and then closed after tapping menu bar._
+> **Figure:** A standard dismissible navigation drawer is opened and closed by tapping the navigation menu icon in the app bar (1), and remains open until the menu icon is tapped again (2) *(Picture: Side-by-side standard navigation drawer opened and then closed after tapping menu bar.)*
 
-Permanently visible standard drawers allow quick navigation between unrelated destinations. They can’t be closed or dismissed by the user.
+**Permanently visible standard drawers** allow quick navigation between unrelated destinations. They can’t be closed or dismissed by the user.
 
-_footer: A permanently-visible standard navigation drawer on desktop_
-_altText: Standard navigation drawer moving between destinations._
+> **Figure:** A permanently-visible standard navigation drawer on desktop *(Picture: Standard navigation drawer moving between destinations.)*
 
-### Appearing
+#### Appearing
 
 When a navigation drawer animates on screen, it uses an [enter and exit](/m3/pages/motion-transitions) transition pattern.
 
-_footer: A navigation drawer animating on screen_
-_altText: In an email app, navigation drawer opens on menu icon click, and closes on outside click._
+> **Video:** A navigation drawer animating on screen *(Picture: In an email app, navigation drawer opens on menu icon click, and closes on outside click.)*
 
-<!-- section: Accessibility -->
+## Accessibility
 
-starNote:The navigation drawer is no longer recommended in the Material 3 Expressive update. For those who have updated, use an [expanded navigation rail](/m3/pages/navigation-rail/overview/), which has mostly the same functionality of the navigation drawer and adapts better across window size classes.
+**Note:** The navigation drawer is no longer recommended in the Material 3 Expressive update. For those who have updated, use an [expanded navigation rail](/m3/pages/navigation-rail/overview/), which has mostly the same functionality of the navigation drawer and adapts better across window size classes.
 
-## Use cases
+### Use cases
 
-Users should be able to: 
+Users should be able to:
 
 - Move between navigation destinations with assistive technology
 - Select a particular navigation destination from a set
 - Get appropriate feedback based on input type
 
-## Interaction & style
+### Interaction & style
 
 **Touch**
 
@@ -402,8 +384,7 @@ Users should be able to: 
 - The icon switches from outlined to filled
 - The icon changes color, becoming darker
 
-_footer: Touch: Tap_
-_altText: Active indicator and other visual cues appear when nav drawers are tapped._
+> **Video:** Touch: Tap *(Picture: Active indicator and other visual cues appear when nav drawers are tapped.)*
 
 **Cursor**
 
@@ -412,47 +393,41 @@ _altText: Active indicator and other visual cues appear when nav drawers are tap
 - The icon switches from outlined to filled
 - The icon changes color, becoming darker in light theme and lighter in dark theme, to increase the contrast
 
-_footer: Cursor: Hover, Click_
-_altText: When a cursor goes over a navigation drawer, a hover indicator appears. When tapped, the active indicator appears._
+> **Video:** Cursor: Hover, Click *(Picture: When a cursor goes over a navigation drawer, a hover indicator appears. When tapped, the active indicator appears.)*
 
-## Initial focus
+### Initial focus
 
 Initial focus lands directly on the first navigation item, since that is the first interactive element of the component.
 
-_footer: Focus lands on first navigation item_
-_altText: 1. Tab lands on the first navigation item, Inbox. 2. Down arrow to get to the second navigation item, Outbox._
+> **Figure:** Focus lands on first navigation item *(Picture: 1. Tab lands on the first navigation item, Inbox. 2. Down arrow to get to the second navigation item, Outbox.)*
 
-## Closing
+### Closing
 
 The modal navigation drawer can be dismissed by selecting the scrim that covers the rest of the screen.
 
-_footer: Select the scrim to close the navigation drawer_
-_altText: A navigation drawer with a scrim covering the body content. A touch target is selecting the scrim._
+> **Figure:** Select the scrim to close the navigation drawer *(Picture: A navigation drawer with a scrim covering the body content. A touch target is selecting the scrim.)*
 
-## Visual indicators
+### Visual indicators
 
 Icons are the primary focus of the navigation and such give the dominant cue of its state. Use a filled icon for the selected destination to differentiate from the outlined icons of non-selected destinations.
 
-_footer: The navigation item is selected via **Space**/**Enter**_
-_altText: Space + enter is used to select the navigation item inbox._
+> **Figure:** The navigation item is selected via **Space**/** Enter** *(Picture: Space + enter is used to select the navigation item inbox.)*
 
-_footer: Use a filled icon for the selected navigation destination to differentiate from the other destinations_
-_altText: A navigation drawer with the home destination using a filled icon._
+> **Do:** Use a filled icon for the selected navigation destination to differentiate from the other destinations *(Picture: A navigation drawer with the home destination using a filled icon.)*
 
-_footer: Avoid keeping the icon style for the selected navigation destination the same as unselected destination's icons. This removes an important visual indicator of which destination is active._
-_altText: A navigation drawer with the home destination using an outlined icon._
+> **Don't:** Avoid keeping the icon style for the selected navigation destination the same as unselected destination's icons. This removes an important visual indicator of which destination is active. *(Picture: A navigation drawer with the home destination using an outlined icon.)*
 
-_footer: When selected, the icon fills, darkens in light theme (or lightens in dark theme), and is backed by an active indicator shape_
-_altText: A selected home icon using a filled icon and active indicator and a unselected home icon using an outlined icon._
+> **Figure:** When selected, the icon fills, darkens in light theme (or lightens in dark theme), and is backed by an active indicator shape *(Picture: A selected home icon using a filled icon and active indicator and a unselected home icon using an outlined icon.)*
 
-## Keyboard navigation
+### Keyboard navigation
 
-**Keys** | **Actions** |
-Tab | Focus lands on the first navigation destination  |
-Space or Enter | Selects the focused navigation destination, and focus moves to the newly opened section (if applicable) |
-Arrow | Navigate between destinations within the navigation drawer |
+| **Keys** | **Actions** |
+| --- | --- |
+| Tab | Focus lands on the first navigation destination |
+| Space or Enter | Selects the focused navigation destination, and focus moves to the newly opened section (if applicable) |
+| Arrow | Navigate between destinations within the navigation drawer |
 
-## Labeling elements
+### Labeling elements
 
 The accessibility label for a navigation item is typically the same as the destination name.
 
@@ -460,10 +435,8 @@ If the UI text is correctly linked, assistive tech (such as a screenreader) will
 
 For Android Views (MDC-Android), a more descriptive accessibility label is not available to be set and the role is not announced.
 
-_footer: A navigation drawer’s accessibility label can incorporate its adjacent UI text_
-_altText: A navigation drawer item’s label text and accessibility label both read “photos.” The role is “tab.”_
+> **Figure:** A navigation drawer’s accessibility label can incorporate its adjacent UI text *(Picture: A navigation drawer item’s label text and accessibility label both read “photos.” The role is “tab.”)*
 
-When the visible UI text is ambiguous, accessibility labels need to be more descriptive. For example, a navigation destination visibly labeled **Recents** would benefit from additional information in its accessibility label to clarify the destination’s intent.
+When the visible UI text is ambiguous, accessibility labels need to be more descriptive. For example, a navigation destination visibly labeled **Recents** would benefit from additional information in its accessibility label to clarify the destination’s intent.
 
-_footer: While the visible label text reads **Recents,** the accessibility label for this destination clarifies its function: **Recent images**_
-_altText: A navigation drawer item’s label text is “recents”, the accessibility label is “recent images.” The role is “tab.”_
+> **Figure:** While the visible label text reads **Recents,** the accessibility label for this destination clarifies its function: **Recent images** *(Picture: A navigation drawer item’s label text is “recents”, the accessibility label is “recent images.” The role is “tab.”)*

@@ -4,19 +4,20 @@
 
 slug: content-overview  |  updated: 2026-07-17T05:27:18.520Z
 
-<!-- section: Overview -->
+## Overview
 
 - UI text should be clear to anyone
 - Follow [Associated Press (AP) Style](http://www.apstylebook.com) unless noted otherwise
 
-_altText: UI content templates for various components._
+> **Figure:** UI content templates for various components.
 
-## Resources
+### Resources
 
-Type | Resource |
-Design  | [AP Stylebook](https://www.apstylebook.com/) |
+| Type | Resource |
+| --- | --- |
+| Design | [AP Stylebook](https://www.apstylebook.com/) |
 
-## What’s new
+### What’s new
 
 - Updated content and organization
 - Updated guidance on first-person pronouns

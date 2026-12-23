@@ -4,11 +4,11 @@
 
 slug: building-for-all  |  updated: 2026-07-17T04:57:22.302Z
 
-<!-- section: User needs -->
+## User needs
 
 Product teams can't always represent all of their users, but they can better understand different people’s experiences and needs by working with communities, organizations, experts, and researchers. Including perspectives of those who are often overlooked leads to building more helpful products for everyone.
 
-## Dimensions of experience
+### Dimensions of experience
 
 Considering people’s attributes and environments can help:
 
@@ -32,23 +32,20 @@ Keep this evolving list in mind when you conduct research and design, comprehens
 - Socioeconomic status
 - Technology proficiency
 
-<!-- section: Co-design -->
+## Co-design
 
 Co-design supports innovation by involving the people who use a product or service in the creation process and goes beyond traditional user research. Prioritize engaging with people of varied backgrounds and experiences and remember that building with everyone is an ongoing process. By actively engaging with communities that are often overlooked, you can build products that are more beneficial for everyone. Validate your assumptions and discover new opportunities by conducting market research with a broad range of people.
 
-## Questions to consider
+### Questions to consider
 
-- What are some opportunities to address user needs keeping in mind attributes of people and their contexts? 
-Who else can benefit from the product?
-- What are their needs?
-- How are you making sure overlooked communities are included in ongoing testing?
-
-- How are you engaging community members and experts early and often throughout the development process? 
-How will their feedback shape key decisions about feature priorities, functionality, and messaging?
-- How can you continue to apply these insights as you move from the ideation phase to other stages of product development?
-- What are some opportunities to gain even more insights?
-
-- What are the risks and potential harms if you exclude people from overlooked communities? 
-How can you address them?
-
+- What are some opportunities to address user needs keeping in mind attributes of people and their contexts?
+  - Who else can benefit from the product?
+  - What are their needs?
+  - How are you making sure overlooked communities are included in ongoing testing?
+- How are you engaging community members and experts early and often throughout the development process?
+  - How will their feedback shape key decisions about feature priorities, functionality, and messaging?
+  - How can you continue to apply these insights as you move from the ideation phase to other stages of product development?
+  - What are some opportunities to gain even more insights?
+- What are the risks and potential harms if you exclude people from overlooked communities?
+  - How can you address them?
 - If your tool uses ML or AI, what can you do to mitigate the risk of bias? This [collection of resources](https://design.google/library/people-ai-research) can help.

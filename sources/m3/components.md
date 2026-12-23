@@ -4,124 +4,88 @@
 
 slug: components  |  updated: 2026-11-17T00:43:22.935Z
 
-<!-- section: Tab 1 -->
+## Tab 1
 
-## Buttons
+### Buttons
 
-_footer: Button groups organize buttons and add interactions between them_
-_link: https://m3.material.io/components/button-groups/overview_
+> **Card: Button groups** — Button groups organize buttons and add interactions between them (https://m3.material.io/components/button-groups/overview)
 
-_footer: Buttons prompt most actions in a UI_
-_link: https://m3.material.io/components/buttons/overview_
+> **Card: Buttons** — Buttons prompt most actions in a UI (https://m3.material.io/components/buttons/overview)
 
-_footer: Extended floating action buttons (extended FABs) help people take primary actions_
-_link: https://m3.material.io/components/extended-fab/overview_
+> **Card: Extended FABs** — Extended floating action buttons (extended FABs) help people take primary actions (https://m3.material.io/components/extended-fab/overview)
 
-_footer: The floating action button (FAB) menu opens from a FAB to display multiple related actions_
-_link: https://m3.material.io/components/fab-menu/overview_
+> **Card: FAB menu** — The floating action button (FAB) menu opens from a FAB to display multiple related actions (https://m3.material.io/components/fab-menu/overview)
 
-_footer: Floating action buttons (FABs) help people take primary actions_
-_link: https://m3.material.io/components/floating-action-button/overview_
+> **Card: Floating action buttons (FABs)** — Floating action buttons (FABs) help people take primary actions (https://m3.material.io/components/floating-action-button/overview)
 
-_footer: Icon buttons help people take actions with a single tap_
-_link: https://m3.material.io/components/icon-buttons/overview_
+> **Card: Icon buttons** — Icon buttons help people take actions with a single tap (https://m3.material.io/components/icon-buttons/overview)
 
-_footer: Segmented buttons help people select options, switch views, or sort elements_
-_link: https://m3.material.io/components/segmented-buttons/overview_
+> **Card: Segmented buttons** — Segmented buttons help people select options, switch views, or sort elements (https://m3.material.io/components/segmented-buttons/overview)
 
-_footer: Split buttons open a menu to give people more options related to an action_
-_link: https://m3.material.io/components/split-button_
+> **Card: Split buttons** — Split buttons open a menu to give people more options related to an action (https://m3.material.io/components/split-button)
 
-## Date & time pickers
+### Date & time pickers
 
-_footer: Date pickers let people select a date, or a range of dates_
-_link: https://m3.material.io/components/date-pickers/overview_
+> **Card: Date pickers** — Date pickers let people select a date, or a range of dates (https://m3.material.io/components/date-pickers/overview)
 
-_footer: Time pickers help people select and set a specific time_
-_link: https://m3.material.io/components/time-pickers/overview_
+> **Card: Time pickers** — Time pickers help people select and set a specific time (https://m3.material.io/components/time-pickers/overview)
 
-## Loading & progress
+### Loading & progress
 
-_footer: Loading indicators show the progress of a process for a short wait time_
-_link: https://m3.material.io/components/loading-indicator/overview_
+> **Card: Loading indicator** — Loading indicators show the progress of a process for a short wait time (https://m3.material.io/components/loading-indicator/overview)
 
-_footer: Progress indicators show the status of a process in real time_
-_link: https://m3.material.io/components/progress-indicators/overview_
+> **Card: Progress indicators** — Progress indicators show the status of a process in real time (https://m3.material.io/components/progress-indicators/overview)
 
-## Navigation
+### Navigation
 
-_footer: Navigation bars let people switch between UI views on smaller devices_
-_link: https://m3.material.io/components/navigation-bar/overview_
+> **Card: Navigation bar** — Navigation bars let people switch between UI views on smaller devices (https://m3.material.io/components/navigation-bar/overview)
 
-_footer: Navigation drawers let people switch between UI views on larger devices_
-_link: https://m3.material.io/components/navigation-drawer/overview_
+> **Card: Navigation drawer** — Navigation drawers let people switch between UI views on larger devices (https://m3.material.io/components/navigation-drawer/overview)
 
-_footer: Navigation rails let people switch between UI views on mid-sized devices_
-_link: https://m3.material.io/components/navigation-rail/overview_
+> **Card: Navigation rail** — Navigation rails let people switch between UI views on mid-sized devices (https://m3.material.io/components/navigation-rail/overview)
 
-## Sheets
+### Sheets
 
-_footer: Bottom sheets show secondary content anchored to the bottom of the screen_
-_link: https://m3.material.io/components/bottom-sheets/overview_
+> **Card: Bottom sheets** — Bottom sheets show secondary content anchored to the bottom of the screen (https://m3.material.io/components/bottom-sheets/overview)
 
-_footer: Side sheets show secondary content anchored to the side of the screen_
-_link: https://m3.material.io/components/side-sheets/overview_
+> **Card: Side sheets** — Side sheets show secondary content anchored to the side of the screen (https://m3.material.io/components/side-sheets/overview)
 
-## All other components
+### All other components
 
-_footer: App bars are placed at the top of the screen to help people navigate through a product_
-_link: https://m3.material.io/components/app-bars/overview_
+> **Card: App bars** — App bars are placed at the top of the screen to help people navigate through a product (https://m3.material.io/components/app-bars/overview)
 
-_footer: Badges show notifications, counts, or status information on navigation items and icons_
-_link: https://m3.material.io/components/badges/overview_
+> **Card: Badges** — Badges show notifications, counts, or status information on navigation items and icons (https://m3.material.io/components/badges/overview)
 
-_footer: Cards display content and actions about a single subject_
-_link: https://m3.material.io/components/cards/overview_
+> **Card: Cards** — Cards display content and actions about a single subject (https://m3.material.io/components/cards/overview)
 
-_footer: Carousels show a collection of items that can be scrolled on and off the screen_
-_link: https://m3.material.io/components/carousel/overview_
+> **Card: Carousel** — Carousels show a collection of items that can be scrolled on and off the screen (https://m3.material.io/components/carousel/overview)
 
-_footer: Checkboxes let users select one or more items from a list, or turn an item on or off_
-_link: https://m3.material.io/components/checkbox/overview_
+> **Card: Checkbox** — Checkboxes let users select one or more items from a list, or turn an item on or off (https://m3.material.io/components/checkbox/overview)
 
-_footer: Chips help people enter information, make selections, filter content, or trigger actions_
-_link: https://m3.material.io/components/chips/overview_
+> **Card: Chips** — Chips help people enter information, make selections, filter content, or trigger actions (https://m3.material.io/components/chips/overview)
 
-_footer: Dialogs provide important prompts in a user flow_
-_link: https://m3.material.io/components/dialogs/overview_
+> **Card: Dialogs** — Dialogs provide important prompts in a user flow (https://m3.material.io/components/dialogs/overview)
 
-_footer: Dividers are thin lines that group content in lists or other containers_
-_link: https://m3.material.io/components/divider/overview_
+> **Card: Divider** — Dividers are thin lines that group content in lists or other containers (https://m3.material.io/components/divider/overview)
 
-_footer: Lists are continuous, vertical indexes of text and images_
-_link: https://m3.material.io/components/lists/overview_
+> **Card: Lists** — Lists are continuous, vertical indexes of text and images (https://m3.material.io/components/lists/overview)
 
-_footer: Menus display a list of choices on a temporary surface_
-_link: https://m3.material.io/components/menus/overview_
+> **Card: Menus** — Menus display a list of choices on a temporary surface (https://m3.material.io/components/menus/overview)
 
-_footer: Radio buttons let people select one option from a set of options_
-_link: https://m3.material.io/components/radio-button/overview_
+> **Card: Radio button** — Radio buttons let people select one option from a set of options (https://m3.material.io/components/radio-button/overview)
 
-_footer: Search lets people enter a keyword or phrase to get relevant information_
-_link: https://m3.material.io/components/search/overview_
+> **Card: Search** — Search lets people enter a keyword or phrase to get relevant information (https://m3.material.io/components/search/overview)
 
-_footer: Sliders allow users to make selections from a range of values_
-_link: https://m3.material.io/components/sliders/overview_
+> **Card: Sliders** — Sliders allow users to make selections from a range of values (https://m3.material.io/components/sliders/overview)
 
-_footer: Snackbars show short updates about app processes at the bottom of the screen_
-_link: https://m3.material.io/components/snackbar/overview_
+> **Card: Snackbar** — Snackbars show short updates about app processes at the bottom of the screen (https://m3.material.io/components/snackbar/overview)
 
-_footer: Switches toggle the selection of an item on and off_
-_link: https://m3.material.io/components/switch/overview_
+> **Card: Switch** — Switches toggle the selection of an item on and off (https://m3.material.io/components/switch/overview)
 
-_footer: Tabs organize content across different screens and views_
-_link: https://m3.material.io/components/tabs/overview_
+> **Card: Tabs** — Tabs organize content across different screens and views (https://m3.material.io/components/tabs/overview)
 
-_footer: Text fields let users enter text into a UI_
-_link: https://m3.material.io/components/text-fields/overview_
+> **Card: Text fields** — Text fields let users enter text into a UI (https://m3.material.io/components/text-fields/overview)
 
-_footer: Toolbars display frequently used actions relevant to the current page_
-_link: https://m3.material.io/components/toolbars/overview_
+> **Card: Toolbars** — Toolbars display frequently used actions relevant to the current page (https://m3.material.io/components/toolbars/overview)
 
-_footer: Tooltips display brief labels or messages_
-_link: https://m3.material.io/components/tooltips/overview_
+> **Card: Tooltips** — Tooltips display brief labels or messages (https://m3.material.io/components/tooltips/overview)

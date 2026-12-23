@@ -4,20 +4,19 @@
 
 slug: color-resources  |  updated: 2026-07-17T04:58:21.083Z
 
-<!-- section: Tab 1 -->
+## Tab 1
 
-### Material Theme Builder
+#### Material Theme Builder
 
 Material Theme Builder (MTB) is a Figma plugin that allows makers to emulate the color extraction process for dynamic color and create custom tonal schemes.
 
-MTB creates a full tonal scheme, contrast checking, and tokens. 
+MTB creates a full tonal scheme, contrast checking, and tokens.
 
 [Material Theme Builder plugin](https://www.figma.com/community/plugin/1034969338659738588/material-theme-builder)
 
-_footer: Material Theme Builder lets you create color schemes and apply them to your designs._
-_altText: Screenshot of Figma design software showing a color scheme diagram on the canvas, a modal popup with the Material Theme Builder UI, and color scheme styles listed in the right UI pane._
+> **Figure:** Material Theme Builder lets you create color schemes and apply them to your designs. *(Picture: Screenshot of Figma design software showing a color scheme diagram on the canvas, a modal popup with the Material Theme Builder UI, and color scheme styles listed in the right UI pane.)*
 
-## Tutorials and codelabs
+### Tutorials and codelabs
 
 - [Visualizing dynamic color in your app](https://codelabs.developers.google.com/visualize-dynamic-color?hl=en#0) — Learn how to apply user-generated color to your app
 - [Designing with accessible colors](https://codelabs.developers.google.com/color-contrast-accessibility?hl=en#0) — Learn how color relates to accessibility and contrast guidelines

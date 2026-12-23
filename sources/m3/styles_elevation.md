@@ -4,7 +4,7 @@
 
 slug: elevation  |  updated: 2026-12-01T21:06:02.547Z
 
-<!-- section: Overview -->
+## Overview
 
 - Elevation is applied to all surfaces and components
 - Tokens codify the distance on the z-axis to ensure components appear consistently relative to each other
@@ -15,98 +15,59 @@ slug: elevation  |  updated: 2026-12-01T21:06:02.547Z
 
 Elevation is measured as the distance between components along the z-axis in density-independent pixels (dps).
 
-_footer: Elevation represents the distance between elements. The product applies color to represent elevation.  - One surface at 1dp elevation and another surface at 8dp elevation, as viewed from the front  - The difference in elevation between the two surfaces is 7dp, as viewed from the side_
-_altText: 1 diagram shows a light purple square and a darker purple square. A second one shows a side view of the squares in elevation, showing that the light square is lower in elevation than the dark square._
+> **Figure:** Elevation represents the distance between elements. The product applies color to represent elevation. One surface at 1dp elevation and another surface at 8dp elevation, as viewed from the front; The difference in elevation between the two surfaces is 7dp, as viewed from the side *(Picture: 1 diagram shows a light purple square and a darker purple square. A second one shows a side view of the squares in elevation, showing that the light square is lower in elevation than the dark square.)*
 
-## Availability & resources
+### Availability & resources
 
-|
-Resource
- |
-Status
- |
+|  | Resource | Status |
+| --- | --- | --- |
+| Design | [Design Kit (Figma)](https://www.figma.com/community/file/1035203688168086460) | Available |
+| Implementation | [Flutter](https://api.flutter.dev/flutter/material/ElevationOverlay-class.html) | Available |
+| Implementation | [Jetpack Compose](https://developer.android.com/develop/ui/compose/designsystems/material3?_gl=1*zh4ff1*_up*MQ..*_ga*MTQ4NTEwOTIzLjE3NDA0MDY2Njk.*_ga_6HH9YJMN9M*MTc0MDQwNjY2OC4xLjAuMTc0MDQwNjY2OC4wLjAuNjU3NTAyNDY.#elevation) | Available |
+| Implementation | [MDC - Android](https://github.com/material-components/material-components-android/blob/d56070586102b66486f7f8697de077c3d7689922/docs/theming/Color.md#using-surface-colors) | Available |
+| Implementation | [MWC - Web](https://github.com/material-components/material-web/blob/919fe12badcfee4dcd72c390c0869dd8f996b51c/docs/components/elevation.md) | Available |
 
-Design
- |
-[Design Kit (Figma)](https://www.figma.com/community/file/1035203688168086460)
- |
-Available
- |
-
-Implementation
- |
-[Flutter](https://api.flutter.dev/flutter/material/ElevationOverlay-class.html)
- |
-Available
- |
-
-[Jetpack Compose](https://developer.android.com/develop/ui/compose/designsystems/material3?_gl=1*zh4ff1*_up*MQ..*_ga*MTQ4NTEwOTIzLjE3NDA0MDY2Njk.*_ga_6HH9YJMN9M*MTc0MDQwNjY2OC4xLjAuMTc0MDQwNjY2OC4wLjAuNjU3NTAyNDY.#elevation)
- |
-Available
- |
-
-[MDC - Android](https://github.com/material-components/material-components-android/blob/d56070586102b66486f7f8697de077c3d7689922/docs/theming/Color.md#using-surface-colors)
- |
-Available
- |
-
-[MWC - Web](https://github.com/material-components/material-web/blob/919fe12badcfee4dcd72c390c0869dd8f996b51c/docs/components/elevation.md)
- |
-Available
- |
-
-## Differences from M2
+### Differences from M2
 
 - Shadows: Instead of applying shadows by default to all levels, use shadows only when required to create additional protection against a background or to encourage interaction
 - Color: New color mappings and compatibility with dynamic color
 - Levels: Elevation is now described in terms of levels
 
-_footer: M2: Shadows applied at all levels_
-_altText: Diagram of 2 concentric squares. The inner square is at 12dp and has a larger shadow than the outer square, which is at 3dp._
+> **Figure:** M2: Shadows applied at all levels *(Picture: Diagram of 2 concentric squares. The inner square is at 12dp and has a larger shadow than the outer square, which is at 3dp.)*
 
-_footer: M3: Using color instead of shadows to communicate elevation_
-_altText: Diagram of 2 concentric squares without shadows. Instead, the inner square is at level and tonally darker than the outer square, which is at level 2._
+> **Figure:** M3: Using color instead of shadows to communicate elevation *(Picture: Diagram of 2 concentric squares without shadows. Instead, the inner square is at level and tonally darker than the outer square, which is at level 2.)*
 
-## All surfaces & components have elevation values
+### All surfaces & components have elevation values
 
 Surfaces at different elevations do the following:
 
--
-Allow surfaces to move in front of and behind other surfaces, such as content scrolling behind app bars
+1. Allow surfaces to move in front of and behind other surfaces, such as content scrolling behind app bars
+2. Reflect spatial relationships, such as how a FAB's shadow indicates it's separate from a card collection
+3. Focus attention on the highest elevation, such as a dialog temporarily appearing in front of other surfaces
 
--
-Reflect spatial relationships, such as how a FAB's shadow indicates it's separate from a card collection
+> **Video:** Elevation can be depicted using shadows or other visual cues, such as surface fills with a tone difference *(Picture: 2 screens showing surfaces moving in front of and behind other surfaces, the shadow of a FAB, and a dialog appearing at the highest elevation.)*
 
--
-Focus attention on the highest elevation, such as a dialog temporarily appearing in front of other surfaces
-
-_footer: Elevation can be depicted using shadows or other visual cues, such as surface fills with a tone difference_
-_altText: 2 screens showing surfaces moving in front of and behind other surfaces, the shadow of a FAB, and a dialog appearing at the highest elevation._
-
-### Resting elevation (default)
+#### Resting elevation (default)
 
 All components have a default resting elevation. Avoid changing the default elevation of Material components.
 
-_footer: All components have a default elevation which should be used_
-_altText: A floating action button with a shadow._
+> **Figure:** All components have a default elevation which should be used *(Picture: A floating action button with a shadow.)*
 
-### Changing elevation
+#### Changing elevation
 
 Components should change elevation in response to system events or user interaction, like hovering. This elevation change should be consistent across all similar elements.
 
 For example, hovering a FAB temporarily increases the elevation by 1 level, from level 3 to level 4. All Material buttons increase elevation by 1 level when hovered.
 
-_footer: Hovering over a button increases its elevation to show user interaction_
-_altText: FAB elevation from the top and side showing the button elevation changing from 5dp to 8dp on hover._
+> **Video:** Hovering over a button increases its elevation to show user interaction *(Picture: FAB elevation from the top and side showing the button elevation changing from 5dp to 8dp on hover.)*
 
-<!-- section: Applying elevation -->
+## Applying elevation
 
 Material 3’s elevation system is deliberately limited to just a handful of levels. This creative constraint means you need to make thoughtful decisions about your UI’s elevation story.
 
-_footer: Material uses six levels of elevation, each with a corresponding dp value. These values are named for their relative distance above the UI’s surface: 0, +1, +2, +3, +4, and +5. An element’s resting state can be on levels 0 to +3, while levels +4 and +5 are reserved for user-interacted states such as hover and dragged._
-_altText: Diagram showing the 5 elevation levels and their respective dp values._
+> **Figure:** Material uses six levels of elevation, each with a corresponding dp value. These values are named for their relative distance above the UI’s surface: 0, +1, +2, +3, +4, and +5. An element’s resting state can be on levels 0 to +3, while levels +4 and +5 are reserved for user-interacted states such as hover and dragged. *(Picture: Diagram showing the 5 elevation levels and their respective dp values.)*
 
-## Depicting elevation
+### Depicting elevation
 
 Elevation can be depicted using shadows or other visual cues, such as surface fills with a tone difference or scrims.
 
@@ -116,33 +77,26 @@ To successfully depict elevation, a surface must show:
 - Overlap with other surfaces, either at rest or in motion
 - Distance from other surfaces
 
-_footer: - Two overlapping surfaces with distinct tonal values - Two overlapping surfaces with the same tonal values separated via shadow - Two overlapping surfaces with the same tonal values separated via scrim_
-_altText: 3 images. The first shows a  violet square overlapping a white square. The second shows 2 overlapping squares with the same color, but with shadows beneath the top square. The third shows a violet square overlapping a dark gray square._
+> **Figure:** Two overlapping surfaces with distinct tonal values; Two overlapping surfaces with the same tonal values separated via shadow; Two overlapping surfaces with the same tonal values separated via scrim *(Picture: 3 images. The first shows a violet square overlapping a white square. The second shows 2 overlapping squares with the same color, but with shadows beneath the top square. The third shows a violet square overlapping a dark gray square.)*
 
-### Tonal difference
+#### Tonal difference
 
 Tonal difference between surfaces helps to express the tactile quality of Material surfaces. It shows where one surface ends and another begins by separating different parts of a UI into identifiable components. For example, the edges of an app bar show that it's separate from a list, communicating to a person that the list scrolls independently of the app bar.
 
 By default, Material 3's surfaces use tonal difference to indicate separation. Other methods can be used to indicate edges, such as:
 
--
-Giving surfaces a drop shadow
+- Giving surfaces a drop shadow
+- Placing a scrim behind a surface
 
--
-Placing a scrim behind a surface
-
-_footer: - A FAB's elevation helps separate it from body content  - A scrim appears below a modal to communicate importance  - Tonal differences between a navigation bar and body content indicate separate surfaces_
-_altText: Elevation, scrim, and tonal differences used to indicate separation._
+> **Figure:** A FAB's elevation helps separate it from body content; A scrim appears below a modal to communicate importance; Tonal differences between a navigation bar and body content indicate separate surfaces *(Picture: Elevation, scrim, and tonal differences used to indicate separation.)*
 
 For interactive components, edges must create sufficient contrast between surfaces (by meeting or exceeding accessible contrast ratios) for them to be seen as separate from one another.
 
-_footer: Ensure floating elements have sufficient contrast with surfaces beneath_
-_altText: FAB separated from the surface beneath it using a shadow._
+> **Do:** Ensure floating elements have sufficient contrast with surfaces beneath *(Picture: FAB separated from the surface beneath it using a shadow.)*
 
-_footer: Don't use colors with insufficient contrast. The relationship between surfaces must be clear._
-_altText: FAB without shadows, insufficiently separated from the surface beneath it._
+> **Don't:** Don't use colors with insufficient contrast. The relationship between surfaces must be clear. *(Picture: FAB without shadows, insufficiently separated from the surface beneath it.)*
 
-### Surface color roles & elevation
+#### Surface color roles & elevation
 
 You can pick from a range of surface and surface container color roles. These roles are not tied to elevation, and provide flexibility for defining containment areas.
 
@@ -150,169 +104,57 @@ Any overlapping containment areas or components should have different color role
 
 [More on surface color roles](/m3/pages/color-roles/tab-1#89f972b1-e372-494c-aabc-69aea34ed591)
 
-_footer: - Surface - Surface container_
-_altText: Diagram of email home screen with "1" indicating the list item background color and "2" indicating the navigation bar background color._
+> **Figure:** Surface; Surface container *(Picture: Diagram of email home screen with "1" indicating the list item background color and "2" indicating the navigation bar background color.)*
 
-## Shadows
+### Shadows
 
 Shadows can express the degree of elevation between surfaces in ways that other techniques can't.
 
 Both a shadow’s size and amount of softness or diffusion express the degree of distance between two surfaces. For example, a surface with a shadow that's small and sharp indicates a surface’s close proximity to the surface behind it. Larger, softer shadows express more distance.
 
-_footer: Smaller, sharper shadows indicate a surface’s close proximity to the surface behind it_
-_altText: Podcast app with each show displayed as a card separated from the background using small dark shadows._
+> **Figure:** Smaller, sharper shadows indicate a surface’s close proximity to the surface behind it *(Picture: Podcast app with each show displayed as a card separated from the background using small dark shadows.)*
 
-_footer: Larger, softer shadows express more distance between a surface and the one behind it_
-_altText: Podcast app with each show displayed as a card separated from the background using more fuzzy and diffused shadows._
+> **Figure:** Larger, softer shadows express more distance between a surface and the one behind it *(Picture: Podcast app with each show displayed as a card separated from the background using more fuzzy and diffused shadows.)*
 
 When it comes to applying shadows, less is more. The fewer levels in your UI, the more power they have to direct attention and action.
 
-### When to use visible shadows
+#### When to use visible shadows
 
-#### Protect elements
+##### Protect elements
 
 When a background is patterned or visually busy, the hairline style might not provide sufficient protection. In these cases, use elevation to separate and emphasize elements such as cards, chips, or buttons.
 
-_footer: Interactive elements are emphasized with elevation_
-_altText: Buttons with shadows separating them from a background image._
+> **Figure:** Interactive elements are emphasized with elevation *(Picture: Buttons with shadows separating them from a background image.)*
 
-#### Encourage interaction
+##### Encourage interaction
 
 Elements can temporarily lift on focus, selection, or another kind of interaction, like swipe. A raised element can also lower when a higher element appears.
 
-_footer: Elevation encourages interaction_
-_altText: Screen in an email app in which sliding over an email card allows you to delete it._
+> **Video:** Elevation encourages interaction *(Picture: Screen in an email app in which sliding over an email card allows you to delete it.)*
 
-## Scrims
+### Scrims
 
 A scrim can bring focus to specific elements by increasing the visual contrast of a large layered surface. Use the scrim beneath elements like modals and expanded navigation menus.
 
 Scrims use the scrim color role at an opacity of 32%.
 
-_footer: Scrims help bring focus to important elements like the navigation rail_
-_altText: Large screen news app with a navigation rail separated from the body content by a scrim._
-
-<!-- section: Tokens -->
+> **Figure:** Scrims help bring focus to important elements like the navigation rail *(Picture: Large screen news app with a navigation rail separated from the body content by a scrim.)*
 
 ## Tokens
 
-Elevation levels can be implemented with tokens. Surface tint color is deprecated. Use elevation level tokens (0–5) instead. [Learn more about design tokens](/m3/pages/design-tokens/overview)
+### Tokens
 
-## Component elevation
+Elevation levels can be implemented with tokens. Surface tint color is deprecated. Use elevation level tokens (0–5) instead. [Learn more about design tokens](/m3/pages/design-tokens/overview)
+
+### Component elevation
 
 Most components have a default elevation. Component elevation is only used to determine where the component sits in relation to other components, including when hovered or focused, which usually raises elevation by one level. Elevation has no shadow or value of its own by default.
 
-Resting level
- |
-Component
- |
-dp height
- |
-
-5
- |
-(not assigned as resting level)
- |
-12dp
- |
-
-4
- |
-(not assigned as resting level)
- |
-8dp
- |
-
-3
- |
-Date pickers
-
-Dialogs (modal)
-
-Extended FAB
-
-FAB
-
-FAB menu (close button)
-
-Search
-
-Time pickers
- |
-6dp
- |
-
-2
- |
-App bar (scrolled)
-
-Menu
-
-Navigation bar
-
-Rich tooltip
-
-Toolbar
- |
-3dp
- |
-
-1
- |
-Banner
-
-Bottom sheet (modal)
-
-Button (elevated)
-
-Card (elevated)
-
-Chips (elevated)
-
-Navigation drawer (modal)
-
-Side sheet (modal)
- |
-1dp
- |
-
-0
- |
-App bar (not scrolled)
-
-Buttons (filled, tonal, outlined)
-
-Button groups
-
-Cards (filled, outlined)
-
-Carousel
-
-Chips
-
-Dialog (full-screen)
-
-Extended FAB (in navigation rail)
-
-FAB (in navigation rail)
-
-FAB menu (list items)
-
-Icon buttons
-
-List
-
-Navigation rail
-
-Segmented button
-
-Side sheet (docked)
-
-Slider
-
-Split button
-
-Tabs
- |
-0dp
- |
+| Resting level | Component | dp height |
+| --- | --- | --- |
+| 5 | (not assigned as resting level) | 12dp |
+| 4 | (not assigned as resting level) | 8dp |
+| 3 | Date pickers Dialogs (modal) Extended FAB FAB FAB menu (close button) Search Time pickers | 6dp |
+| 2 | App bar (scrolled) Menu Navigation bar Rich tooltip Toolbar | 3dp |
+| 1 | Banner Bottom sheet (modal) Button (elevated) Card (elevated) Chips (elevated) Navigation drawer (modal) Side sheet (modal) | 1dp |
+| 0 | App bar (not scrolled) Buttons (filled, tonal, outlined) Button groups Cards (filled, outlined) Carousel Chips Dialog (full-screen) Extended FAB (in navigation rail) FAB (in navigation rail) FAB menu (list items) Icon buttons List Navigation rail Segmented button Side sheet (docked) Slider Split button Tabs | 0dp |

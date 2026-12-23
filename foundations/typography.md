@@ -1,6 +1,6 @@
 # Typography
 
-Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). On the web `1sp` is `1px`.
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). On the web `1sp` is `1px`.
 
 ## The type scale
 
@@ -55,7 +55,7 @@ All values from [TypeScaleTokens.kt](../sources/tokens/base/TypeScaleTokens.kt),
 
 ## Typefaces
 
-- Two typeface tokens: **brand** for the larger styles (display, headline; the tokens also give title large the brand face) to focus on expression, and **plain** for the smaller ones (body, label) to focus on readability. Roboto is the default for both ([customize the typeface](../sources/m3/styles_typography.md#customize-the-typeface), [TypeScaleTokens.kt](../sources/tokens/base/TypeScaleTokens.kt)). The Compose tokens also name **Roboto Flex** as the variable brand and plain face and add a **semibold** (600) weight ([TypefaceTokens.kt](../sources/tokens/base/TypefaceTokens.kt)).
+- Two typeface tokens: **brand** for the larger styles (display, headline; the tokens also give title large the brand face) to focus on expression, and **plain** for the smaller ones (body, label) to focus on readability. Roboto is the default for both ([customize the typeface](../sources/m3/styles_typography.md#customize-the-typeface), [TypeScaleTokens.kt](../sources/tokens/base/TypeScaleTokens.kt)). The Compose tokens also name **Roboto Flex** as the variable brand and plain face and add a **semibold** (600) weight ([TypefaceTokens.kt](../sources/tokens/base/TypefaceTokens.kt)); the page says static Roboto is what components use and variable fonts such as Roboto Flex "aren't yet part of the M3 typescale" ([default typefaces](../sources/m3/styles_typography.md#default-typefaces)). With a variable font, fall back to Roboto and then Noto Sans, which covers the languages the others don't ([fallback protection with variable fonts](../sources/m3/styles_typography.md#fallback-protection-with-variable-fonts), [noto sans](../sources/m3/styles_typography.md#noto-sans)).
 - Replacing Roboto is allowed, to express a brand ([customize the typeface](../sources/m3/styles_typography.md#customize-the-typeface)).
 - When customising styles: change the brand and plain tokens for a new typeface, adjust line height and letter spacing, and **avoid changing the type size**, which affects how components render and reflow. Do the same for the emphasized styles. A customised scale may stop receiving Material's typography token updates ([customizing type styles](../sources/m3/styles_typography.md#customizing-type-styles)).
 - When a product needs other sizes, it may add, remove or change styles. Material's scale is Major Second (1.125) from a 14 base; keep clear differences between sizes ([customizing your type scale](../sources/m3/styles_typography.md#customizing-your-type-scale)).
@@ -72,6 +72,6 @@ All values from [TypeScaleTokens.kt](../sources/tokens/base/TypeScaleTokens.kt),
 
 - Text contrast: **3:1 for large text, 4.5:1 for small text** ([accessibility → color & contrast](../sources/m3/styles_typography.md#color--contrast)).
 - Text is **`on-surface`** by default; `on-surface-variant` is the alternative ([same](../sources/m3/styles_typography.md#color--contrast)).
-- **Links** on a surface are `primary`; `tertiary` makes them less prominent ([same](../sources/m3/styles_typography.md#color--contrast)).
+- **Links** on a surface are `primary`; `tertiary` makes them less prominent. **Links are always underlined** ([same](../sources/m3/styles_typography.md#color--contrast)).
 
 - **Large text** is 14pt bold or 18pt regular and up; it and graphics need 3:1 against their background ([designing → contrast ratios](../sources/m3/foundations_designing.md#contrast-ratios)).

@@ -4,177 +4,123 @@
 
 slug: watches  |  updated: 2026-07-17T05:36:26.485Z
 
-<!-- section: Overview -->
+## Overview
 
-## Resources
+### Resources
 
-Type
- |
-Resource
- |
+| Type | Resource |
+| --- | --- |
+| Design | [About M3 Expressive](https://m3.material.io/) |
+| Design | [M3 Expressive on Wear OS](https://developer.android.com/design/ui/wear/guides/get-started) |
+| Design | [Figma Design Kits for Wear OS](https://developer.android.com/design/ui/wear/guides/get-started/design-kits) |
+| Implementation | [Android Developers: Wear OS](https://developer.android.com/training/wearables) |
+| Implementation | [Jetpack Compose for Wear OS](https://developer.android.com/training/wearables/compose?version=3) |
 
-Design
- |
-[About M3 Expressive](https://m3.material.io/)
- |
-
-[M3 Expressive on Wear OS](https://developer.android.com/design/ui/wear/guides/get-started)
- |
-
-[Figma Design Kits for Wear OS](https://developer.android.com/design/ui/wear/guides/get-started/design-kits)
- |
-
-Implementation
- |
-[Android Developers: Wear OS](https://developer.android.com/training/wearables)
- |
-
-[Jetpack Compose for Wear OS](https://developer.android.com/training/wearables/compose?version=3)
- |
-
-## New in GM3 Expressive
+### New in GM3 Expressive
 
 Design expressive layouts for watches with harmonious shape, animation, color, and typography treatments. All examples shown here are based on Material for Wear OS. [More on M3 Expressive on Wear OS](https://developer.android.com/design/ui/wear/guides/get-started)
 
-### Designed for round screens
+#### Designed for round screens
 
 A new shape system with edge-hugging containers and buttons creates variety and visual balance on round screens.
 
 [More on shape system for Wear OS](https://developer.android.com/design/ui/wear/guides/get-started/apply)
 
-_footer: Controls for smartwatches can adapt to the form factor_
-_altText: Watch screenshots using rounded buttons, progress bars, and page indicators._
+> **Figure:** Controls for smartwatches can adapt to the form factor *(Picture: Watch screenshots using rounded buttons, progress bars, and page indicators.)*
 
-### Expressive motion & springs
+#### Expressive motion & springs
 
 A new physics-based system makes interactions and transitions feel more alive, fluid, and natural.
 
 [More on M3 motion physics](/m3/pages/motion-overview/how-it-works)
 
-_footer: Use motion to make interactions intuitive_
-_altText: A settings screen scrolling through options._
+> **Video:** Use motion to make interactions intuitive *(Picture: A settings screen scrolling through options.)*
 
-### Shape morphing
+#### Shape morphing
 
 With shape morphing, controls respond to show interaction. Containers change corner radius.
 
 [More on M3 shape morphing](/m3/pages/shape/shape-morph)
 
-_footer: Selected buttons change shape to show interaction_
-_altText: A number pad with buttons morphing from rounded to squared as they are pressed._
+> **Video:** Selected buttons change shape to show interaction *(Picture: A number pad with buttons morphing from rounded to squared as they are pressed.)*
 
-### Rich color
+#### Rich color
 
 Dynamic color and deep tonal palettes are applied in a system of color roles to create depth and variety.
 
 [More on color for Wear OS](https://developer.android.com/design/ui/wear/guides/styles/color)
 
-_footer: The color system includes three main colors and specific color roles to create depth and variety_
-_altText: A media player on a smartwatch displaying a song title, artist, and playback controls._
+> **Figure:** The color system includes three main colors and specific color roles to create depth and variety *(Picture: A media player on a smartwatch displaying a song title, artist, and playback controls.)*
 
-### New type roles
+#### New type roles
 
 Along with an updated and optimized [type scale](https://developer.android.com/design/ui/wear/guides/styles/typography/type-scale-tokens), new styles serve specific use cases for watches:
 
--
-[Arc](https://developer.android.com/design/ui/wear/guides/styles/typography/apply#arc-styles) text for curved titles
-
--
-[Numeral](https://developer.android.com/design/ui/wear/guides/styles/typography/apply#numeral-styles) text for bigger, stylized text
+- [Arc](https://developer.android.com/design/ui/wear/guides/styles/typography/apply#arc-styles) text for curved titles
+- [Numeral](https://developer.android.com/design/ui/wear/guides/styles/typography/apply#numeral-styles) text for bigger, stylized text
 
 [More on typography for Wear OS](https://developer.android.com/design/ui/wear/guides/styles/typography)
 
-_footer: The baseline type scale is optimized for round screens to keep text legible in a compact space_
-_altText: 3 smartwatch screens showing a fitness tracker, a timer, and a calendar notification using Roboto Flex._
+> **Figure:** The baseline type scale is optimized for round screens to keep text legible in a compact space *(Picture: 3 smartwatch screens showing a fitness tracker, a timer, and a calendar notification using Roboto Flex.)*
 
-<!-- section: Foundations -->
+## Foundations
 
-## Resources
+### Resources
 
-Type
- |
-Resource
- |
+| Type | Resource |
+| --- | --- |
+| Design | [Get Started with M3 Expressive](https://m3.material.io/get-started) |
+| Design | [UI Design for Wear OS](https://developer.android.com/design/ui/wear/guides/get-started/design-for-wearables) |
+| Design | [Figma Design Kits for Wear OS](https://developer.android.com/design/ui/wear/guides/get-started/design-kits) |
+| Implementation | [Android Developers: Wear OS](https://developer.android.com/training/wearables) |
+| Implementation | [Jetpack Compose for Wear OS](https://developer.android.com/training/wearables/compose?version=3) |
 
-Design
- |
-[Get Started with M3 Expressive](https://m3.material.io/get-started)
- |
+### Anatomy
 
-[UI Design for Wear OS](https://developer.android.com/design/ui/wear/guides/get-started/design-for-wearables)
- |
+#### The watch face
 
-[Figma Design Kits for Wear OS](https://developer.android.com/design/ui/wear/guides/get-started/design-kits)
- |
-
-Implementation
- |
-[Android Developers: Wear OS](https://developer.android.com/training/wearables)
- |
-
-[Jetpack Compose for Wear OS](https://developer.android.com/training/wearables/compose?version=3)
- |
-
-## Anatomy
-
-### The watch face
-
-Watch faces display the time, as well as  other information and can provide access to other functions through apps and tiles.
+Watch faces display the time, as well as other information and can provide access to other functions through apps and tiles.
 
 They can also include complications, self-contained details that can show contextual info like heart rate or progress.
 
 Ongoing activities on the watch face show in-progress actions, like a stopwatch countdown or a workout timer.
 
-_footer: **Complications** are details on the watch face that can be customized for style or function_
-_altText: A watch face with hands showing analog time readout, and complications showing the date in a calendar, heart rate, water consumption, and weather._
+> **Figure:** **Complications** are details on the watch face that can be customized for style or function *(Picture: A watch face with hands showing analog time readout, and complications showing the date in a calendar, heart rate, water consumption, and weather.)*
 
-_footer: **1. Ongoing activities**, like timers, media players, or workouts, can be accessed from the watch face_
-_altText: A watch face with an entry point for an ongoing exercise activity._
+> **Figure:** **1. Ongoing activities**, like timers, media players, or workouts, can be accessed from the watch face *(Picture: A watch face with an entry point for an ongoing exercise activity.)*
 
-### Physical buttons
+#### Physical buttons
 
 Wearable devices can have a variety input surfaces, which include physical buttons and controls.
 
-_footer: - Rotating side buttons: Used for volume control, or to scroll through options or lists  - System buttons: Dedicated to OS functions like powering on and off, and cannot be customized  - Multifunction buttons: Used by apps for custom actions like starting and stopping a stopwatch_
-_altText: 3 watch faces with indications showing the locations of a rotating side button, system button, and multifuction button._
+> **Figure:** Rotating side buttons: Used for volume control, or to scroll through options or lists; System buttons: Dedicated to OS functions like powering on and off, and cannot be customized; Multifunction buttons: Used by apps for custom actions like starting and stopping a stopwatch *(Picture: 3 watch faces with indications showing the locations of a rotating side button, system button, and multifuction button.)*
 
-## Design principles
+### Design principles
 
--
-Tailor layouts for different screen sizes with [adaptive design](https://developer.android.com/design/ui/wear/guides/foundations/adaptive-design)
+- Tailor layouts for different screen sizes with [adaptive design](https://developer.android.com/design/ui/wear/guides/foundations/adaptive-design)
+- Design for short interactions to conserve battery
+- Focus on one or two tasks at a time rather than a full app experience
+- Test designs in situations that involve movement to make sure the design is usable at a glance
 
--
-Design for short interactions to conserve battery
+> **Do:** At-a-glance views allow people to quickly see calendar events *(Picture: Calendar screen with date, time of dentist appointment, and more button.)*
 
--
-Focus on one or two tasks at a time rather than a full app experience
+> **Don't:** Don't create complex and detailed apps such as a calendar grid *(Picture: 3 columns with times, dates, and appointment names cut off.)*
 
--
-Test designs in situations that involve movement to make sure the design is usable at a glance
-
-_footer: At-a-glance views allow people to quickly see calendar events_
-_altText: Calendar screen with date, time of dentist appointment, and more button._
-
-_footer: Don't create complex and detailed apps such as a calendar grid_
-_altText: 3 columns with times, dates, and appointment names cut off._
-
-### Always relevant
+#### Always relevant
 
 Watches are always with people. Consider how to update app content based on context, such as time, place, and activity.
 
-_footer: Navigation on a watch complements the experience on a phone_
-_altText: A map search for a garden’s location on a watch and on a phone._
+> **Figure:** Navigation on a watch complements the experience on a phone *(Picture: A map search for a garden’s location on a watch and on a phone.)*
 
-### Works offline
+#### Works offline
 
 Design for slow connections and offline use, such as exercising and commuting.
 
-_footer: The network state can be communicated through:  - An offline icon  - A dialog_
-_altText: 2 watches: 1 with offline music downloads list. 1 with a dialog about no internet connection with dismiss and accept buttons._
+> **Figure:** The network state can be communicated through: An offline icon; A dialog *(Picture: 2 watches: 1 with offline music downloads list. 1 with a dialog about no internet connection with dismiss and accept buttons.)*
 
-## Interaction patterns
+### Interaction patterns
 
-### Cross-device experiences
+#### Cross-device experiences
 
 Watches are often dependent on connected phones for functionality or complex interactions. In some cases, a watch and a phone are used together to accomplish different parts of the same task.
 
@@ -182,10 +128,9 @@ Consider how experiences can be consistent and complement the strengths of each 
 
 [More on multidevice development for Android](https://developer.android.com/multi-device-development)
 
-_footer: Consider which actions are appropriate for each device_
-_altText: A contact entry shown on a phone and a watch, with options to call or message._
+> **Do:** Consider which actions are appropriate for each device *(Picture: A contact entry shown on a phone and a watch, with options to call or message.)*
 
-### Always on displays
+#### Always on displays
 
 Watches can have always on displays, which allow ambient content to be shown when the watch isn’t in use.
 
@@ -193,246 +138,166 @@ This are especially helpful for ongoing experiences like a timer or a workout th
 
 [More on always-on apps and system ambient mode in Wear OS](https://developer.android.com/training/wearables/always-on)
 
-_footer: Limit the number of illuminated pixels for a display that's always on_
-_altText: A watch face showing progress through a task and the current time._
+> **Figure:** Limit the number of illuminated pixels for a display that's always on *(Picture: A watch face showing progress through a task and the current time.)*
 
-<!-- section: Styles -->
+## Styles
 
-## Resources
+### Resources
 
-Type
- |
-Resource
- |
+| Type | Resource |
+| --- | --- |
+| Design | [M3 Expressive on Wear OS](https://developer.android.com/design/ui/wear/guides/get-started) |
+| Design | [Typography for Wear OS](https://developer.android.com/design/ui/wear/guides/styles/typography) |
+| Design | [Color for Wear OS](https://developer.android.com/design/ui/wear/guides/styles/color) |
+| Design | [Motion for Wear OS](https://developer.android.com/design/ui/wear/guides/get-started/apply#shape-motion) |
+| Implementation | [Android Developers: Wear OS](https://developer.android.com/training/wearables) |
+| Implementation | [Jetpack Compose for Wear OS](https://developer.android.com/training/wearables/compose?version=3) |
 
-Design
- |
-[M3 Expressive on Wear OS](https://developer.android.com/design/ui/wear/guides/get-started)
- |
-
-[Typography for Wear OS](https://developer.android.com/design/ui/wear/guides/styles/typography)
- |
-
-[Color for Wear OS](https://developer.android.com/design/ui/wear/guides/styles/color)
- |
-
-[Motion for Wear OS](https://developer.android.com/design/ui/wear/guides/get-started/apply#shape-motion)
- |
-
-Implementation
- |
-[Android Developers: Wear OS](https://developer.android.com/training/wearables)
- |
-
-[Jetpack Compose for Wear OS](https://developer.android.com/training/wearables/compose?version=3)
- |
-
-## Typography
+### Typography
 
 GM3 Expressive adds two type styles specially designed for watches. [More on the type scale for Wear OS](https://developer.android.com/design/ui/wear/guides/styles/typography/type-scale-tokens)
 
-### Numerals
+#### Numerals
 
 Numeral text styles display numbers, usually only a few digits at a time. This text can take on more expressive properties at larger display sizes without the accommodations usually required by text that must be localized.
 
-_footer: - Numeral Large_
-_altText: A watch face with an indication for the numeral text style used to show the time._
+> **Figure:** Numeral Large *(Picture: A watch face with an indication for the numeral text style used to show the time.)*
 
-### Arc text
+#### Arc text
 
 Arc text is specially designed for text following a curved path on a round screen, such as page titles, confirmation overlays, or a call to action. It optimizes character spacing for text displayed along a curve at the top or bottom of a round screen.
 
-_footer: - Arc Large_
-_altText: A close-up of a watch face with arc text showing “check your phone” hugging the bottom bevel of a round screen._
+> **Figure:** Arc Large *(Picture: A close-up of a watch face with arc text showing “check your phone” hugging the bottom bevel of a round screen.)*
 
-## Color
+### Color
 
 Material for Wear OS provides a custom [color system](https://developer.android.com/design/ui/wear/guides/styles/color/system) to create vibrant experiences and clear visual hierarchy.
 
-### Build from black
+#### Build from black
 
 Watches are designed with a black background, instead of the tinted background that phones use.
 
-_footer: Watches use a black background to conserve battery_
-_altText: 2 watch screens showing sleeping app and a number picker._
+> **Figure:** Watches use a black background to conserve battery *(Picture: 2 watch screens showing sleeping app and a number picker.)*
 
-### Color roles
+#### Color roles
 
 Since watches are used throughout the day, color tokens for Wear OS are specifically tailored for dark themes in low-light environments and light themes for daylight environments.
 
 [More on color roles for Wear OS](https://developer.android.com/design/ui/wear/guides/styles/color/roles-tokens)
 
-_footer: Buttons with (2) **on primary** on (1) **primary** and (4) **on** **primary container** on (3) **primary container** stay legible as the contrast level changes_
-_altText: 3 examples of “Accept” and “Decline” buttons that are legible._
+> **Do:** Buttons with (2) **on primary** on (1) **primary** and (4) **on** **primary container** on (3) **primary container** stay legible as the contrast level changes *(Picture: 3 examples of “Accept” and “Decline” buttons that are legible.)*
 
-_footer: Buttons with (2) **primary dim** on (1) **primary** or (4) **primary dim** on (3) **primary container** become illegible as contrast levels shift_
-_altText: Buttons with (2) primary dim on (1) primary or (4) primary dim on (3) primary container become illegible as contrast levels shift_
+> **Don't:** Buttons with (2) **primary dim** on (1) **primary** or (4) **primary dim** on (3) **primary container** become illegible as contrast levels shift *(Picture: Buttons with (2) primary dim on (1) primary or (4) primary dim on (3) primary container become illegible as contrast levels shift)*
 
-### Recommended color combinations for Wear OS
+#### Recommended color combinations for Wear OS
 
 Below are some common color pairings that can help establish priority, function, and elevation.
 
--
-Use **primary dim** to highlight important elements and **tertiary** to provide standout feedback, such as tap responses
+- Use **primary dim** to highlight important elements and **tertiary** to provide standout feedback, such as tap responses
+- When the main action isn't clear, use **tertiary** and **primary** for main actions and **secondary container** for complementary actions
+- Use **secondary** and **primary container** to show two equally important options or containers, while maintaining contrast
 
--
-When the main action isn't clear, use **tertiary** and **primary** for main actions and **secondary container** for complementary actions
+> **Figure:** Primary; Primary dim *(Picture: Three buttons, with the center one in Primary and side ones in Primary Dim.)*
 
--
-Use **secondary** and **primary container** to show two equally important options or containers, while maintaining contrast
+> **Figure:** Primary dim; Tertiary *(Picture: A number pad with most keys in Primary Dim and the pressed key in Tertiary.)*
 
-_footer: - Primary  - Primary dim_
-_altText: Three buttons, with the center one in Primary and side ones in Primary Dim._
+> **Figure:** Tertiary; Primary; Secondary container *(Picture: Call button in tertiary color, open button in primary color and open on phone button in secondary-container.)*
 
-_footer: - Primary dim  - Tertiary_
-_altText: A number pad with most keys in Primary Dim and the pressed key in Tertiary._
+> **Figure:** Primary; Tertiary; Primary container *(Picture: accept button in primary and delete button in primary container.)*
 
-_footer: - Tertiary  - Primary  - Secondary container_
-_altText: Call button in tertiary color, open button in primary color and open on phone button in secondary-container._
+> **Figure:** Primary dim; Tertiary dim *(Picture: Plus button in primary color, date button is in tertiary color and appointment summary is in primary container color.)*
 
-_footer: - Primary  - Tertiary  - Primary container_
-_altText: accept button in primary and delete button in primary container._
+> **Figure:** Primary; Tertiary dim *(Picture: Bicycle button in primary, weight button in tertiary dim.)*
 
-_footer: - Primary dim  - Tertiary dim_
-_altText: Plus button in primary color, date button is in tertiary color and appointment summary is in primary container color._
-
-_footer: - Primary  - Tertiary dim_
-_altText: Bicycle button in primary, weight button in tertiary dim._
-
-## Motion and transitions
+### Motion and transitions
 
 Expressive motion makes interactions feel more alive, fluid, and natural. Use transitions give intuitive feedback to show how an app works, such as standard patterns for changes in state or hierarchy.
 
 [More on shape and motion for Wear OS](https://developer.android.com/design/ui/wear/guides/get-started/apply#shape-motion)
 
-_footer: Use expressive motion to show items selected_
-_altText: A settings screen scrolling through options._
+> **Video:** Use expressive motion to show items selected *(Picture: A settings screen scrolling through options.)*
 
-## Haptics
+### Haptics
 
 Haptics are tactile effects used to grab a person’s attention for something important, or add emphasis to an interaction on the screen. You can use haptics to provide responsive feedback to scrolling and selecting items from a list, or controlling volume.
 
 Use system-defined patterns and tokens (when available) to reinforce interaction expectations. Synchronize haptics with UI motion and sound to provide richer feedback.
 
--
-Use stronger haptics for key interactions, such as a payment confirmation
-
--
-Use subtler haptics for precision interactions, such as scrolling through a list
+- Use stronger haptics for key interactions, such as a payment confirmation
+- Use subtler haptics for precision interactions, such as scrolling through a list
 
 [More on haptics for Wear OS](https://developer.android.com/develop/ui/views/haptics/haptics-principles)
 
-_footer: Use stronger haptics for key interactions and subtler feedback for precision interactions_
-_altText: 2 watch faces with lines indicating haptics for a payment being accepted and scrolling through notifications._
+> **Figure:** Use stronger haptics for key interactions and subtler feedback for precision interactions *(Picture: 2 watch faces with lines indicating haptics for a payment being accepted and scrolling through notifications.)*
 
-<!-- section: Layout -->
+## Layout
 
-## Resources
+### Resources
 
-Type
- |
-Resource
- |
+| Type | Resource |
+| --- | --- |
+| Design | [Wear OS common design layouts](https://developer.android.com/design/ui/wear/guides/foundations/common-layouts) |
+| Design | [Adaptive layout for Wear OS](https://developer.android.com/design/ui/wear/guides/foundations/adaptive-design) |
+| Design | [Figma Design Kit for Wear OS Apps](https://www.figma.com/community/file/1506418396052412186) |
+| Design | [Figma Design Kit for Wear OS Tiles](https://www.figma.com/community/file/1507852095734722321/m3-wear-os-tiles-design-kit?fuid=1348995927136540612) |
+| Implementation | [Android Developers: Wear OS](https://developer.android.com/training/wearables) |
 
-Design
- |
-[Wear OS common design layouts](https://developer.android.com/design/ui/wear/guides/foundations/common-layouts)
- |
+### Layout principles
 
-[Adaptive layout for Wear OS](https://developer.android.com/design/ui/wear/guides/foundations/adaptive-design)
- |
+> **Figure:** **Prioritize content** Place the most important information at the top of the screen. *(Picture: A social networking scrolling screen showing Followers, sorting and search.)*
 
-[Figma Design Kit for Wear OS Apps](https://www.figma.com/community/file/1506418396052412186)
- |
+> **Figure:** **Limit choices** Reduce the number of actions to prevent decision fatigue. Focus on critical tasks to help people get things done within seconds. *(Picture: An audio interface showing headphones are connected with volume indicator and controls.)*
 
-[Figma Design Kit for Wear OS Tiles](https://www.figma.com/community/file/1507852095734722321/m3-wear-os-tiles-design-kit?fuid=1348995927136540612)
- |
+> **Figure:** **Simplify navigation** Use a clear, shallow hierarchy so people don't get lost in complex menus. Aim to display content and navigation inline. *(Picture: A dialog confirming device access to call log and contacts.)*
 
-Implementation
- |
-[Android Developers: Wear OS](https://developer.android.com/training/wearables)
- |
-
-## Layout principles
-
-_footer: **Prioritize content**  Place the most important information at the top of the screen._
-_altText: A social networking scrolling screen showing Followers, sorting and search._
-
-_footer: **Limit choices**  Reduce the number of actions to prevent decision fatigue. Focus on critical tasks to help people get things done within seconds._
-_altText: An audio interface showing headphones are connected with volume indicator and controls._
-
-_footer: **Simplify navigation**  Use a clear, shallow hierarchy so people don't get lost in complex menus. Aim to display content and navigation inline._
-_altText: A dialog confirming device access to call log and contacts._
-
-## Standard layouts
+### Standard layouts
 
 For scrolling and non-scrolling apps:
 
--
-The time is shown on most app screens
-
--
-Edge-hugging buttons are used for round screens
-
--
-Show an indicator if more content is available on a scrolling apps
+- The time is shown on most app screens
+- Edge-hugging buttons are used for round screens
+- Show an indicator if more content is available on a scrolling apps
 
 Wear OS offers [Figma Design Kits](https://developer.android.com/design/ui/wear/guides/get-started/design-kits) for standard layouts, with components, styles, and variables.
 
-_footer: - Time text  - Page title  - Scroll indicator  - Action button_
-_altText: A watch screen showing a social media app and a watch screen showing a timer with element indicators._
+> **Figure:** Time text; Page title; Scroll indicator; Action button *(Picture: A watch screen showing a social media app and a watch screen showing a timer with element indicators.)*
 
-### Non-scrolling layouts
+#### Non-scrolling layouts
 
-Non-scrolling layouts are for focused tasks or single-screen interactions where all content fits within the display, such as: 
+Non-scrolling layouts are for focused tasks or single-screen interactions where all content fits within the display, such as:
 
--
-Media players
-
--
-Pickers and switchers
-
--
-Fitness tracking screens
-
--
-Confirmation dialogs 
+- Media players
+- Pickers and switchers
+- Fitness tracking screens
+- Confirmation dialogs
 
 [More on non-scrolling layouts for Wear OS](https://developer.android.com/design/ui/wear/guides/surfaces/apps/layouts/scrolling)
 
-_footer: Use non-scrolling layouts for focused tasks like a timer_
-_altText: A non-scrollable timer with current time 9:30, timer set for 00:25:52, and a start button._
+> **Figure:** Use non-scrolling layouts for focused tasks like a timer *(Picture: A non-scrollable timer with current time 9:30, timer set for 00:25:52, and a start button.)*
 
-### Scrolling layouts
+#### Scrolling layouts
 
 Scrolling layouts can show content that exceeds the screen height, such as lists or dialogs. These might include:
 
--
-Message threads
-
--
-Contact lists
-
--
-Menu options
+- Message threads
+- Contact lists
+- Menu options
 
 [More on scrolling layouts for Wear OS](https://developer.android.com/design/ui/wear/guides/surfaces/apps/layouts/scrolling)
 
-_footer: Lists use scrolling layouts to show additional options_
-_altText: A scrollable layout with current time, search button, 1st follower and avatar on screen, and two followers off screen._
+> **Figure:** Lists use scrolling layouts to show additional options *(Picture: A scrollable layout with current time, search button, 1st follower and avatar on screen, and two followers off screen.)*
 
-### Tiles
+#### Tiles
 
-Tiles (or widgets) are designed for glanceability. Use them to show timely updates or to help people perform frequent tasks quickly, such as checking progress towards a goal or viewing the weather.
+Tiles (or widgets) are designed for glanceability. Use them to show timely updates or to help people perform frequent tasks quickly, such as checking progress towards a goal or viewing the weather.
 
-Tiles are accessible with a swipe from the watch face. They have a fixed screen height and don't scroll.
+Tiles are accessible with a swipe from the watch face. They have a fixed screen height and don't scroll.
 
 [More on tiles for Wear OS](https://developer.android.com/design/ui/wear/guides/foundations/common-layouts/tiles)
 
-_footer: Use tiles for quick access to to a few key options_
-_altText: Icon buttons for meditation, running, cycling, and a More button_
+> **Figure:** Use tiles for quick access to to a few key options *(Picture: Icon buttons for meditation, running, cycling, and a More button)*
 
-### Notifications
+#### Notifications
 
 Notifications can be expanded to offer more interactions, such as replying to a message, opening a location on a map, or playing a song.
 
@@ -440,29 +305,19 @@ Wear OS provides notification templates for instant messaging and calendar event
 
 [More on notifications for Wear OS](https://developer.android.com/training/wearables/notifications)
 
-_footer: Notifications should offer easy access to more interactions_
-_altText: A message notification shown in a drawer with dimmed notifications above and below._
+> **Figure:** Notifications should offer easy access to more interactions *(Picture: A message notification shown in a drawer with dimmed notifications above and below.)*
 
-### Adaptive layout
+#### Adaptive layout
 
-Adaptive design allows apps to adapt to different screen sizes and device contexts. On Wear OS, this means apps scale and reorganize to maximize the available space on both small and large round displays. [The Material 3 Compose component library](https://developer.android.com/jetpack/androidx/releases/compose-material3?_gl=1*1ntglil*_ga*NzMzMjg1Nzc1LjE3NDg5MTM2NjI.*_ga_QPQ2NRV856*czE3NjQ3MDkwMjUkbzc2JGcxJHQxNzY0NzEwNjAyJGo0MCRsMCRoMA..) has built-in adaptive behavior.
+Adaptive design allows apps to adapt to different screen sizes and device contexts. On Wear OS, this means apps scale and reorganize to maximize the available space on both small and large round displays. [The Material 3 Compose component library](https://developer.android.com/jetpack/androidx/releases/compose-material3?_gl=1*1ntglil*_ga*NzMzMjg1Nzc1LjE3NDg5MTM2NjI.*_ga_QPQ2NRV856*czE3NjQ3MDkwMjUkbzc2JGcxJHQxNzY0NzEwNjAyJGo0MCRsMCRoMA..) has built-in adaptive behavior.
 
--
-Design for small screens first: Start by designing for the smallest common screen size
-
--
-Use percentages: Define margins and padding using percentages rather than fixed pixel values. This prevents clipping and ensures content remains centered and proportional as the screen size increases.
-
--
-Add value on larger screens: Use the extra space on screens larger to show more content, such as additional buttons, text lines, or data visualizations
-
--
-Test all font sizes: Font scaling and accessibility settings such as bold text may cause changes in the size of UI elements
+- Design for small screens first: Start by designing for the smallest common screen size
+- Use percentages: Define margins and padding using percentages rather than fixed pixel values. This prevents clipping and ensures content remains centered and proportional as the screen size increases.
+- Add value on larger screens: Use the extra space on screens larger to show more content, such as additional buttons, text lines, or data visualizations
+- Test all font sizes: Font scaling and accessibility settings such as bold text may cause changes in the size of UI elements
 
 [More on adaptive layout for Wear OS](https://developer.android.com/design/ui/wear/guides/foundations/adaptive-design)
 
-_footer: Design for small screens first, starting with a 192dp size watch_
-_altText: 5, 10, and 15 minute alarm buttons plus an edge-hugging more button._
+> **Figure:** Design for small screens first, starting with a 192dp size watch *(Picture: 5, 10, and 15 minute alarm buttons plus an edge-hugging more button.)*
 
-_footer: Show more content on devices that are larger than 225dp_
-_altText: 5, 10, 15, 20 & 30 minute alarm buttons plus an edge-hugging more button._
+> **Figure:** Show more content on devices that are larger than 225dp *(Picture: 5, 10, 15, 20 & 30 minute alarm buttons plus an edge-hugging more button.)*

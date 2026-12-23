@@ -2,476 +2,609 @@
 
 slug: common-buttons  |  updated: 2026-12-08T15:10:05.334Z
 
-<!-- section: Overview -->
+## Overview
 
--
-Two variants: default and toggle
+- Two variants: default and toggle
+- Can contain an optional leading icon
+- Five color options: elevated, filled, tonal, outlined, and text
+- Five size recommendations: extra small, small, medium, large, and extra large
+- Two shape options: round and square
+- Keep labels concise and use sentence case
 
--
-Can contain an optional leading icon
+> **Figure:** Elevated button; Filled button; Tonal button; Outlined button; Text button *(Picture: 5 variants of buttons.)*
 
--
-Five color options: elevated, filled, tonal, outlined, and text
+### Availability & resources
 
--
-Five size recommendations: extra small, small, medium, large, and extra large
-
--
-Two shape options: round and square
-
--
-Keep labels concise and use sentence case
-
-_footer: - Elevated button  - Filled button  - Tonal button  - Outlined button  - Text button_
-_altText: 5 variants of buttons._
-
-## Availability & resources
-
-## M3 Expressive update
+### M3 Expressive update
 
 **May 2025**
 
-Buttons now have a wider variety of shapes and sizes, toggle functionality, and can change shape when selected. [More on M3 Expressive](https://m3.material.io/blog/building-with-m3-expressive)
+Buttons now have a wider variety of shapes and sizes, toggle functionality, and can change shape when selected. [More on M3 Expressive](https://m3.material.io/blog/building-with-m3-expressive)
 
 Variants and naming:
 
--
-Default and toggle (selection)
+- Default and toggle (selection)
+- Color styles are now configurations (elevated, filled, tonal, outlined, text)
 
--
-Color styles are now configurations (elevated, filled, tonal, outlined, text)
+Shapes:
 
-Shapes: 
-
--
-Round and square
-
--
-Shape morphs when pressed
-
--
-Shape morphs when selected
+- Round and square
+- Shape morphs when pressed
+- Shape morphs when selected
 
 Sizes:
 
--
-Extra small
-
--
-Small (existing, default)
-
--
-Medium
-
--
-Large
-
--
-Extra large
+- Extra small
+- Small (existing, default)
+- Medium
+- Large
+- Extra large
 
 New padding for **small** buttons:
 
--
-16dp (recommended to match padding of new sizes)
+- 16dp (recommended to match padding of new sizes)
+- 24dp (no longer recommended)
 
--
-24dp (no longer recommended)
+> **Figure:** Five sizes; Toggle (selection); Two shapes; Two small padding widths *(Picture: 4 button changes in the expressive update.)*
 
-_footer: - Five sizes - Toggle (selection) - Two shapes - Two small padding widths_
-_altText: 4 button changes in the expressive update._
+### Differences from M2
 
-## Differences from M2
+- Color: New color mappings and compatibility with dynamic color. Icons and labels now share the same color. Neutral text button is no longer recommended.
+- Icons: Standard size for leading and trailing icons is now 20dp
+- Shape: Fully-rounded corner radius and additional height options
 
--
-Color: New color mappings and compatibility with dynamic color. Icons and labels now share the same color. Neutral text button is no longer recommended.
+> **Figure:** M2: Buttons have a height of 36dp and slightly rounded corner radius *(Picture: Rectangular M2 buttons.)*
 
--
-Icons: Standard size for leading and trailing icons is now 20dp
+> **Figure:** M3: Default buttons are taller at 40dp and have fully rounded corners *(Picture: Round-cornered M3 buttons.)*
 
--
-Shape: Fully-rounded corner radius and additional height options
+## Specs
 
-_footer: M2: Buttons have a height of 36dp and slightly rounded corner radius_
-_altText: Rectangular M2 buttons._
+### Variants
 
-_footer: M3: Default buttons are taller at 40dp and have fully rounded corners_
-_altText: Round-cornered M3 buttons._
+> **Figure:** Default button; Toggle button *(Picture: Diagram comparing buttons with toggle buttons.)*
 
-<!-- section: Specs -->
+| Variant | M3 | M3 Expressive |
+| --- | --- | --- |
+| Default | Available | Available |
+| Toggle (selection) | -- | Available |
 
-## Variants
+### Configurations
 
-_footer: - Default button  - Toggle button_
-_altText: Diagram comparing buttons with toggle buttons._
+> **Figure:** Size; Shape; Color; Small button padding *(Picture: Diagram showing configurations of buttons.)*
 
-Variant
- |
-M3
- |
-M3 Expressive
- |
+| Category | Configuration | M3 | M3 Expressive |
+| --- | --- | --- | --- |
+| Size | Small (default) | Available | Available |
+| Size | XS, M, L, XL | -- | Available |
+| Shape | Round (default) | Available | Available |
+| Shape | Square | -- | Available |
+| Color | Elevated, filled (default), tonal, outlined, text | Available | Available |
+| Small button padding | 24dp | Available | Not recommended. Use 16dp |
+| Small button padding | 16dp | -- | Available |
 
-Default
- |
-Available
- |
-Available
- |
-
-Toggle (selection)
- |
---
- |
-Available
- |
-
-## Configurations
-
-_footer: - Size - Shape - Color - Small button padding_
-_altText: Diagram showing configurations of buttons._
-
-Category
- |
-Configuration
- |
-M3
- |
-M3 Expressive
- |
-
-Size
- |
-Small (default)
- |
-Available
- |
-Available
- |
-
-XS, M, L, XL
- |
---
- |
-Available
- |
-
-Shape
- |
-Round (default)
- |
-Available
- |
-Available
- |
-
-Square
- |
---
- |
-Available
- |
-
-Color
- |
-Elevated, filled (default), tonal, outlined, text
- |
-Available
- |
-Available
- |
-
-Small button padding
- |
-24dp
- |
-Available
- |
-Not recommended.
-
-Use 16dp
- |
-
-16dp
- |
---
- |
-Available
- |
-
-## Tokens & specs
+### Tokens & specs
 
 Use the table's menu to select a token set. Button token sets are separated into common tokens, color, and size. [View baseline tokens](/m3/pages/common-buttons/specs#c305d304-a6c0-466a-a48c-8d0718a29ae2)
 
-## Anatomy
+#### Tokens: Button - Color - Elevated (`md.comp.button.elevated`)
 
-_footer: - Container - Label text - Icon (optional)_
-_altText: Diagram labeling 3 parts of a button._
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+| Enabled | `container.color` | `md.sys.color.surface-container-low` |
+| Enabled | `unselected.container.color` | `md.sys.color.surface-container-low` |
+| Enabled | `selected.container.color` | `md.sys.color.primary` |
+| Enabled | `container.shadow-color` | `md.sys.color.shadow` |
+| Enabled | `container.elevation` | `md.sys.elevation.level1` = 1dp |
+| Enabled | `label-text.color` | `md.sys.color.primary` |
+| Enabled | `unselected.label-text.color` | `md.sys.color.primary` |
+| Enabled | `selected.label-text.color` | `md.sys.color.on-primary` |
+| Enabled | `icon.color` | `md.sys.color.primary` |
+| Enabled | `unselected.icon.color` | `md.sys.color.primary` |
+| Enabled | `selected.icon.color` | `md.sys.color.on-primary` |
+| Disabled | `disabled.container.color` | `md.sys.color.on-surface` |
+| Disabled | `disabled.container.opacity` | 0.1 |
+| Disabled | `disabled.container.elevation` | `md.sys.elevation.level0` = 0dp |
+| Disabled | `disabled.label-text.color` | `md.sys.color.on-surface` |
+| Disabled | `disabled.label-text.opacity` | 0.38 |
+| Disabled | `disabled.icon.color` | `md.sys.color.on-surface` |
+| Disabled | `disabled.icon.opacity` | 0.38 |
+| Hovered | `hovered.state-layer.color` | `md.sys.color.primary` |
+| Hovered | `unselected.hovered.state-layer.color` | `md.sys.color.primary` |
+| Hovered | `selected.hovered.state-layer.color` | `md.sys.color.on-primary` |
+| Hovered | `hovered.state-layer.opacity` | `md.sys.state.hover.state-layer-opacity` = 0.08 |
+| Hovered | `hovered.label-text.color` | `md.sys.color.primary` |
+| Hovered | `unselected.hovered.label-text.color` | `md.sys.color.primary` |
+| Hovered | `selected.hovered.label-text.color` | `md.sys.color.on-primary` |
+| Hovered | `hovered.icon.color` | `md.sys.color.primary` |
+| Hovered | `unselected.hovered.icon.color` | `md.sys.color.primary` |
+| Hovered | `selected.hovered.icon.color` | `md.sys.color.on-primary` |
+| Focused | `focused.state-layer.color` | `md.sys.color.primary` |
+| Focused | `unselected.focused.state-layer.color` | `md.sys.color.primary` |
+| Focused | `selected.focused.state-layer.color` | `md.sys.color.on-primary` |
+| Focused | `focused.state-layer.opacity` | `md.sys.state.focus.state-layer-opacity` = 0.1 |
+| Focused | `focused.container.elevation` | `md.sys.elevation.level1` = 1dp |
+| Focused | `focused.label-text.color` | `md.sys.color.primary` |
+| Focused | `unselected.focused.label-text.color` | `md.sys.color.primary` |
+| Focused | `selected.focused.label-text.color` | `md.sys.color.on-primary` |
+| Focused | `focused.icon.color` | `md.sys.color.primary` |
+| Focused | `unselected.focused.icon.color` | `md.sys.color.primary` |
+| Focused | `selected.focused.icon.color` | `md.sys.color.on-primary` |
+| Pressed | `pressed.state-layer.color` | `md.sys.color.primary` |
+| Pressed | `unselected.pressed.state-layer.color` | `md.sys.color.primary` |
+| Pressed | `selected.pressed.state-layer.color` | `md.sys.color.on-primary` |
+| Pressed | `pressed.state-layer.opacity` | `md.sys.state.pressed.state-layer-opacity` = 0.1 |
+| Pressed | `pressed.container.elevation` | `md.sys.elevation.level1` = 1dp |
+| Pressed | `pressed.label-text.color` | `md.sys.color.primary` |
+| Pressed | `unselected.pressed.label-text.color` | `md.sys.color.primary` |
+| Pressed | `selected.pressed.label-text.color` | `md.sys.color.on-primary` |
+| Pressed | `pressed.icon.color` | `md.sys.color.primary` |
+| Pressed | `unselected.pressed.icon.color` | `md.sys.color.primary` |
+| Pressed | `selected.pressed.icon.color` | `md.sys.color.on-primary` |
 
-## Color
+*1 deprecated token left out.*
 
-Color values are implemented through design tokens. For designers, this means working with color values that correspond with tokens. In implementation, a color value will be a token that references a value.
+#### Tokens: Button - Color - Filled (`md.comp.button.filled`)
 
--
-There are five built-in button color styles: elevated, filled, tonal, outlined, and text
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+| Enabled | `container.color` | `md.sys.color.primary` |
+| Enabled | `unselected.container.color` | `md.sys.color.surface-container` |
+| Enabled | `selected.container.color` | `md.sys.color.primary` |
+| Enabled | `container.shadow-color` | `md.sys.color.shadow` |
+| Enabled | `container.elevation` | `md.sys.elevation.level0` = 0dp |
+| Enabled | `label-text.color` | `md.sys.color.on-primary` |
+| Enabled | `unselected.label-text.color` | `md.sys.color.on-surface-variant` |
+| Enabled | `selected.label-text.color` | `md.sys.color.on-primary` |
+| Enabled | `icon.color` | `md.sys.color.on-primary` |
+| Enabled | `unselected.icon.color` | `md.sys.color.on-surface-variant` |
+| Enabled | `selected.icon.color` | `md.sys.color.on-primary` |
+| Disabled | `disabled.container.color` | `md.sys.color.on-surface` |
+| Disabled | `disabled.container.opacity` | 0.1 |
+| Disabled | `disabled.container.elevation` | `md.sys.elevation.level0` = 0dp |
+| Disabled | `disabled.label-text.color` | `md.sys.color.on-surface` |
+| Disabled | `disabled.label-text.opacity` | 0.38 |
+| Disabled | `disabled.icon.color` | `md.sys.color.on-surface` |
+| Disabled | `disabled.icon.opacity` | 0.38 |
+| Hovered | `hovered.state-layer.color` | `md.sys.color.on-primary` |
+| Hovered | `unselected.hovered.state-layer.color` | `md.sys.color.on-surface-variant` |
+| Hovered | `selected.hovered.state-layer.color` | `md.sys.color.on-primary` |
+| Hovered | `hovered.state-layer.opacity` | `md.sys.state.hover.state-layer-opacity` = 0.08 |
+| Hovered | `hovered.label-text.color` | `md.sys.color.on-primary` |
+| Hovered | `unselected.hovered.label-text.color` | `md.sys.color.on-surface-variant` |
+| Hovered | `selected.hovered.label-text.color` | `md.sys.color.on-primary` |
+| Hovered | `hovered.icon.color` | `md.sys.color.on-primary` |
+| Hovered | `unselected.hovered.icon.color` | `md.sys.color.on-surface-variant` |
+| Hovered | `selected.hovered.icon.color` | `md.sys.color.on-primary` |
+| Focused | `focused.state-layer.color` | `md.sys.color.on-primary` |
+| Focused | `unselected.focused.state-layer.color` | `md.sys.color.on-surface-variant` |
+| Focused | `selected.focused.state-layer.color` | `md.sys.color.on-primary` |
+| Focused | `focused.state-layer.opacity` | `md.sys.state.focus.state-layer-opacity` = 0.1 |
+| Focused | `focused.container.elevation` | `md.sys.elevation.level0` = 0dp |
+| Focused | `focused.label-text.color` | `md.sys.color.on-primary` |
+| Focused | `unselected.focused.label-text.color` | `md.sys.color.on-surface-variant` |
+| Focused | `selected.focused.label-text.color` | `md.sys.color.on-primary` |
+| Focused | `focused.icon.color` | `md.sys.color.on-primary` |
+| Focused | `unselected.focused.icon.color` | `md.sys.color.on-surface-variant` |
+| Focused | `selected.focused.icon.color` | `md.sys.color.on-primary` |
+| Pressed | `pressed.state-layer.color` | `md.sys.color.on-primary` |
+| Pressed | `unselected.pressed.state-layer.color` | `md.sys.color.on-surface-variant` |
+| Pressed | `selected.pressed.state-layer.color` | `md.sys.color.on-primary` |
+| Pressed | `pressed.state-layer.opacity` | `md.sys.state.pressed.state-layer-opacity` = 0.1 |
+| Pressed | `pressed.container.elevation` | `md.sys.elevation.level0` = 0dp |
+| Pressed | `pressed.label-text.color` | `md.sys.color.on-primary` |
+| Pressed | `unselected.pressed.label-text.color` | `md.sys.color.on-surface-variant` |
+| Pressed | `selected.pressed.label-text.color` | `md.sys.color.on-primary` |
+| Pressed | `pressed.icon.color` | `md.sys.color.on-primary` |
+| Pressed | `unselected.pressed.icon.color` | `md.sys.color.on-surface-variant` |
+| Pressed | `selected.pressed.icon.color` | `md.sys.color.on-primary` |
 
--
-The default and toggle buttons use different colors
+*1 deprecated token left out.*
 
--
-Toggle buttons don’t use the text style
+#### Tokens: Button - Color - Tonal (`md.comp.button.tonal`)
 
-starNote:These color roles were chosen to create design coherence and familiarity. Other color roles can be used as long as the container and text have a 3:1 contrast ratio. For example, tertiary and on tertiary.
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+| Enabled | `container.color` | `md.sys.color.secondary-container` |
+| Enabled | `unselected.container.color` | `md.sys.color.secondary-container` |
+| Enabled | `selected.container.color` | `md.sys.color.secondary` |
+| Enabled | `container.shadow-color` | `md.sys.color.shadow` |
+| Enabled | `container.elevation` | `md.sys.elevation.level0` = 0dp |
+| Enabled | `label-text.color` | `md.sys.color.on-secondary-container` |
+| Enabled | `unselected.label-text.color` | `md.sys.color.on-secondary-container` |
+| Enabled | `selected.label-text.color` | `md.sys.color.on-secondary` |
+| Enabled | `icon.color` | `md.sys.color.on-secondary-container` |
+| Enabled | `unselected.icon.color` | `md.sys.color.on-secondary-container` |
+| Enabled | `selected.icon.color` | `md.sys.color.on-secondary` |
+| Disabled | `disabled.container.color` | `md.sys.color.on-surface` |
+| Disabled | `disabled.container.opacity` | 0.1 |
+| Disabled | `disabled.container.elevation` | `md.sys.elevation.level0` = 0dp |
+| Disabled | `disabled.label-text.color` | `md.sys.color.on-surface` |
+| Disabled | `disabled.label-text.opacity` | 0.38 |
+| Disabled | `disabled.icon.color` | `md.sys.color.on-surface` |
+| Disabled | `disabled.icon.opacity` | 0.38 |
+| Hovered | `hovered.state-layer.color` | `md.sys.color.on-secondary-container` |
+| Hovered | `unselected.hovered.state-layer.color` | `md.sys.color.on-secondary-container` |
+| Hovered | `selected.hovered.state-layer.color` | `md.sys.color.on-secondary` |
+| Hovered | `hovered.state-layer.opacity` | `md.sys.state.hover.state-layer-opacity` = 0.08 |
+| Hovered | `hovered.label-text.color` | `md.sys.color.on-secondary-container` |
+| Hovered | `unselected.hovered.label-text.color` | `md.sys.color.on-secondary-container` |
+| Hovered | `selected.hovered.label-text.color` | `md.sys.color.on-secondary` |
+| Hovered | `hovered.icon.color` | `md.sys.color.on-secondary-container` |
+| Hovered | `unselected.hovered.icon.color` | `md.sys.color.on-secondary-container` |
+| Hovered | `selected.hovered.icon.color` | `md.sys.color.on-secondary` |
+| Focused | `focused.state-layer.color` | `md.sys.color.on-secondary-container` |
+| Focused | `unselected.focused.state-layer.color` | `md.sys.color.on-secondary-container` |
+| Focused | `selected.focused.state-layer.color` | `md.sys.color.on-secondary` |
+| Focused | `focused.state-layer.opacity` | `md.sys.state.focus.state-layer-opacity` = 0.1 |
+| Focused | `focused.container.elevation` | `md.sys.elevation.level0` = 0dp |
+| Focused | `focused.label-text.color` | `md.sys.color.on-secondary-container` |
+| Focused | `unselected.focused.label-text.color` | `md.sys.color.on-secondary-container` |
+| Focused | `selected.focused.label-text.color` | `md.sys.color.on-secondary` |
+| Focused | `focused.icon.color` | `md.sys.color.on-secondary-container` |
+| Focused | `unselected.focused.icon.color` | `md.sys.color.on-secondary-container` |
+| Focused | `selected.focused.icon.color` | `md.sys.color.on-secondary` |
+| Pressed | `pressed.state-layer.color` | `md.sys.color.on-secondary-container` |
+| Pressed | `unselected.pressed.state-layer.color` | `md.sys.color.on-secondary-container` |
+| Pressed | `selected.pressed.state-layer.color` | `md.sys.color.on-secondary` |
+| Pressed | `pressed.state-layer.opacity` | `md.sys.state.pressed.state-layer-opacity` = 0.1 |
+| Pressed | `pressed.container.elevation` | `md.sys.elevation.level0` = 0dp |
+| Pressed | `pressed.label-text.color` | `md.sys.color.on-secondary-container` |
+| Pressed | `unselected.pressed.label-text.color` | `md.sys.color.on-secondary-container` |
+| Pressed | `selected.pressed.label-text.color` | `md.sys.color.on-secondary` |
+| Pressed | `pressed.icon.color` | `md.sys.color.on-secondary-container` |
+| Pressed | `unselected.pressed.icon.color` | `md.sys.color.on-secondary-container` |
+| Pressed | `selected.pressed.icon.color` | `md.sys.color.on-secondary` |
 
-_footer: A. Elevated, B. Filled, C. Tonal, D. Outlined, E. Text  - Default - Toggle: unselected - Toggle: selected_
-_altText: Diagram shows dark and light color schemes for buttons._
+*1 deprecated token left out.*
 
-|
-1. Default
- |
-2. Toggle unselected
- |
-3. Toggle selected
- |
+#### Tokens: Button - Color - Outlined (`md.comp.button.outlined`)
 
-Elevated container
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+| Enabled | `outline.color` | `md.sys.color.outline-variant` |
+| Enabled | `selected.container.color` | `md.sys.color.inverse-surface` |
+| Enabled | `label-text.color` | `md.sys.color.on-surface-variant` |
+| Enabled | `unselected.label-text.color` | `md.sys.color.on-surface-variant` |
+| Enabled | `selected.label-text.color` | `md.sys.color.inverse-on-surface` |
+| Enabled | `icon.color` | `md.sys.color.on-surface-variant` |
+| Enabled | `unselected.icon.color` | `md.sys.color.on-surface-variant` |
+| Enabled | `selected.icon.color` | `md.sys.color.inverse-on-surface` |
+| Disabled | `disabled.outline.color` | `md.sys.color.outline-variant` |
+| Disabled | `unselected.disabled.outline.color` | `md.sys.color.outline-variant` |
+| Disabled | `selected.disabled.container.color` | `md.sys.color.on-surface` |
+| Disabled | `disabled.container.opacity` | 0.1 |
+| Disabled | `disabled.label-text.color` | `md.sys.color.on-surface` |
+| Disabled | `disabled.label-text.opacity` | 0.38 |
+| Disabled | `disabled.icon.color` | `md.sys.color.on-surface` |
+| Disabled | `disabled.icon.opacity` | 0.38 |
+| Hovered | `hovered.state-layer.color` | `md.sys.color.on-surface-variant` |
+| Hovered | `unselected.hovered.state-layer.color` | `md.sys.color.on-surface-variant` |
+| Hovered | `selected.hovered.state-layer.color` | `md.sys.color.inverse-on-surface` |
+| Hovered | `hovered.state-layer.opacity` | `md.sys.state.hover.state-layer-opacity` = 0.08 |
+| Hovered | `hovered.outline.color` | `md.sys.color.outline-variant` |
+| Hovered | `unselected.hovered.outline.color` | `md.sys.color.outline-variant` |
+| Hovered | `hovered.label-text.color` | `md.sys.color.on-surface-variant` |
+| Hovered | `unselected.hovered.label-text.color` | `md.sys.color.on-surface-variant` |
+| Hovered | `selected.hovered.label-text.color` | `md.sys.color.inverse-on-surface` |
+| Hovered | `hovered.icon.color` | `md.sys.color.on-surface-variant` |
+| Hovered | `unselected.hovered.icon.color` | `md.sys.color.on-surface-variant` |
+| Hovered | `selected.hovered.icon.color` | `md.sys.color.inverse-on-surface` |
+| Focused | `focused.state-layer.color` | `md.sys.color.on-surface-variant` |
+| Focused | `unselected.focused.state-layer.color` | `md.sys.color.on-surface-variant` |
+| Focused | `selected.focused.state-layer.color` | `md.sys.color.inverse-on-surface` |
+| Focused | `focused.state-layer.opacity` | `md.sys.state.focus.state-layer-opacity` = 0.1 |
+| Focused | `focused.outline.color` | `md.sys.color.outline-variant` |
+| Focused | `unselected.focused.outline.color` | `md.sys.color.outline-variant` |
+| Focused | `focused.label-text.color` | `md.sys.color.on-surface-variant` |
+| Focused | `unselected.focused.label-text.color` | `md.sys.color.on-surface-variant` |
+| Focused | `selected.focused.label-text.color` | `md.sys.color.inverse-on-surface` |
+| Focused | `focused.icon.color` | `md.sys.color.on-surface-variant` |
+| Focused | `unselected.focused.icon.color` | `md.sys.color.on-surface-variant` |
+| Focused | `selected.focused.icon.color` | `md.sys.color.inverse-on-surface` |
+| Pressed | `pressed.state-layer.color` | `md.sys.color.on-surface-variant` |
+| Pressed | `unselected.pressed.state-layer.color` | `md.sys.color.on-surface-variant` |
+| Pressed | `selected.pressed.state-layer.color` | `md.sys.color.inverse-on-surface` |
+| Pressed | `pressed.state-layer.opacity` | `md.sys.state.pressed.state-layer-opacity` = 0.1 |
+| Pressed | `pressed.outline.color` | `md.sys.color.outline-variant` |
+| Pressed | `unselected.pressed.outline.color` | `md.sys.color.outline-variant` |
+| Pressed | `pressed.label-text.color` | `md.sys.color.on-surface-variant` |
+| Pressed | `unselected.pressed.label-text.color` | `md.sys.color.on-surface-variant` |
+| Pressed | `selected.pressed.label-text.color` | `md.sys.color.inverse-on-surface` |
+| Pressed | `pressed.icon.color` | `md.sys.color.on-surface-variant` |
+| Pressed | `unselected.pressed.icon.color` | `md.sys.color.on-surface-variant` |
+| Pressed | `selected.pressed.icon.color` | `md.sys.color.inverse-on-surface` |
 
-Elevated icon & label
- |
-Surface container low
+#### Tokens: Button - Color - Text (`md.comp.button.text`)
 
-Primary
- |
-Surface container low
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+| Enabled | `label-text.color` | `md.sys.color.primary` |
+| Enabled | `icon.color` | `md.sys.color.primary` |
+| Disabled | `disabled.container.color` | `md.sys.color.on-surface` |
+| Disabled | `disabled.container.opacity` | 0.1 |
+| Disabled | `disabled.label-text.color` | `md.sys.color.on-surface` |
+| Disabled | `disabled.label-text.opacity` | 0.38 |
+| Disabled | `disabled.icon.color` | `md.sys.color.on-surface` |
+| Disabled | `disabled.icon.opacity` | 0.38 |
+| Hovered | `hovered.state-layer.color` | `md.sys.color.primary` |
+| Hovered | `hovered.state-layer.opacity` | `md.sys.state.hover.state-layer-opacity` = 0.08 |
+| Hovered | `hovered.label-text.color` | `md.sys.color.primary` |
+| Hovered | `hovered.icon.color` | `md.sys.color.primary` |
+| Focused | `focused.state-layer.color` | `md.sys.color.primary` |
+| Focused | `focused.state-layer.opacity` | `md.sys.state.focus.state-layer-opacity` = 0.1 |
+| Focused | `focused.label-text.color` | `md.sys.color.primary` |
+| Focused | `focused.icon.color` | `md.sys.color.primary` |
+| Pressed | `pressed.state-layer.color` | `md.sys.color.primary` |
+| Pressed | `pressed.state-layer.opacity` | `md.sys.state.pressed.state-layer-opacity` = 0.1 |
+| Pressed | `pressed.label-text.color` | `md.sys.color.primary` |
+| Pressed | `pressed.icon.color` | `md.sys.color.primary` |
 
-Primary
- |
-Primary
+#### Tokens: Button - Size - Xsmall (`md.comp.button.xsmall`)
 
-On primary
- |
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+|  | `container.height` | 32dp |
+|  | `outlined.outline.width` | 1dp |
+|  | `label-text` | `md.sys.typescale.label-large` = 14/20 500 tracking 0.1 |
+|  | `icon.size` | 20dp |
+|  | `container.shape.round` | `md.sys.shape.corner.full` = full |
+|  | `container.shape.square` | `md.sys.shape.corner.medium` = 12dp |
+|  | `leading-space` | 12dp |
+|  | `icon-label-space` | `md.sys.measurement.space50` = 4dp |
+|  | `trailing-space` | 12dp |
+|  | `pressed.container.shape` | `md.sys.shape.corner.small` = 8dp |
+|  | `pressed.container.corner-size.motion.spring.damping` | `md.sys.motion.spring.fast.spatial.damping` = numeric 0.9 |
+|  | `pressed.container.corner-size.motion.spring.stiffness` | `md.sys.motion.spring.fast.spatial.stiffness` = numeric 1400 |
+|  | `selected.container.shape.round` | `md.sys.shape.corner.medium` = 12dp |
+|  | `selected.container.shape.square` | `md.sys.shape.corner.full` = full |
 
-Filled container
+#### Tokens: Button - Size - Small (`md.comp.button.small`)
 
-Filled icon & label
- |
-Primary
-On primary
- |
-Surface container
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+|  | `container.height` | 40dp |
+|  | `outlined.outline.width` | 1dp |
+|  | `label-text` | `md.sys.typescale.label-large` = 14/20 500 tracking 0.1 |
+|  | `icon.size` | 20dp |
+|  | `container.shape.round` | `md.sys.shape.corner.full` = full |
+|  | `container.shape.square` | `md.sys.shape.corner.medium` = 12dp |
+|  | `leading-space` | `md.sys.measurement.space200` = 16dp |
+|  | `icon-label-space` | `md.sys.measurement.space100` = 8dp |
+|  | `trailing-space` | `md.sys.measurement.space200` = 16dp |
+|  | `pressed.container.shape` | `md.sys.shape.corner.small` = 8dp |
+|  | `pressed.container.corner-size.motion.spring.damping` | `md.sys.motion.spring.fast.spatial.damping` = numeric 0.9 |
+|  | `pressed.container.corner-size.motion.spring.stiffness` | `md.sys.motion.spring.fast.spatial.stiffness` = numeric 1400 |
+|  | `selected.container.shape.round` | `md.sys.shape.corner.medium` = 12dp |
+|  | `selected.container.shape.square` | `md.sys.shape.corner.full` = full |
 
-On surface variant
- |
-Primary
+#### Tokens: Button - Size - Medium (`md.comp.button.medium`)
 
-On primary
- |
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+|  | `container.height` | 56dp |
+|  | `outlined.outline.width` | 1dp |
+|  | `label-text` | `md.sys.typescale.title-medium` = 16/24 500 tracking 0.15 |
+|  | `icon.size` | 24dp |
+|  | `container.shape.round` | `md.sys.shape.corner.full` = full |
+|  | `container.shape.square` | `md.sys.shape.corner.large` = 16dp |
+|  | `leading-space` | `md.sys.measurement.space300` = 24dp |
+|  | `icon-label-space` | `md.sys.measurement.space100` = 8dp |
+|  | `trailing-space` | `md.sys.measurement.space300` = 24dp |
+|  | `pressed.container.shape` | `md.sys.shape.corner.medium` = 12dp |
+|  | `pressed.container.corner-size.motion.spring.damping` | `md.sys.motion.spring.fast.spatial.damping` = numeric 0.9 |
+|  | `pressed.container.corner-size.motion.spring.stiffness` | `md.sys.motion.spring.fast.spatial.stiffness` = numeric 1400 |
+|  | `selected.container.shape.round` | `md.sys.shape.corner.large` = 16dp |
+|  | `selected.container.shape.square` | `md.sys.shape.corner.full` = full |
 
-Tonal container
+#### Tokens: Button - Size - Large (`md.comp.button.large`)
 
-Tonal icon & label
- |
-Secondary container
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+|  | `container.height` | 96dp |
+|  | `outlined.outline.width` | 2dp |
+|  | `label-text` | `md.sys.typescale.headline-small` = 24/32 400 |
+|  | `icon.size` | 32dp |
+|  | `container.shape.round` | `md.sys.shape.corner.full` = full |
+|  | `container.shape.square` | `md.sys.shape.corner.extra-large` = 28dp |
+|  | `leading-space` | `md.sys.measurement.space600` = 48dp |
+|  | `icon-label-space` | `md.sys.measurement.space150` = 12dp |
+|  | `trailing-space` | `md.sys.measurement.space600` = 48dp |
+|  | `pressed.container.shape` | `md.sys.shape.corner.large` = 16dp |
+|  | `pressed.container.corner-size.motion.spring.damping` | `md.sys.motion.spring.fast.spatial.damping` = numeric 0.9 |
+|  | `pressed.container.corner-size.motion.spring.stiffness` | `md.sys.motion.spring.fast.spatial.stiffness` = numeric 1400 |
+|  | `selected.container.shape.round` | `md.sys.shape.corner.extra-large` = 28dp |
+|  | `selected.container.shape.square` | `md.sys.shape.corner.full` = full |
 
-On secondary container
- |
-Secondary container
+#### Tokens: Button - Size - Xlarge (`md.comp.button.xlarge`)
 
-On secondary container
- |
-Secondary
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+|  | `container.height` | 136dp |
+|  | `outlined.outline.width` | 3dp |
+|  | `label-text` | `md.sys.typescale.headline-large` = 32/40 400 |
+|  | `icon.size` | 40dp |
+|  | `container.shape.round` | `md.sys.shape.corner.full` = full |
+|  | `container.shape.square` | `md.sys.shape.corner.extra-large` = 28dp |
+|  | `leading-space` | `md.sys.measurement.space800` = 64dp |
+|  | `icon-label-space` | `md.sys.measurement.space200` = 16dp |
+|  | `trailing-space` | `md.sys.measurement.space800` = 64dp |
+|  | `pressed.container.shape` | `md.sys.shape.corner.large` = 16dp |
+|  | `pressed.container.corner-size.motion.spring.damping` | `md.sys.motion.spring.fast.spatial.damping` = numeric 0.9 |
+|  | `pressed.container.corner-size.motion.spring.stiffness` | `md.sys.motion.spring.fast.spatial.stiffness` = numeric 1400 |
+|  | `selected.container.shape.round` | `md.sys.shape.corner.extra-large` = 28dp |
+|  | `selected.container.shape.square` | `md.sys.shape.corner.full` = full |
 
-On secondary
- |
+### Anatomy
 
-Outlined container
+> **Figure:** Container; Label text; Icon (optional) *(Picture: Diagram labeling 3 parts of a button.)*
 
-Outlined icon & label
- |
-Outline variant (outline)
+### Color
 
-On surface variant
- |
-Outline variant (outline)
+- There are five built-in button color styles: elevated, filled, tonal, outlined, and text
+- The default and toggle buttons use different colors
+- Toggle buttons don’t use the text style
 
-On surface variant
- |
-Inverse surface
+**Note:** These color roles were chosen to create design coherence and familiarity. Other color roles can be used as long as the container and text have a 3:1 contrast ratio. For example, tertiary and on tertiary.
 
-Inverse on surface
- |
+> **Figure:** A. Elevated, B. Filled, C. Tonal, D. Outlined, E. Text Default; Toggle: unselected; Toggle: selected *(Picture: Diagram shows dark and light color schemes for buttons.)*
 
-Text icon & label
- |
-Primary
- |
---
- |
---
- |
+|  | 1. Default | 2. Toggle unselected | 3. Toggle selected |
+| --- | --- | --- | --- |
+| Elevated container Elevated icon & label | Surface container low Primary | Surface container low Primary | Primary On primary |
+| Filled container Filled icon & label | Primary On primary | Surface container On surface variant | Primary On primary |
+| Tonal container Tonal icon & label | Secondary container On secondary container | Secondary container On secondary container | Secondary On secondary |
+| Outlined container Outlined icon & label | Outline variant (outline) On surface variant | Outline variant (outline) On surface variant | Inverse surface Inverse on surface |
+| Text icon & label | Primary | -- | -- |
 
-## States
+### States
 
 States are visual representations used to communicate the status of a component or interactive element.
 
-### Elevated button states
+#### Elevated button states
 
 The elevated button style has an elevation of 1 by default and 0 when disabled.
 
-#### Default
+##### Default
 
-_footer: - Enabled - Disabled - Hovered - Focused - Pressed_
-_altText: Elevated button states._
+> **Figure:** Enabled; Disabled; Hovered; Focused; Pressed *(Picture: Elevated button states.)*
 
-#### Toggle
+##### Toggle
 
-_footer: A. Unselected, B. Selected  - Enabled - Disabled - Hovered - Focused - Pressed_
-_altText: Toggle elevated button states._
+> **Figure:** A. Unselected, B. Selected Enabled; Disabled; Hovered; Focused; Pressed *(Picture: Toggle elevated button states.)*
 
-### Filled button states
+#### Filled button states
 
-#### Default
+##### Default
 
-_footer: - Enabled - Disabled - Hovered - Focused - Pressed_
-_altText: Filled button states._
+> **Figure:** Enabled; Disabled; Hovered; Focused; Pressed *(Picture: Filled button states.)*
 
-#### Toggle
+##### Toggle
 
-_footer: A. Unselected, B. Selected  - Enabled - Disabled - Hovered - Focused - Pressed_
-_altText: Toggle filled button states._
+> **Figure:** A. Unselected, B. Selected Enabled; Disabled; Hovered; Focused; Pressed *(Picture: Toggle filled button states.)*
 
-### Tonal button states
+#### Tonal button states
 
-#### Default
+##### Default
 
-_footer: - Enabled - Disabled - Hovered - Focused - Pressed_
-_altText: Tonal button states._
+> **Figure:** Enabled; Disabled; Hovered; Focused; Pressed *(Picture: Tonal button states.)*
 
-#### Toggle
+##### Toggle
 
-_footer: A. Unselected, B. Selected  - Enabled - Disabled - Hovered - Focused - Pressed_
-_altText: Toggle tonal button states._
+> **Figure:** A. Unselected, B. Selected Enabled; Disabled; Hovered; Focused; Pressed *(Picture: Toggle tonal button states.)*
 
-### Outlined button states
+#### Outlined button states
 
 The outlined button’s container fill is invisible at rest, but the opacity and state layers behave the same as other button styles when disabled, hovered, focused, or pressed.
 
-#### Default
+##### Default
 
-_footer: - Enabled - Disabled - Hovered - Focused - Pressed_
-_altText: Outlined button states._
+> **Figure:** Enabled; Disabled; Hovered; Focused; Pressed *(Picture: Outlined button states.)*
 
-#### Toggle
+##### Toggle
 
-_footer: - Enabled - Disabled - Hovered - Focused - Pressed_
-_altText: Outlined button states._
+> **Figure:** Enabled; Disabled; Hovered; Focused; Pressed *(Picture: Outlined button states.)*
 
-### Text button style states
+#### Text button style states
 
 The text button’s container is invisible at rest, but the opacity and state layers behave the same as other button styles when disabled, hovered, focused, or pressed. There is no toggle text button.
 
-_footer: - Enabled - Disabled - Hovered - Focused - Pressed_
-_altText: Default text button style states._
+> **Figure:** Enabled; Disabled; Hovered; Focused; Pressed *(Picture: Default text button style states.)*
 
-## Shape morph
+### Shape morph
 
-### Pressed state
+#### Pressed state
 
 When pressed, buttons can morph to become more square. Both round and square buttons should have the same pressed shape.
 
 The corner radius value differs for each button size. [See full button corner measurements](/m3/pages/common-buttons/specs#b1f39738-6f3a-409b-8f08-4cab6d78d756)
 
-_footer: A. Round button, B. Square button  - Enabled - Hovered - Pressed_
-_altText: Shape changes of a button._
+> **Figure:** A. Round button, B. Square button Enabled; Hovered; Pressed *(Picture: Shape changes of a button.)*
 
-### When selected
+#### When selected
 
-In addition to changing shape when pressed, toggle buttons also change the resting shape from round (unselected) to square (selected). 
+In addition to changing shape when pressed, toggle buttons also change the resting shape from round (unselected) to square (selected).
 
 If the resting unselected shape is square, the selected shape should be round.
 
-_footer: A. Round button, B. Square button  - Enabled  - Hovered  - Pressed  - Selected_
-_altText: Shape changes of a toggle button._
+> **Figure:** A. Round button, B. Square button Enabled; Hovered; Pressed; Selected *(Picture: Shape changes of a toggle button.)*
 
-## Measurements
+### Measurements
 
-_footer: Padding and size measurements of each button size  - Extra small - Small - Medium - Large - Extra large_
-_altText: Diagram of measurements of all button sizes._
+> **Figure:** Padding and size measurements of each button size Extra small; Small; Medium; Large; Extra large *(Picture: Diagram of measurements of all button sizes.)*
 
-### Target areas
+#### Target areas
 
 Extra small and small icon buttons must have a target size of 48x48dp or larger to be accessible.
 
-_footer: A. Extra small  B. Small  - Round button - Button with icon - Square button_
-_altText: Diagram of small button target areas._
+> **Figure:** A. Extra small B. Small Round button; Button with icon; Square button *(Picture: Diagram of small button target areas.)*
 
-### Corner sizes
+#### Corner sizes
 
-_altText: Diagram of corner radii of buttons._
+> **Figure:** Diagram of corner radii of buttons.
 
-| XS
- | S
- | M
- | L
- | XL
- |
-A. Round button | Full | Full | Full | Full | Full |
-B. Square button | 12dp | 12dp | 16dp | 28dp | 28dp |
-C. Pressed state | 8dp | 8dp | 12dp | 16dp | 16dp |
+|  | XS | S | M | L | XL |
+| --- | --- | --- | --- | --- | --- |
+| A. Round button | Full | Full | Full | Full | Full |
+| B. Square button | 12dp | 12dp | 16dp | 28dp | 28dp |
+| C. Pressed state | 8dp | 8dp | 12dp | 16dp | 16dp |
 
-## Baseline tokens
+### Baseline tokens
 
 Use the table's menu to switch token sets. The baseline button token sets are organized by color.
 
-<!-- section: Guidelines -->
+#### Tokens: [Deprecated] Button - Elevated (`md.comp.elevated-button`)
 
-_footer: Buttons and icon buttons come in many shapes, styles, and sizes_
-_altText: Buttons in various shapes and sizes._
+*40 deprecated tokens left out.*
 
-## Usage
+#### Tokens: [Deprecated] Button - Filled (`md.comp.filled-button`)
+
+*44 deprecated tokens left out.*
+
+#### Tokens: [Deprecated] Button - Tonal (`md.comp.filled-tonal-button`)
+
+*39 deprecated tokens left out.*
+
+#### Tokens: [Deprecated] Button – Outlined (`md.comp.outlined-button`)
+
+*38 deprecated tokens left out.*
+
+#### Tokens: [Deprecated] Button - Text (`md.comp.text-button`)
+
+*31 deprecated tokens left out.*
+
+## Guidelines
+
+> **Figure:** Buttons and icon buttons come in many shapes, styles, and sizes *(Picture: Buttons in various shapes and sizes.)*
+
+### Usage
 
 Buttons communicate actions that people can take. They are typically placed throughout the UI, in places like:
 
--
-Dialogs
-
--
-Modal windows
-
--
-Forms
-
--
-Cards
-
--
-Toolbars
+- Dialogs
+- Modal windows
+- Forms
+- Cards
+- Toolbars
 
 They can also be placed within standard button groups.
 
-_footer: Use visually-prominent filled buttons for the most important actions_
-_altText: Video call app with prominent filled button to join and end a call._
+> **Video:** Use visually-prominent filled buttons for the most important actions *(Picture: Video call app with prominent filled button to join and end a call.)*
 
 Buttons are just one option for representing actions in a product and shouldn’t be overused. Too many buttons on a screen can disrupt the visual hierarchy.
 
 Consider placing additional actions in a navigation rail, set of chips, text links, or icon buttons.
 
-_footer: Use buttons for discrete actions_
-_altText: 1 button placed on bottom right of screen._
+> **Do:** Use buttons for discrete actions *(Picture: 1 button placed on bottom right of screen.)*
 
-_footer: Don’t clutter your UI with too many buttons. Consider presenting low-priority actions in overflow menus or as icon buttons._
-_altText: 3 buttons side by side on bottom of screen._
+> **Don't:** Don’t clutter your UI with too many buttons. Consider presenting low-priority actions in overflow menus or as icon buttons. *(Picture: 3 buttons side by side on bottom of screen.)*
 
-_footer: A button container’s width is dynamically set to fit its label text_
-_altText: Filled button on menu screen._
+> **Do:** A button container’s width is dynamically set to fit its label text *(Picture: Filled button on menu screen.)*
 
-_footer: Button container width can be responsive, which allows it to stretch horizontally_
-_altText: Filled button as wide as layout grid._
+> **Do:** Button container width can be responsive, which allows it to stretch horizontally *(Picture: Filled button as wide as layout grid.)*
 
-_footer: A button container’s width shouldn’t be narrower than its label text_
-_altText: Filled button with label text overflowing the container._
+> **Don't:** A button container’s width shouldn’t be narrower than its label text *(Picture: Filled button with label text overflowing the container.)*
 
-_footer: A: Default button; B: Toggle (unselected); C: Toggle (selected) for five button styles, in order of emphasis:  - Elevated button  - Filled button  - Tonal button  - Outlined button  - Text button_
-_altText: Diagram of button styles and toggle behaviors._
+> **Figure:** A: Default button; B: Toggle (unselected); C: Toggle (selected) for five button styles, in order of emphasis: Elevated button; Filled button; Tonal button; Outlined button; Text button *(Picture: Diagram of button styles and toggle behaviors.)*
 
 A button group is a collection of buttons that relate to each other and can respond to one another. Both buttons and icon buttons can be used inside a button group.
 
@@ -479,10 +612,9 @@ In some cases, there are primary and secondary actions within a button group. Bu
 
 [More on button groups](/m3/pages/button-groups/overview)
 
-_footer: Different sized buttons in a button group help emphasize the main action from secondary actions_
-_altText: Audio app with play, next, and back buttons._
+> **Figure:** Different sized buttons in a button group help emphasize the main action from secondary actions *(Picture: Audio app with play, next, and back buttons.)*
 
-## Toggle buttons
+### Toggle buttons
 
 Toggle buttons should be used for binary selections, such as **Save** or **Favorite**. When toggle buttons are pressed, they can change color, shape, and labels.
 
@@ -490,23 +622,19 @@ Toggle buttons should use an outlined icon when unselected, and a filled version
 
 By default, toggle buttons change from round to square when selected.
 
-_footer: Use toggle buttons for binary actions_
-_altText: Toggle “stop” button in timer app._
+> **Video:** Use toggle buttons for binary actions *(Picture: Toggle “stop” button in timer app.)*
 
 If the label changes on selected or unselected states, be mindful of the character count. Changing the label significantly is disruptive to the user and the page layout.
 
-_footer: When using toggleable buttons, keep the label character count a similar length for both states_
-_altText: Toggleable “start” and “reset” buttons._
+> **Do:** When using toggleable buttons, keep the label character count a similar length for both states *(Picture: Toggleable “start” and “reset” buttons.)*
 
-_footer: The label length shouldn’t change dramatically to be longer or shorter_
-_altText: Toggleable “start” and “reset back to beginning” buttons._
+> **Don't:** The label length shouldn’t change dramatically to be longer or shorter *(Picture: Toggleable “start” and “reset back to beginning” buttons.)*
 
-## Anatomy
+### Anatomy
 
-_footer: - Label text - Container - Icon (optional)_
-_altText: 3 parts of a button._
+> **Figure:** Label text; Container; Icon (optional) *(Picture: 3 parts of a button.)*
 
-### Label text
+#### Label text
 
 Label text is the most important element of a button. It describes the action that will occur if someone taps a button. It should be very brief, ideally 1–3 words.
 
@@ -514,116 +642,95 @@ Use sentence case, which only capitalizes the first word and proper nouns. This 
 
 Don’t truncate or wrap label text. It should always be fully visible on a single line.
 
-_footer: Use sentence case for button label text, capitalizing the first word and proper nouns_
-_altText: Button with label text “See all recipes.”_
+> **Do:** Use sentence case for button label text, capitalizing the first word and proper nouns *(Picture: Button with label text “See all recipes.”)*
 
-_footer: Don’t wrap text. For maximum legibility, label text should remain on a single line._
-_altText: Button with wrapped label._
+> **Don't:** Don’t wrap text. For maximum legibility, label text should remain on a single line. *(Picture: Button with wrapped label.)*
 
 Buttons with the **outlined** and **text** color style depend on the colors to be recognizable from other text and elements. Use caution when putting these buttons next to visually similar elements, such as chips or large text.
 
-_footer: The outlined button style is very similar to chips. Consider using a filled or tonal button instead._
-_altText: Chips next to an outlined button, highlighting their similarities._
+> **Caution:** The outlined button style is very similar to chips. Consider using a filled or tonal button instead. *(Picture: Chips next to an outlined button, highlighting their similarities.)*
 
-### Container
+#### Container
 
 Button containers hold the label text and optional icon. Buttons with the **text** color style have a visible container only when hovered, focused, or pressed.
 
 Buttons with a round shape have containers with fully rounded corners.
 
-_footer: Round buttons have containers with fully rounded corners_
-_altText: Round button._
+> **Figure:** Round buttons have containers with fully rounded corners *(Picture: Round button.)*
 
 Buttons with a square shape have containers with more subtle rounding that changes based on button size.
 
-_footer: Square buttons have square containers and change radius as the button size changes_
-_altText: Square buttons with different radii._
+> **Figure:** Square buttons have square containers and change radius as the button size changes *(Picture: Square buttons with different radii.)*
 
-_footer: A button’s width dynamically adjusts to the label text_
-_altText: Button with the label text “Edit playlist” within the container._
+> **Do:** A button’s width dynamically adjusts to the label text *(Picture: Button with the label text “Edit playlist” within the container.)*
 
-_footer: Avoid setting a fixed width smaller than the label text_
-_altText: Button with text larger than its container._
+> **Don't:** Avoid setting a fixed width smaller than the label text *(Picture: Button with text larger than its container.)*
 
-### Icon (optional)
+#### Icon (optional)
 
 Icons visually communicate the button’s action and help draw attention. They should be placed on the leading side of the button, before the label text.
 
-_footer: Place the icon to the left of the label in buttons with text in left-to-right languages_
-_altText: Filled button with the icon to the left of the label in a left-to-right language._
+> **Do:** Place the icon to the left of the label in buttons with text in left-to-right languages *(Picture: Filled button with the icon to the left of the label in a left-to-right language.)*
 
-_footer: Place the icon to the right of the label in buttons with text in right-to-left languages_
-_altText: Filled button with the icon to the right of the label in a right-to-left language._
+> **Do:** Place the icon to the right of the label in buttons with text in right-to-left languages *(Picture: Filled button with the icon to the right of the label in a right-to-left language.)*
 
-_footer: Use icons that clearly communicate their meaning_
-_altText: Button with shopping cart icon and text label “Add to cart”._
+> **Do:** Use icons that clearly communicate their meaning *(Picture: Button with shopping cart icon and text label “Add to cart”.)*
 
-_footer: Don’t vertically align an icon and text in the center of a button_
-_altText: Button with Plus icon vertically above the text label “Add to watch list”._
+> **Don't:** Don’t vertically align an icon and text in the center of a button *(Picture: Button with Plus icon vertically above the text label “Add to watch list”.)*
 
-_footer: Don’t use two icons in the same button_
-_altText: Button with two icons._
+> **Don't:** Don’t use two icons in the same button *(Picture: Button with two icons.)*
 
-## Color styles
+### Color styles
 
-### Elevated style
+#### Elevated style
 
-The **elevated** button style is the same as the tonal button, but with a shadow. 
+The **elevated** button style is the same as the tonal button, but with a shadow.
 
 To avoid overusing shadows, use the elevated style only when absolutely necessary, such as when the button requires visual separation from a visually prominent background.
 
-_footer: Elevated buttons provide separation from a visually prominent background_
-_altText: Elevated button on a scrim background._
+> **Figure:** Elevated buttons provide separation from a visually prominent background *(Picture: Elevated button on a scrim background.)*
 
 Buttons at higher elevations typically have more emphasis in a design, and should be used sparingly. For high emphasis, consider the filled style instead.
 
-_footer: Higher elevation increases the emphasis of a button_
-_altText: Elevated button in a shopping experience._
+> **Caution:** Higher elevation increases the emphasis of a button *(Picture: Elevated button in a shopping experience.)*
 
-### Filled style
+#### Filled style
 
 The **filled** button style has the most visual impact after the FAB, and should be used for important, final actions that complete a flow, like **Save**, **Join now**, or **Confirm**.
 
-_footer: Filled buttons have high visual impact when used for important actions_
-_altText: Filled button reading “Make payment.”_
+> **Figure:** Filled buttons have high visual impact when used for important actions *(Picture: Filled button reading “Make payment.”)*
 
 Since they have such strong emphasis, the filled style should be used sparingly, ideally for only one action on a page.
 
 In some cases, filled buttons can use tertiary colors.
 
-_footer: Filled buttons can be responsive to the layout grid and help emphasize main actions_
-_altText: Filled “pause” button in a music app._
+> **Figure:** Filled buttons can be responsive to the layout grid and help emphasize main actions *(Picture: Filled “pause” button in a music app.)*
 
-### Tonal style
+#### Tonal style
 
 The **tonal** button style is useful in contexts where a lower-priority button requires slightly more emphasis than an outline would give, such as **Next** in an onboarding flow. Tonal buttons use the secondary color mapping.
 
-_footer: The tonal style has less emphasis than filled or emphasis_
-_altText: Shopping app with 2 tonal buttons._
+> **Figure:** The tonal style has less emphasis than filled or emphasis *(Picture: Shopping app with 2 tonal buttons.)*
 
-### Outlined style
+#### Outlined style
 
 The **outlined** style is ideal for medium-emphasis buttons which contain actions that are important, but aren’t the primary action in a product.
 
 Outlined buttons pair well with filled buttons to indicate alternative, secondary actions.
 
-_footer: Outlined buttons contain less important supporting actions_
-_altText: Outlined buttons for less important actions, including a back button and a button that reads “Next movie.”_
+> **Figure:** Outlined buttons contain less important supporting actions *(Picture: Outlined buttons for less important actions, including a back button and a button that reads “Next movie.”)*
 
-Outlined buttons display a stroke around the button container, and have no fill by default. 
+Outlined buttons display a stroke around the button container, and have no fill by default.
 
 They should be placed on simple backgrounds, not visually prominent backgrounds such as images or videos.
 
-_footer: Outlined buttons display a stroke around the button container_
-_altText: Outlined button for “add to cart” in shopping app._
+> **Figure:** Outlined buttons display a stroke around the button container *(Picture: Outlined button for “add to cart” in shopping app.)*
 
-_footer: Outlined buttons can be used on backgrounds with a color gradient_
-_altText: Outlined button labeled Add to calendar on a pink/purple background._
+> **Do:** Outlined buttons can be used on backgrounds with a color gradient *(Picture: Outlined button labeled Add to calendar on a pink/purple background.)*
 
-_footer: Use caution when placing outlined buttons on top of images. Customizing the button to have a contrasting container fill can help ensure legibility of label text. Or, use a filled button instead._
-_altText: 2 photos, each with an outlined button with a custom fill._
+> **Caution:** Use caution when placing outlined buttons on top of images. Customizing the button to have a contrasting container fill can help ensure legibility of label text. Or, use a filled button instead. *(Picture: 2 photos, each with an outlined button with a custom fill.)*
 
-### Text style
+#### Text style
 
 The text button style should be used for the lowest priority actions, especially when presenting multiple options.
 
@@ -631,115 +738,102 @@ They should be placed on simple backgrounds, not visually prominent backgrounds 
 
 Don’t underline the text button. Use hyperlinked body text instead to emphasize links. [More on hyperlinks](/m3/pages/typography/applying-type#24856f70-f759-45df-a06c-92018f286083)
 
-_footer: Use text buttons for the lowest priority actions_
-_altText: Example calendar screen with 2 text buttons and 1 split button._
+> **Figure:** Use text buttons for the lowest priority actions *(Picture: Example calendar screen with 2 text buttons and 1 split button.)*
 
 Text buttons are often placed within components such as cards, dialogs, and snackbars. Since text buttons don’t have a visible container in their default state, they don’t distract from nearby content.
 
 However, since there’s no container, the label text color must always be recognizable from non-button text and elements.
 
-_footer: Text button in a snackbar_
-_altText: Text button labeled “Retry” in a snackbar._
+> **Figure:** Text button in a snackbar *(Picture: Text button labeled “Retry” in a snackbar.)*
 
-_footer: Text button against an image background_
-_altText: Text button labeled “View album” on an album cover background._
+> **Figure:** Text button against an image background *(Picture: Text button labeled “View album” on an album cover background.)*
 
 In cards, text buttons help maintain an emphasis on card content.
 
-_footer: Text button in a card_
-_altText: Text button labeled “Learn more” in an information card about sourdough bread._
+> **Figure:** Text button in a card *(Picture: Text button labeled “Learn more” in an information card about sourdough bread.)*
 
 Dialogs use text buttons because the absence of a container helps unify the action with the dialog text.
 
 Align text buttons to the trailing edge of dialogs, on the right for left-to-right languages and on the left for right-to-left languages.
 
-_footer: Text buttons in a dialog_
-_altText: Modal dialog with the title “Subscribe to our newsletter?” and trailing buttons “Cancel” and “Subscribe”._
+> **Figure:** Text buttons in a dialog *(Picture: Modal dialog with the title “Subscribe to our newsletter?” and trailing buttons “Cancel” and “Subscribe”.)*
 
-## Adaptive design
+### Adaptive design
 
-### Resizing
+#### Resizing
 
 When scaling layouts for large screen devices, buttons can adapt their visual presentation, size, alignment, and arrangement to fit different contexts and user needs.
 
 Choose the best button position based on screen size.
 
-_footer: Filled buttons are end-aligned below flight information in a compact window_
-_altText: Flights app in compact screen with buttons below flight information._
+> **Figure:** Filled buttons are end-aligned below flight information in a compact window *(Picture: Flights app in compact screen with buttons below flight information.)*
 
-_footer: Filled buttons are start-aligned beside flight information in a large window_
-_altText: Flights app in large screen with buttons to the left of flight information._
+> **Figure:** Filled buttons are start-aligned beside flight information in a large window *(Picture: Flights app in large screen with buttons to the left of flight information.)*
 
 The icon and label text in a button stay centered and grouped as the button's width changes.
 
-_footer: Keep the icon and label text grouped and centered_
-_altText: 2 buttons with horizontally centered text labels._
+> **Do:** Keep the icon and label text grouped and centered *(Picture: 2 buttons with horizontally centered text labels.)*
 
-_footer: Don't ungroup the icon and label text or let them anchor to opposite sides of the button_
-_altText: 1 button with centered text label, 1 button with icon and label aligned to opposite edges._
+> **Don't:** Don't ungroup the icon and label text or let them anchor to opposite sides of the button *(Picture: 1 button with centered text label, 1 button with icon and label aligned to opposite edges.)*
 
-Buttons can be customized to change size and scaling behavior across different breakpoints. 
+Buttons can be customized to change size and scaling behavior across different breakpoints.
 
 To avoid creating very long buttons in large windows, constrain button width or place buttons beside other elements.
 
-_footer: Don’t allow the button to stretch in a way that creates long, flat buttons with very little content inside_
-_altText: Button width is over-stretched with screen width._
+> **Don't:** Don’t allow the button to stretch in a way that creates long, flat buttons with very little content inside *(Picture: Button width is over-stretched with screen width.)*
 
-### Presentation
+#### Presentation
 
-The size and placement of buttons can change as parent containers, such as cards, adapt for larger screens. 
+The size and placement of buttons can change as parent containers, such as cards, adapt for larger screens.
 
 Keep items, including buttons, in the same order between large and small screens to provide a consistent experience for screen readers and keyboard navigation.
 
-_footer: Buttons can move in the layout, but elements should remain in the same order_
-_altText: 2 buttons scaling to accommodate different device sizes._
+> **Figure:** Buttons can move in the layout, but elements should remain in the same order *(Picture: 2 buttons scaling to accommodate different device sizes.)*
 
-<!-- section: Accessibility -->
+## Accessibility
 
-## Use cases
+### Use cases
 
-People should be able to do the following with assistive technology: 
+People should be able to do the following with assistive technology:
 
 - Use a button to perform an action
 - Navigate to and activate a button
 
-## Interaction & style
+### Interaction & style
 
-### Color contrast
+#### Color contrast
 
-Enabled buttons need a 3:1 contrast ratio with the background to meet accessibility best practices. 
+Enabled buttons need a 3:1 contrast ratio with the background to meet accessibility best practices.
 
 This is measured from the container for elevated, filled, and tonal button styles, and the label text for outlined and text button styles.
 
-_footer: Higher contrast helps differentiate elements_
-_altText: Diagram of color contrast ratios for buttons._
+> **Figure:** Higher contrast helps differentiate elements *(Picture: Diagram of color contrast ratios for buttons.)*
 
-### 200% text size
+#### 200% text size
 
-Avoid excessive text wrapping or truncation by choosing concise strings. 
+Avoid excessive text wrapping or truncation by choosing concise strings.
 
 On Android, button labels should be kept concise enough to fit within two lines after the text size is increased to 200%. If a button label exceeds this limit and gets truncated, provide an alternative way to access the full content in a single tap.
 
-_footer: Avoid excessive text wrapping or truncation by choosing concise strings_
-_altText: 200% text size on a mobile screen. The overly long button text wraps to a second line: “Download playlist for offline access”._
+> **Caution:** Avoid excessive text wrapping or truncation by choosing concise strings *(Picture: 200% text size on a mobile screen. The overly long button text wraps to a second line: “Download playlist for offline access”.)*
 
-### Rapid clicks
+#### Rapid clicks
 
 On the web, you can use a modified motion curve to avoid resonant effects from overlapping animations. This provides a smoother experience for interactions where you anticipate multiple clicks or taps in succession.
 
-_footer: Use the modified motion curve if rapid click or pointer interactions are expected_
-_altText: A media player where the “next track” button is clicked rapidly, and is transformed with a smooth motion effect._
+> **Video:** Use the modified motion curve if rapid click or pointer interactions are expected *(Picture: A media player where the “next track” button is clicked rapidly, and is transformed with a smooth motion effect.)*
 
-## Keyboard navigation
+### Keyboard navigation
 
-Keys | Actions |
-Tab | Navigate to a button |
-Space or Enter | Activate a button |
+| Keys | Actions |
+| --- | --- |
+| Tab | Navigate to a button |
+| Space or Enter | Activate a button |
 
-## Labeling elements
+### Labeling elements
 
-The accessibility label for a button should match the visible label text on the button such as **Done**, **Send**, or **Reply**. 
+The accessibility label for a button should match the visible label text on the button such as **Done**, **Send**, or **Reply**.
 
 It can contain extra contextual information if necessary.
 
-_altText: Accessibility tags for a text-only button._
+> **Figure:** Accessibility tags for a text-only button.

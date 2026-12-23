@@ -1,6 +1,6 @@
 # Selection and input: text fields, select, checkbox, radio, switch, chips, menus, slider, search, scroll fields, pickers
 
-Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)).
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)); *site tokens* marks the token tables on m3.material.io, in each page's Specs section.
 
 ## Choosing a selection control
 
@@ -19,18 +19,18 @@ Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 
 M3 Expressive restyled both variants: **no active indicator**, rounded corners, a compact layout, the outlined field's label placed **inside** like the filled one, the label `on-surface-variant` instead of `primary`, the filled container `surface-container`. Expressive fields are recommended for new designs; baseline ones are still available ([text fields → M3 Expressive update](../sources/m3/components_text-fields.md#m3-expressive-update), [baseline variants](../sources/m3/components_text-fields.md#baseline-variants)).
 
-| Part | Expressive (the page) | Baseline (*tokens*) |
+| Part | Expressive (*site tokens* `md.comp.text-fields`) | Baseline (*site tokens* `md.comp.filled-text-field`, `md.comp.outlined-text-field`) |
 | --- | --- | --- |
-| Height | **56**, also the target | 56 |
-| Container | filled: `surface-container`; outlined: `outline` 1; corners **16** on all four corners | filled: `surface-container-highest`, top corners 4, indicator 1 `on-surface-variant`, focused **2** `primary`; outlined: corners 4, `outline` 1, focused **3** `primary` |
-| Padding | 8 top and bottom; sides **16**; 16 between an icon and the text; supporting text inset 16, **2** below the field, 12 high, 16 before the counter | sides 12; supporting text inset 12, 4 below the field, 16 high |
-| Focused | **no indicator and no outline change**: the label moves to the top, the caret (`primary`) and the clear icon appear | indicator or outline `primary` |
-| Hovered | the filled container darkens with the state layer; an outlined field gets a fill | state layer |
-| Error | label, supporting text and the error icon `error`; outlined: the outline `error`; filled: a red-tinted container | indicator or outline, label and supporting text `error` |
-| Text | input `on-surface`; label, placeholder, supporting text and icons `on-surface-variant` | input `on-surface` body large; label `on-surface-variant` body large, focused `primary`; supporting `on-surface-variant` body small |
-| Icons | 24; images 24 high | 24, `on-surface-variant` |
+| Height | at least **56**, also the target | 56 |
+| Container | filled: `surface-container`; outlined: `outline-variant` 1; corners **12** (`md.sys.shape.corner.medium`) on all four | filled: `surface-container-highest`, top corners 4, indicator 1 `on-surface-variant`, focused **2** `primary`; outlined: corners 4, `outline` 1, focused **3** `primary` |
+| Padding | 8 top and bottom (16 with input text), sides **16**; 16 between an icon and the text; supporting text inset 16, **2** below the field, 16 before the counter | sides 12; supporting text inset 12, 4 below the field |
+| Focused | the label moves to the top; the caret (`primary`) and the clear icon appear; the keyboard focus ring is `primary` (`focused.indicator.color`); no active indicator | indicator or outline `primary` |
+| Hovered, focused, pressed | state layer `on-surface` (8%, 10%, 10%) | state layer |
+| Error | container `error-container`, outline `error`, label, supporting text, trailing icon and caret `error`, state layer `on-error`; input text stays `on-surface` | indicator or outline, label and supporting text `error` |
+| Text | input `on-surface` body large; label `on-surface-variant`, **body large in the empty field, label small once raised**; supporting text `on-surface-variant` label small; placeholder `on-surface-variant` | input `on-surface` body large; label `on-surface-variant` body large, focused `primary`; supporting `on-surface-variant` body small |
+| Icons | 24, `on-surface-variant` (error trailing icon `error`); images 24 high | 24, `on-surface-variant` |
 
-([anatomy](../sources/m3/components_text-fields.md#anatomy), [color](../sources/m3/components_text-fields.md#color), [states](../sources/m3/components_text-fields.md#states), [measurements](../sources/m3/components_text-fields.md#measurements), [baseline measurements, both columns](../sources/m3/components_text-fields.md#measurements-1); *tokens* `FilledTextFieldTokens`, `OutlinedTextFieldTokens`). The expressive height, padding, corners and states are read from the specs pictures of content version `2026-12-17_12-20-16` (the measurements, colour and states diagrams), 2026-12-20; the page's text says only "fully round" and gives 16 corners in its table, and the Compose tokens are still baseline.
+([anatomy](../sources/m3/components_text-fields.md#anatomy), [color](../sources/m3/components_text-fields.md#color), [states](../sources/m3/components_text-fields.md#states), [measurements](../sources/m3/components_text-fields.md#measurements), [baseline measurements, both columns](../sources/m3/components_text-fields.md#measurements-1); the site's token tables, [expressive](../sources/m3/components_text-fields.md#tokens-text-fields-mdcomptext-fields) and [baseline](../sources/m3/components_text-fields.md#tokens-text-field---filled-mdcompfilled-text-field)). The page's baseline-vs-expressive table gives the expressive corners as 16; the site's token table gives 12, and these rules follow the token table. Round 0.3.1 read 16 corners, an `outline` outline and "no focus change" from the specs pictures; the token table replaces those readings.
 
 - **Filled by default**; outlined **only when a filled field has too little contrast** with its background. **One variant per form, never mixed on a page** ([usage](../sources/m3/components_text-fields.md#usage)).
 - **Width**: full width only on **compact**; from medium up, flexible margins, containers, columns or panes, **never across the full width** of expanded and larger windows ([usage](../sources/m3/components_text-fields.md#usage), [large screen layouts](../sources/m3/components_text-fields.md#large-screen-layouts)).
@@ -44,7 +44,7 @@ M3 Expressive restyled both variants: **no active indicator**, rounded corners, 
 - **Icons**: an icon button (a date picker, a microphone), valid or error icons, a **clear** button (part of the field by default), voice input, a **dropdown arrow** for a nested menu, a **24-high image** (a card type). Buttons and the field both keep their minimum targets ([icons & images](../sources/m3/components_text-fields.md#icons--images)).
 - **Read-only** fields are marked read-only in their supporting text ([read-only fields](../sources/m3/components_text-fields.md#read-only-fields)).
 - **RTL**: input, icons and supporting text mirror; icon symbols reverse only as [right-to-left](../foundations/rtl.md) says ([RTL languages](../sources/m3/components_text-fields.md#rtl-languages)).
-- **Connected fields**: **three or fewer** related fields grouped with adjusted corners and less space (set per use, not built in): **2** apart, corners 16 on the group's outer corners and 4 on the inner ones (standard fields keep 16 all round, 20 apart; the specs picture). Each error sits under its own field, pushing the next one down, and is **one line**; when it could wrap, use standard fields ([connected text fields](../sources/m3/components_text-fields.md#connected-text-fields), [customizing text fields](../sources/m3/components_text-fields.md#customizing-text-fields)).
+- **Connected fields**: **three or fewer** related fields grouped with adjusted corners and less space (set per use, not built in): **2** apart, 4 on the inner corners (the specs picture). Open: the picture shows 16 on the outer corners and on standard fields, while the token table gives standard fields 12 and has no connected-field token, so the outer value isn't settled; standard fields are 20 apart. Each error sits under its own field, pushing the next one down, and is **one line**; when it could wrap, use standard fields ([connected text fields](../sources/m3/components_text-fields.md#connected-text-fields), [customizing text fields](../sources/m3/components_text-fields.md#customizing-text-fields)).
 - **Active state**: the caret and the clear icon appear and the label moves up ([interaction & style](../sources/m3/components_text-fields.md#interaction--style)).
 - **Contrast**: label and input text **4.5:1** against the background and container, icons **3:1** ([interaction & style](../sources/m3/components_text-fields.md#interaction--style)).
 - **Keyboard**: **Tab** lands on a leading icon button, if any, then the field; disabled fields are skipped ([keyboard navigation](../sources/m3/components_text-fields.md#keyboard-navigation)).
@@ -73,7 +73,7 @@ A select is a **text field** (filled or outlined, as above) whose trailing **dro
 | Part | Value |
 | --- | --- |
 | Box | 18, corners 2, unselected outline 2, `on-surface-variant` (error: `error`) |
-| Selected | container `primary`, check `on-primary` |
+| Selected | container `primary`, check `on-primary`; error: container `error`, check `on-error`; disabled: container `on-surface` at 38%, check `surface` |
 | Target | 48, state layer 40; focus ring `secondary` |
 | Label | adjacent, `on-surface`, unchanged by selection or interaction |
 
@@ -103,7 +103,8 @@ Icon 20, state layer 40, target 48; selected `primary`, unselected `on-surface-v
 | Part | Value |
 | --- | --- |
 | Track | 52×32, fully round; on `primary`; off `surface-container-highest` with a 2 `outline` |
-| Handle | off 16, `outline`; on 24, `on-primary`; with an icon 24; **pressed 28**; icons 16 |
+| Handle | off 16, `outline`; on 24, `on-primary`; with an icon 24; **pressed 28** (on: `primary-container`, off: `on-surface-variant`) |
+| Icon | 16; on: `primary` (the site's token table; Compose `on-primary-container`), off: `surface-container-highest` |
 | Target | state layer 40 in a 48 target |
 
 ([switch → measurements](../sources/m3/components_switch.md#measurements); colours *tokens* `SwitchTokens`)
@@ -156,13 +157,13 @@ M3 Expressive adds **vertical menus**, recommended for new designs, in **standar
 
 | Part | Vertical menu (*tokens*) |
 | --- | --- |
-| Container | standard `surface-container-low`, vibrant `tertiary-container`; corners 16; elevation 2 |
+| Container | standard `surface-container-low`, vibrant `tertiary-container`; corners 16; elevation 2; with submenus, the menu holding focus 16 and the others 8 (the site's `md.comp.menus` `active.container.shape`, `inactive.container.shape`; Compose gives the active one 24) |
 | Items | 44 high (`Item`); corners 4, first and last 12, selected 12; padding 16 start and end, 8 top and bottom, 12 between elements; icons 20 |
 | Groups | corners 8, 4 padding, **2** gap between segments |
-| Text | label `on-surface`, supporting and icons `on-surface-variant` (vibrant: `on-tertiary-container`) |
+| Text | label `on-surface` **label large**, supporting `on-surface-variant` body small, trailing text `on-surface-variant` label large, icons `on-surface-variant`; vibrant: all `on-tertiary-container` (the site's `md.comp.menus`; Compose `SegmentedMenuTokens` give body large, body medium and label small) |
 | Selected item | standard `tertiary-container` / `on-tertiary-container`; vibrant `tertiary` / `on-tertiary` |
 
-(*tokens* `SegmentedMenuTokens`, `StandardMenuTokens`, `VibrantMenuTokens`; the baseline menu, `MenuTokens`: `surface-container`, corners 4, elevation 2, selected `secondary-container`)
+(*tokens* `SegmentedMenuTokens`, `StandardMenuTokens`, `VibrantMenuTokens`; the baseline menu, `MenuTokens`, gives only `surface-container`, corners 4 and elevation 2. Open: the baseline page lists `surface-container-highest` and `outline-variant` among its colours without saying which part takes them, so the baseline selected item's colour isn't settled ([menu (baseline) → color](../sources/m3/components_menus.md#color-1)))
 
 Baseline menu: **112–280** wide, corners 4; items **48** high, 12 side padding (with or without an icon), 12 between elements, icons 24; dividers 1 high with 8 above and below ([menu (baseline) → measurements](../sources/m3/components_menus.md#measurements-1)).
 
@@ -249,7 +250,7 @@ New in M3 Expressive: a vertical list of values the user scrolls or types into, 
 | Size | Digits | Minimum width |
 | --- | --- | --- |
 | Small | 1–2 | 100 |
-| Medium | 3 | 144 |
+| Medium | 3 | 144 (the page; the site's token table gives 120) |
 | Large | 4 | 186 |
 
 ([sizing](../sources/m3/components_scroll-fields.md#sizing)) Colours: container `surface-container-lowest` with an `outline`; values `on-surface`; the selected field, its active value and the cursor `primary`. It supports high contrast mode ([color](../sources/m3/components_scroll-fields.md#color), [high contrast](../sources/m3/components_scroll-fields.md#high-contrast)).
@@ -272,8 +273,9 @@ New in M3 Expressive: a vertical list of values the user scrolls or types into, 
   - **Modal input**: typed dates; switch with the modal picker through the edit or calendar icon.
   - On compact, a **full-screen** modal picker is recommended.
   ([docked date picker](../sources/m3/components_date-pickers.md#docked-date-picker-1), [modal date picker](../sources/m3/components_date-pickers.md#modal-date-picker-1), [modal date input](../sources/m3/components_date-pickers.md#modal-date-input-1))
-- Modal date picker (*tokens* `DatePickerModalTokens`): 360×568, `surface-container-high`, corners 28, elevation 3; days 40, round; selected `primary` / `on-primary`; today outlined 1 `primary`; range `secondary-container`; years 72 × 36 with a round state layer.
-- Modal date input (*tokens* `DateInputModalTokens`): 328×512, corners 28, header 120.
+- Docked date picker (*site tokens* `md.comp.date-picker.docked`): 360×456, `surface-container-high`, corners 16, elevation 3; days 48, round; selected `primary`; today outlined 1 `primary`; month and year menu buttons 40 high, round; menu items 48 high, selected `surface-variant`.
+- Modal date picker (*tokens* `DatePickerModalTokens`; the site's token table gives 524 high): 360×568, `surface-container-high`, corners 28, elevation 3; days 40, round; selected `primary` / `on-primary`; today outlined 1 `primary`; range `secondary-container`; years 72 × 36 with a round state layer.
+- Modal date input (*tokens* `DateInputModalTokens`): 328×512, corners 28, header 120, elevation 3. Its container is `surface-container-high` on the page and in the site's token table; the Compose tokens give `surface` ([modal date input color](../sources/m3/components_date-pickers.md#modal-date-input-color)).
 - **Fixed size**: docked and modal date pickers don't scale up on larger windows ([responsive layout](../sources/m3/components_date-pickers.md#responsive-layout)).
 - When a date needs no calendar, the modal date input can be the default view, or a form can use a text field with hint text ([modal date input → usage](../sources/m3/components_date-pickers.md#usage-1)). A range picker scrolls months vertically ([date range selection](../sources/m3/components_date-pickers.md#date-range-selection)).
 - All targets **48 × 48**; no added density ([interaction & style](../sources/m3/components_date-pickers.md#interaction--style)).
@@ -283,7 +285,7 @@ New in M3 Expressive: a vertical list of values the user scrolls or types into, 
   - **Dial**: the most engaging, **modal only**; not for granular values (milliseconds).
   - Follows the **24-hour** setting (no AM/PM, an inner dial).
   - **Only when any minute can be chosen**; preset times use something simpler, such as buttons.
-- **M3 Expressive** added the scroll picker and restyled input and dial pickers (higher-contrast fields and dial selector, expressive AM/PM buttons, no "Select time" label); **baseline input and dial pickers are no longer recommended**. Expressive colours: fields `surface-container-lowest` with `on-surface` values, selected `primary-container` / `on-primary-container`, the dial selector `primary` ([time pickers → M3 Expressive update](../sources/m3/components_time-pickers.md#m3-expressive-update), [baseline variants](../sources/m3/components_time-pickers.md#baseline-variants), [color](../sources/m3/components_time-pickers.md#color)).
+- **M3 Expressive** added the scroll picker and restyled input and dial pickers (higher-contrast fields and dial selector, expressive AM/PM buttons, no "Select time" label); **baseline input and dial pickers are no longer recommended**. Expressive colours: fields `surface-container-lowest` with `on-surface` values, selected `primary-container` / `on-primary-container`, the dial selector `primary`. Modal container `surface-container`, corners 28; padding 12 (24 in the horizontal dial layout); AM/PM unselected `surface-container-lowest` / `on-surface-variant` title medium, selected `primary-container` / `on-primary-container` emphasized title medium; the separator is emphasized display large, `on-surface` (*site tokens* `md.comp.time-pickers`) ([time pickers → M3 Expressive update](../sources/m3/components_time-pickers.md#m3-expressive-update), [baseline variants](../sources/m3/components_time-pickers.md#baseline-variants), [color](../sources/m3/components_time-pickers.md#color)).
 - **Placement**: **inline** whenever possible (it can show and hide); on touch devices a scroll picker in a **menu** when inline won't fit; a modal only when the UI is too busy, with a container in front of a scrim (inline needs no container) ([placement](../sources/m3/components_time-pickers.md#placement), [container](../sources/m3/components_time-pickers.md#container-modal)).
 - **Adaptive**: scroll and input pickers resize evenly to their container; a dial picker **never scrolls or gets cut off**: it swaps to the horizontal layout with more width or less height, or to a scroll or input picker when height is very limited or zoomed in ([adaptive design](../sources/m3/components_time-pickers.md#adaptive-design)).
 - **Behaviour**: the dial opens with the hour selected, then moves to minutes; input errors show below the picker, highlighting the wrong field; a modal closes on **OK** (confirm) or **Cancel** or the scrim (discard). The input toggle is always present: keyboard icon to input, clock icon back to the dial, swipe icon back to scroll ([behavior](../sources/m3/components_time-pickers.md#behavior), [toggling to input selector](../sources/m3/components_time-pickers.md#toggling-to-input-selector), [input toggle button](../sources/m3/components_time-pickers.md#input-toggle-button)).

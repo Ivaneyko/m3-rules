@@ -1,6 +1,6 @@
 # Layout
 
-Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
 
 ## Breakpoints
 
@@ -49,7 +49,7 @@ Start from one breakpoint and ask, for the next one ([designing across breakpoin
 - **Split pane**: two flexible panes, **50% each with the spacer visually centred**; a navigation rail shrinks only the first pane so the spacer stays centred. Don't set custom widths by default ([two-pane layouts](../sources/m3/foundations_layout_scaffold.md#two-pane-layouts), [medium → two-pane layout](../sources/m3/foundations_layout_breakpoints.md#two-pane-layout)).
 - **Fixed and flexible**: common from expanded up. The fixed pane is **360dp on expanded and 412dp on large and extra-large** by default, often temporary (a side sheet, a light list), on either side ([two-pane layouts](../sources/m3/foundations_layout_scaffold.md#two-pane-layouts), [expanded → panes](../sources/m3/foundations_layout_breakpoints.md#panes-2)).
 - **Three panes**: only on extra-large, with a standard side sheet (max **400dp**) as the third; the rail may stay, collapse or hide. **Never more than three** ([three-pane layouts](../sources/m3/foundations_layout_scaffold.md#three-pane-layouts)).
-- **Resizing** with a drag handle: split panes freely or snapping to 360dp, 412dp or the centred split; a fixed pane collapses fully. Tapping the handle also toggles sizes. Remember the user's width (**persistent**) for most layouts, even across breakpoints; reset it (**temporary**) for supporting panes ([pane expansion & resizing](../sources/m3/foundations_layout_scaffold.md#pane-expansion--resizing)).
+- **Resizing** with a drag handle: split panes freely or snapping to 360dp, 412dp or the centred split; a fixed pane collapses fully. The handle (*tokens* `DragHandleTokens`) is 4 wide and 48 high, fully round, `outline`; pressed or dragged it becomes 12 × 52 with 12 corners, `on-surface`. Tapping the handle also toggles sizes. Remember the user's width (**persistent**) for most layouts, even across breakpoints; reset it (**temporary**) for supporting panes ([pane expansion & resizing](../sources/m3/foundations_layout_scaffold.md#pane-expansion--resizing)).
 - **How a pane sits**: **co-planar** (side by side; persistent tools belong here), **floating** (above the others; temporary tasks such as a dialog, at every breakpoint) or **docked** (pinned to an edge, such as a bottom sheet) ([displaying multiple panes](../sources/m3/foundations_layout_scaffold.md#displaying-multiple-panes)).
 - **How panes adapt**: **show and hide**; **levitate** (a co-planar pane floats, a docked pane becomes floating or co-planar on medium and expanded; on large screens floating is the default, its scrim optional, and docked panes should become co-planar); **reflow** (stack vertically when there's no room side by side) ([how panes adapt](../sources/m3/foundations_layout_scaffold.md#how-panes-adapt)).
 

@@ -1,6 +1,6 @@
 # Adaptive layouts: making a screen work at every window size
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). The system (breakpoints, panes, canonical layouts, spacing, density) is in [foundations → layout](../foundations/layout.md); this file is the procedure for one screen and what each component does as the window grows.
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). The system (breakpoints, panes, canonical layouts, spacing, density) is in [foundations → layout](../foundations/layout.md); this file is the procedure for one screen and what each component does as the window grows.
 
 ## Procedure
 

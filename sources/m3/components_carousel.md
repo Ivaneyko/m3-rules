@@ -2,60 +2,39 @@
 
 slug: carousel  |  updated: 2026-11-23T18:36:53.462Z
 
-<!-- section: Overview -->
+## Overview
 
--
-Contain visual items like images or video, along with optional label text
+- Contain visual items like images or video, along with optional label text
+- Six layouts: Multi-browse, uncontained, uncontained multi-aspect ratio, hero, center-aligned hero and full-screen
+- Layouts can be start-aligned or center-aligned
+- Item visuals have a parallax effect when scrolled
+- Items change size as they move through the carousel
 
--
-Six layouts: Multi-browse, uncontained, uncontained multi-aspect ratio, hero, center-aligned hero and full-screen
+> **Video:** Carousels can show items of various sizes *(Picture: A carousel being scrolled horizontally. Each carousel item changes shape as it scrolls.)*
 
--
-Layouts can be start-aligned or center-aligned
+### Availability & resources
 
--
-Item visuals have a parallax effect when scrolled
+### Updates
 
--
-Items change size as they move through the carousel
-
-_footer: Carousels can show items of various sizes_
-_altText: A carousel being scrolled horizontally. Each carousel item changes shape as it scrolls._
-
-## Availability & resources
-
-## Updates
-
-**November 2025**
+**November 2025**
 
 New carousel layout:
 
--
-Uncontained multi-aspect ratio
+- Uncontained multi-aspect ratio
 
 **2023**
 
 Additional layouts and configurations:
 
--
-Uncontained
+- Uncontained
+- Full-screen
+- Centered carousels
+- Hero carousel layout
+- Multi-browse layout
 
--
-Full-screen
+> **Figure:** New carousel layout: uncontained multi-aspect ratio *(Picture: Items of different widths in an uncontained multi-aspect ratio layout.)*
 
--
-Centered carousels
-
--
-Hero carousel layout
-
--
-Multi-browse layout
-
-_footer: New carousel layout: uncontained multi-aspect ratio_
-_altText: Items of different widths in an uncontained multi-aspect ratio layout._
-
-## Differences from M2
+### Differences from M2
 
 This component is new in Material 3.
 
@@ -63,51 +42,71 @@ This component is new in Material 3.
 - **Motion**: Carousel items move at a different speed than their content, creating a parallax effect
 - **Interaction**: When scrolled, carousel items snap into place to maintain the same layout. Hero carousels swipe through one item at a time. Multi-browse carousels scroll through many items at once.
 
-_footer: Hero carousels scroll through one large item at a time_
-_altText: Carousel in a contained layout with a large item and a small item._
+> **Figure:** Hero carousels scroll through one large item at a time *(Picture: Carousel in a contained layout with a large item and a small item.)*
 
-## Research
+### Research
 
 The Material Research Team conducted two studies (quantitative and qualitative) with over 200 participants to understand their perspectives of five different carousel designs. The studies measured their understanding of how to interact with each carousel, their expectations of the number of items in each design, and how they expected carousels to be used.
 
 **Summary of findings:**
 
--
-Participants thought carousels were a good way to explore many different kinds of content
+- Participants thought carousels were a good way to explore many different kinds of content
+- A previewed or squished item strongly indicated that there was more content to swipe through
+- Participants expected around 10 items in a carousel that scrolled multiple items at once
+- While some contexts were considered better for some carousel designs, all designs were considered similarly usable
 
--
-A previewed or squished item strongly indicated that there was more content to swipe through
+## Specs
 
--
-Participants expected around 10 items in a carousel that scrolled multiple items at once
+> **Figure:** Container; Large carousel item; Medium carousel item; Small carousel item *(Picture: 4 elements of a carousel.)*
 
--
-While some contexts were considered better for some carousel designs, all designs were considered similarly usable
-
-<!-- section: Specs -->
-
-_footer: - Container - Large carousel item - Medium carousel item - Small carousel item_
-_altText: 4 elements of a carousel._
-
-## Tokens & specs
+### Tokens & specs
 
 Browse the component elements, attributes, tokens, and their values.
 
-## Color
+#### Tokens: Carousel item (`md.comp.carousel-item`)
 
-Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. [Learn more about design tokens](/m3/pages/design-tokens/overview/)
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+| Enabled / Outline | `with-outline.outline.color` | `md.sys.color.outline` |
+| Enabled / Outline | `with-outline.outline.width` | 1dp |
+| Enabled / Container | `container.color` | `md.sys.color.surface` |
+| Enabled / Container | `container.elevation` | `md.sys.elevation.level0` = 0dp |
+| Enabled / Container | `container.shadow-color` | `md.sys.color.shadow` |
+| Enabled / Container | `container.shape` | `md.sys.shape.corner.extra-large` = 28dp |
+| Hover / Container | `hover.container.elevation` | `md.sys.elevation.level1` = 1dp |
+| Hover / State layer | `hover.state-layer.color` | `md.sys.color.on-surface` |
+| Hover / State layer | `hover.state-layer.opacity` | `md.sys.state.hover.state-layer-opacity` = 0.08 |
+| Hover / Outline | `with-outline.hover.outline.color` | `md.sys.color.outline` |
+| Focus / Outline | `with-outline.focus.outline.color` | `md.sys.color.on-surface` |
+| Focus / Focus indicator | `focus.indicator.color` | `md.sys.color.secondary` |
+| Focus / Focus indicator | `focus.indicator.thickness` | `md.sys.state.focus-indicator.thickness` = 3dp |
+| Focus / Focus indicator | `focus.indicator.outline.offset` | `md.sys.state.focus-indicator.outer-offset` = 2dp |
+| Focus / Container | `focus.container.elevation` | `md.sys.elevation.level0` = 0dp |
+| Focus / State layer | `focus.state-layer.color` | `md.sys.color.on-surface` |
+| Focus / State layer | `focus.state-layer.opacity` | `md.sys.state.focus.state-layer-opacity` = 0.1 |
+| Pressed (ripple) / Outline | `with-outline.pressed.outline.color` | `md.sys.color.outline` |
+| Pressed (ripple) / Container | `pressed.container.elevation` | `md.sys.elevation.level0` = 0dp |
+| Pressed (ripple) / State layer | `pressed.state-layer.color` | `md.sys.color.on-surface` |
+| Pressed (ripple) / State layer | `pressed.state-layer.opacity` | `md.sys.state.pressed.state-layer-opacity` = 0.1 |
+| Disabled / Container | `disabled.container.elevation` | `md.sys.elevation.level0` = 0dp |
+| Disabled / Container | `disabled.container.opacity` | 0.38 |
+| Disabled / Container | `disabled.container.color` | `md.sys.color.surface` |
+| Disabled / Outline | `with-outline.disabled.outline.opacity` | 0.12 |
+| Disabled / Outline | `with-outline.disabled.outline.color` | `md.sys.color.outline` |
 
-_footer: Carousel color roles used for light and dark schemes:  - Container - Surface_
-_altText: 2 color roles of a carousel._
+*1 deprecated token left out.*
 
-## States
+### Color
+
+> **Figure:** Carousel color roles used for light and dark schemes: Container; Surface *(Picture: 2 color roles of a carousel.)*
+
+### States
 
 States are visual representations used to communicate the status of a component or interactive element. [Learn more about interaction states](/m3/pages/interaction-states/overview)
 
-_footer: - Enabled - Hovered - Focused - Pressed - Disabled_
-_altText: 5 states of a carousel in light and dark schemes._
+> **Figure:** Enabled; Hovered; Focused; Pressed; Disabled *(Picture: 5 states of a carousel in light and dark schemes.)*
 
-## Carousel item dynamic widths
+### Carousel item dynamic widths
 
 All kinds of carousel items dynamically adapt to the width of the container.
 
@@ -117,204 +116,175 @@ Small carousel items have a minimum width of 40dp and a maximum width of 56dp.
 
 Items change size as they move through the carousel layout.
 
-_footer: Small carousel items have a minimum and maximum width_
-_altText: Measurements for a small carousel item._
+> **Figure:** Small carousel items have a minimum and maximum width *(Picture: Measurements for a small carousel item.)*
 
-## Multi-browse
+### Multi-browse
 
 The multi-browse layout shows at least one large, medium, and small carousel item.
 
-_footer: - Container - Large carousel item - Medium carousel item - Small carousel item_
-_altText: 4 elements of a multi-browse carousel layout._
+> **Figure:** Container; Large carousel item; Medium carousel item; Small carousel item *(Picture: 4 elements of a multi-browse carousel layout.)*
 
-### Measurements
+#### Measurements
 
-_footer: Multi-browse carousels have padding on both sides of the container_
-_altText: Measurements of a multi-browse carousel layout._
+> **Figure:** Multi-browse carousels have padding on both sides of the container *(Picture: Measurements of a multi-browse carousel layout.)*
 
-Attribute | Value |
-Alignment | Vertically centered |
-Leading/trailing padding | 16dp |
-Top/bottom padding
- | 8dp |
-Padding between elements
- | 8dp |
-Large item width | Dynamic, or user-set |
-Medium item width | Dynamic |
-Small item width | 40–56dp, dynamic |
-Item corner radius | 28dp |
+| Attribute | Value |
+| --- | --- |
+| Alignment | Vertically centered |
+| Leading/trailing padding | 16dp |
+| Top/bottom padding | 8dp |
+| Padding between elements | 8dp |
+| Large item width | Dynamic, or user-set |
+| Medium item width | Dynamic |
+| Small item width | 40–56dp, dynamic |
+| Item corner radius | 28dp |
 
-## Uncontained
+### Uncontained
 
 The uncontained layout shows items that scroll to the edge of the container.
 
-_footer: - Container - Large carousel item_
-_altText: 4 elements of an uncontained carousel layout._
+> **Figure:** Container; Large carousel item *(Picture: 4 elements of an uncontained carousel layout.)*
 
-### Measurements
+#### Measurements
 
-_footer: Uncontained carousel items bleed over the padding on each side when scrolling_
-_altText: Measurements of an uncontained carousel layout._
+> **Figure:** Uncontained carousel items bleed over the padding on each side when scrolling *(Picture: Measurements of an uncontained carousel layout.)*
 
-Attribute | Value |
-Alignment | Vertically centered |
-Leading padding | 16dp |
-Top/bottom padding
- | 8dp |
-Padding between elements
- | 8dp |
-Item corner radius | 28dp |
+| Attribute | Value |
+| --- | --- |
+| Alignment | Vertically centered |
+| Leading padding | 16dp |
+| Top/bottom padding | 8dp |
+| Padding between elements | 8dp |
+| Item corner radius | 28dp |
 
-## Uncontained mutli-aspect ratio
+### Uncontained mutli-aspect ratio
 
 The uncontained multi-aspect ratio layout shows carousel items of various widths.
 
-_footer: - Container - Carousel item (16:9) - Carousel item (9:16) - Carousel item (1:1) - Carousel item (3:4)_
-_altText: 4 elements of an uncontained carousel layout_
+> **Figure:** Container; Carousel item (16:9); Carousel item (9:16); Carousel item (1:1); Carousel item (3:4) *(Picture: 4 elements of an uncontained carousel layout)*
 
-### Measurements
+#### Measurements
 
-_footer: Uncontained multi-aspect ratio carousels only have leading padding, with 8dp of padding between items._
+> **Figure:** Uncontained multi-aspect ratio carousels only have leading padding, with 8dp of padding between items.
 
-Attribute | Value |
-Alignment | Vertically centered |
-Leading padding | 16dp |
-Top/bottom padding
- | 8dp |
-Padding between elements
- | 8dp |
-Item corner radius | 28dp |
+| Attribute | Value |
+| --- | --- |
+| Alignment | Vertically centered |
+| Leading padding | 16dp |
+| Top/bottom padding | 8dp |
+| Padding between elements | 8dp |
+| Item corner radius | 28dp |
 
-## Hero
+### Hero
 
 The hero layout shows at least one large item and one small item.
 
-_footer: - Container - Large carousel item - Small carousel item_
-_altText: 3 elements of a hero carousel layout._
+> **Figure:** Container; Large carousel item; Small carousel item *(Picture: 3 elements of a hero carousel layout.)*
 
-### Measurements
+#### Measurements
 
-_footer: Hero carousels have padding on both sides of the container_
-_altText: Measurements of a hero carousel layout._
+> **Figure:** Hero carousels have padding on both sides of the container *(Picture: Measurements of a hero carousel layout.)*
 
-Attribute | Value |
-Alignment | Vertically centered |
-Leading/Trailing padding | 16dp |
-Top/bottom padding | 8dp |
-Padding between elements | 8dp |
-Large item width | Dynamic |
-Small item width | 40-56dp, dynamic |
-Item corner radius | 28dp |
+| Attribute | Value |
+| --- | --- |
+| Alignment | Vertically centered |
+| Leading/Trailing padding | 16dp |
+| Top/bottom padding | 8dp |
+| Padding between elements | 8dp |
+| Large item width | Dynamic |
+| Small item width | 40-56dp, dynamic |
+| Item corner radius | 28dp |
 
-## Center-aligned hero
+### Center-aligned hero
 
 The center-aligned hero layout shows at least one large item and two small items.
 
-_footer: - Container - Large carousel item - Small carousel item_
-_altText: 3 elements of a center-aligned hero carousel layout._
+> **Figure:** Container; Large carousel item; Small carousel item *(Picture: 3 elements of a center-aligned hero carousel layout.)*
 
-### Measurements
+#### Measurements
 
-_footer: Center-aligned hero carousels have padding on both sides of the container_
-_altText: Measurements of a center-aligned hero carousel layout._
+> **Figure:** Center-aligned hero carousels have padding on both sides of the container *(Picture: Measurements of a center-aligned hero carousel layout.)*
 
-Attribute | Value
- |
-Alignment | Vertically centered |
-Leading/Trailing padding | 16dp |
-Top/bottom padding | 8dp |
-Padding between elements | 8dp |
-Large item width | Dynamic |
-Small item width | 40-56dp, dynamic |
-Item corner radius | 28dp |
+| Attribute | Value |
+| --- | --- |
+| Alignment | Vertically centered |
+| Leading/Trailing padding | 16dp |
+| Top/bottom padding | 8dp |
+| Padding between elements | 8dp |
+| Large item width | Dynamic |
+| Small item width | 40-56dp, dynamic |
+| Item corner radius | 28dp |
 
-## Full-screen
+### Full-screen
 
 The full-screen layout shows one edge-to-edge large item.
 
-_footer: - Container - Large carousel item_
-_altText: 2 elements of a full-screen carousel layout._
+> **Figure:** Container; Large carousel item *(Picture: 2 elements of a full-screen carousel layout.)*
 
-### Measurements
+#### Measurements
 
-_footer: Full-screen carousels fill the window edge-to-edge_
-_altText: Measurements of a full-screen carousel layout._
+> **Figure:** Full-screen carousels fill the window edge-to-edge *(Picture: Measurements of a full-screen carousel layout.)*
 
-Attribute | Value |
-Alignment | Centered |
-Leading/Trailing padding | 0dp |
-Top/bottom padding
- | 0dp |
-Padding between elements
- | 16dp |
+| Attribute | Value |
+| --- | --- |
+| Alignment | Centered |
+| Leading/Trailing padding | 0dp |
+| Top/bottom padding | 0dp |
+| Padding between elements | 16dp |
 
-<!-- section: Guidelines -->
+## Guidelines
 
-_footer: Carousel items adapt dynamically based on breakpoint_
-_altText: Carousel items adapting dynamically to device size by shrinking and reducing in number._
+> **Figure:** Carousel items adapt dynamically based on breakpoint *(Picture: Carousel items adapting dynamically to device size by shrinking and reducing in number.)*
 
-## Usage
+### Usage
 
 Carousels display a scrollable list of items. Carousel items emphasize visuals, but can also contain brief text that adapts to the item size.
 
 There are four carousel layouts:
 
--
-Multi-browse
-
--
-Uncontained
-
--
-Hero
-
--
-Full-screen
+- Multi-browse
+- Uncontained
+- Hero
+- Full-screen
 
 All of these layouts can be centered, though center-aligned hero is the most common centered carousel.
 
 Carousels can scroll in two ways:
 
--
-**Default**: Standard scrolling. Recommended for uncontained layouts.
+- **Default**: Standard scrolling. Recommended for uncontained layouts.
+- **Snap-scrolling**: Scrolled items snap to the carousel's layout. Recommended for multi-browse, hero, and full-screen layouts
 
--
-**Snap-scrolling**: Scrolled items snap to the carousel's layout. Recommended for multi-browse, hero, and full-screen layouts
-
-_footer: A carousel can contain different sized items_
-_altText: Contained carousel with a large, medium, and small item. Text is hidden on the small item._
+> **Figure:** A carousel can contain different sized items *(Picture: Contained carousel with a large, medium, and small item. Text is hidden on the small item.)*
 
 Choose the best carousel layout for your product. Some layouts are more visual-focused, while others are more customizable.
 
-Layout | Best used for |
-[Multi-browse](/m3/pages/carousel/guidelines#d95cefa4-53df-45e2-bbb2-3aeeecbe9639) | Browsing many visual items at once (like photos), dynamic designs |
-[Uncontained](/m3/pages/carousel/guidelines#96c5c157-fe5b-4ee3-a9b4-72bf8efab7e9) | Highly-customized or text-heavy carousels, stacked imaged and text, traditional carousel behavior |
-[Hero](/m3/pages/carousel/guidelines#5991f961-79aa-4955-b86e-3e15432108e6) | Spotlighting very large visual items (like a movie or featured app) |
-[Center-aligned hero](/m3/pages/carousel/guidelines#a9f8dcde-e5c5-464f-b488-d9ded9ae4a4a) | Centered, large visual items |
-[Full-screen](/m3/pages/carousel/guidelines#ae0f1566-a956-4c4b-b153-d50ee20c32e7) | Vertically-scrolling video or image feeds, immersive experiences |
+| Layout | Best used for |
+| --- | --- |
+| [Multi-browse](/m3/pages/carousel/guidelines#d95cefa4-53df-45e2-bbb2-3aeeecbe9639) | Browsing many visual items at once (like photos), dynamic designs |
+| [Uncontained](/m3/pages/carousel/guidelines#96c5c157-fe5b-4ee3-a9b4-72bf8efab7e9) | Highly-customized or text-heavy carousels, stacked imaged and text, traditional carousel behavior |
+| [Hero](/m3/pages/carousel/guidelines#5991f961-79aa-4955-b86e-3e15432108e6) | Spotlighting very large visual items (like a movie or featured app) |
+| [Center-aligned hero](/m3/pages/carousel/guidelines#a9f8dcde-e5c5-464f-b488-d9ded9ae4a4a) | Centered, large visual items |
+| [Full-screen](/m3/pages/carousel/guidelines#ae0f1566-a956-4c4b-b153-d50ee20c32e7) | Vertically-scrolling video or image feeds, immersive experiences |
 
 Carousel items must be fully visible on-screen (except for the uncontained layout). When scrolled, items automatically change size and snap into place to maintain the same layout.
 
-_footer: Set the large carousel item size to ensure the images and text are easy to read and recognize_
-_altText: Multi-browse carousel with all images and text easily legible._
+> **Do:** Set the large carousel item size to ensure the images and text are easy to read and recognize *(Picture: Multi-browse carousel with all images and text easily legible.)*
 
-_footer: Avoid setting carousel items so small that the image isn't recognizable_
-_altText: Multi-browse carousel with a very thin small item, making the image unrecognizable._
+> **Don't:** Avoid setting carousel items so small that the image isn't recognizable *(Picture: Multi-browse carousel with a very thin small item, making the image unrecognizable.)*
 
-### Accessibility requirements on scrolling pages
+#### Accessibility requirements on scrolling pages
 
 On vertically-scrolling pages, carousels require an accessible way to view all the items without horizontally scrolling. (This requirement doesn't apply to full-screen carousels.)
 
 Material recommends adding a **Show all** button below the carousel, which opens a dedicated vertically-scrolling page of all carousel items.
 
-If the carousel has a header, you can use an arrow icon button instead. 
+If the carousel has a header, you can use an arrow icon button instead.
 
 View the [accessibility tab](/m3/pages/carousel/accessibility) for more details and alternate solutions.
 
-_footer: Make sure users can scroll vertically through all carousel items_
-_altText: Carousel on mobile has a "show all" button that opens a page with all carousel items._
+> **Video:** Make sure users can scroll vertically through all carousel items *(Picture: Carousel on mobile has a "show all" button that opens a page with all carousel items.)*
 
-### Multi-browse
+#### Multi-browse
 
 The multi-browse layout is best for browsing many items at once, like photos or event feeds. Snap-scrolling is recommended to ensure items are recognizable and consistently sized.
 
@@ -322,17 +292,15 @@ On larger screens, more large and medium items are visible in this layout.
 
 Avoid using this layout if the carousel items need lots of text or have complicated imagery.
 
-_footer: A multi-browse layout has different sized items within the carousel_
-_altText: Swiping a multi-browse carousel with snap-scrolling. Items adjust size to fit the layout._
+> **Video:** A multi-browse layout has different sized items within the carousel *(Picture: Swiping a multi-browse carousel with snap-scrolling. Items adjust size to fit the layout.)*
 
 At compact breakpoints, only show up to three carousel items if they have text.
 
 If you need to show more than three items, make sure the images and content are easy to understand and recognize.
 
-_footer: At compact breakpoints, only show more than three items if the items are easy to understand and recognize_
-_altText: Carousel on a phone. 2 large, 1 medium, and 1 small item are fully visible but thin. The items don't have text._
+> **Caution:** At compact breakpoints, only show more than three items if the items are easy to understand and recognize *(Picture: Carousel on a phone. 2 large, 1 medium, and 1 small item are fully visible but thin. The items don't have text.)*
 
-### Uncontained
+#### Uncontained
 
 The uncontained layout is most similar to a traditional carousel, where items are a single size and flow past the edge of the screen.
 
@@ -340,10 +308,9 @@ Both default scrolling and snap-scrolling work well with this layout.
 
 Since items don't change size, this layout can be customized to show more text or other UI above or below each item without the text being masked or cropped.
 
-_footer: Carousel items are all the same size in an uncontained layout_
-_altText: Swiping an uncontained carousel with default scrolling. Items scroll to the edge and can stop anywhere._
+> **Video:** Carousel items are all the same size in an uncontained layout *(Picture: Swiping an uncontained carousel with default scrolling. Items scroll to the edge and can stop anywhere.)*
 
-### Uncontained multi-aspect ratio
+#### Uncontained multi-aspect ratio
 
 The uncontained multi-aspect ratio carousel has the same layout as the uncontained carousel but contains items of various sizes.
 
@@ -351,28 +318,25 @@ Item widths can range anywhere between 9:16 for min width size to 16:9 for max w
 
 Only use this carousel layout if the items have various widths.
 
-_footer: Carousel items are of various sizes in an uncontained multi-aspect ratio layout_
-_altText: Swiping an uncontained carousel with default scrolling. Items scroll to the edge and can stop anywhere._
+> **Video:** Carousel items are of various sizes in an uncontained multi-aspect ratio layout *(Picture: Swiping an uncontained carousel with default scrolling. Items scroll to the edge and can stop anywhere.)*
 
-### Hero
+#### Hero
 
-The hero layout is best for spotlighting content that needs more attention, like movie, shows, or other media thumbnails. It highlights one large image to focus on, while providing a sneak peek of what’s next. 
+The hero layout is best for spotlighting content that needs more attention, like movie, shows, or other media thumbnails. It highlights one large image to focus on, while providing a sneak peek of what’s next.
 
 On larger screens, more large items are visible.
 
 Use snap-scrolling so users can easily cycle through items one at a time.
 
-_footer: A hero carousel at a compact breakpoint should show one large item and one small item_
-_altText: Swiping a hero carousel with snap-scrolling. Items adjust size to fit the layout._
+> **Video:** A hero carousel at a compact breakpoint should show one large item and one small item *(Picture: Swiping a hero carousel with snap-scrolling. Items adjust size to fit the layout.)*
 
-### Center-aligned hero
+#### Center-aligned hero
 
 When the hero layout is center-aligned, it adds an additional previewed item on the leading edge, making the large carousel item centered.
 
-_footer: A centered hero carousel has two small carousel items, with a large item centered_
-_altText: Swiping a center-aligned hero carousel with snap-scrolling. Items adjust size to fit the layout._
+> **Video:** A centered hero carousel has two small carousel items, with a large item centered *(Picture: Swiping a center-aligned hero carousel with snap-scrolling. Items adjust size to fit the layout.)*
 
-### Full-screen
+#### Full-screen
 
 The full-screen layout is best used for immersive experiences like video articles, featured headlines, or items that are visually rich. It can contain text and other UI elements on top of the image.
 
@@ -380,74 +344,65 @@ This layout works best with content that is taller than it is wide, and scrolls 
 
 Use snap-scrolling for full-screen layouts. Don't use default scrolling.
 
-_footer: Full-screen carousels fill the entire content area of the screen_
-_altText: Vertically swiping a full-screen carousel with snap-scrolling. Items fit edge-to-edge._
+> **Video:** Full-screen carousels fill the entire content area of the screen *(Picture: Vertically swiping a full-screen carousel with snap-scrolling. Items fit edge-to-edge.)*
 
-## Anatomy
+### Anatomy
 
-_footer: Multi-browse carousel (left) and hero carousel (right):  - Container - Large carousel item - Medium carousel item - Small carousel item_
-_altText: 4 elements of a carousel._
+> **Figure:** Multi-browse carousel (left) and hero carousel (right): Container; Large carousel item; Medium carousel item; Small carousel item *(Picture: 4 elements of a carousel.)*
 
-### Container
+#### Container
 
-The carousel container holds all carousel items. The number of carousel items visible in the container can change based on the carousel layout and breakpoint.
+The carousel container holds all carousel items. The number of carousel items visible in the container can change based on the carousel layout and breakpoint.
 
-_footer: The carousel container is a rectangle. It can be used in many ways and stretched to any size._
-_altText: An empty rectangle representing a carousel container._
+> **Figure:** The carousel container is a rectangle. It can be used in many ways and stretched to any size. *(Picture: An empty rectangle representing a carousel container.)*
 
-### Carousel items
+#### Carousel items
 
 Carousel items hold content. A carousel item has no fixed width; it changes width depending on the breakpoint or its position in the carousel's layout. There are three dynamic widths an item can be: **large**, **medium**, and **small**.
 
-_footer: - Large carousel item - Medium carousel item - Small carousel item_
-_altText: 3 sizes of carousel items._
+> **Figure:** Large carousel item; Medium carousel item; Small carousel item *(Picture: 3 sizes of carousel items.)*
 
 Large items have a max width that can be adjusted. This changes how all other large, medium, and small carousel items fit on screen. Large items must remain big enough to be easy to understand and recognize.
 
-Medium items adjust width dynamically to the carousel size and available space. 
+Medium items adjust width dynamically to the carousel size and available space.
 
 Small items have a width range of 40–56dp.
 
-_footer: - Large item - Small item_
-_altText: 2 sizes of carousel items for hero layouts._
+> **Figure:** Large item; Small item *(Picture: 2 sizes of carousel items for hero layouts.)*
 
 When the large item's max width is narrow enough, more items can be shown on screen at once. At compact breakpoints, this is only recommended for carousels with simple imagery.
 
-_footer: - Large item - Medium item - Small item_
-_altText: 3 sizes of carousel items for multi-browse layouts. 2 large items are visible._
+> **Figure:** Large item; Medium item; Small item *(Picture: 3 sizes of carousel items for multi-browse layouts. 2 large items are visible.)*
 
-### Item text (optional)
+#### Item text (optional)
 
-Carousel items are primarily visual. Item text is optional and should be brief. 
+Carousel items are primarily visual. Item text is optional and should be brief.
 
 If your carousel items require a lot of text, consider using the **uncontained layout**, which can show more information, or use a series of cards instead.
 
-_footer: Avoid exceeding two lines of text in carousel items at compact breakpoints unless the background is simple, like a single color_
-_altText: Contained carousel items with 5 lines of content: a title, a description, and a label._
+> **Caution:** Avoid exceeding two lines of text in carousel items at compact breakpoints unless the background is simple, like a single color *(Picture: Contained carousel items with 5 lines of content: a title, a description, and a label.)*
 
-Content within a carousel item can adapt dynamically based on the container and breakpoint. 
+Content within a carousel item can adapt dynamically based on the container and breakpoint.
 
 Text should always be understandable at each size. Consider adapting the text to use brief labels on smaller carousel items.
 
-_footer: - Large carousel item with the full title and label text - Medium carousel item hiding the title text - Small carousel item abbreviating the label text_
-_altText: A carousel item at 3 different sizes to show  how text changes at each size._
+> **Figure:** Large carousel item with the full title and label text; Medium carousel item hiding the title text; Small carousel item abbreviating the label text *(Picture: A carousel item at 3 different sizes to show how text changes at each size.)*
 
-## Adaptive design
+### Adaptive design
 
 As the carousel container size increases, so do the number of carousel items visible at a time.
 
-At compact breakpoints, carousels can comfortably show up to three carousel items at once.
+At compact breakpoints, carousels can comfortably show up to three carousel items at once.
 
 At larger breakpoints, more carousel items are added and scale in size.
 
 Full-screen carousels only ever show one item at once.
 
-_footer: Carousels can show more items at once on larger screens_
-_altText: 8 carousel items visible at once on a tablet in landscape orientation._
+> **Figure:** Carousels can show more items at once on larger screens *(Picture: 8 carousel items visible at once on a tablet in landscape orientation.)*
 
-## Behavior
+### Behavior
 
-### Scrolling
+#### Scrolling
 
 Carousel items have a parallax effect when they're scrolled.
 
@@ -455,19 +410,17 @@ The **default** scrolling behavior doesn't snap items to a layout grid. They can
 
 The **snap-scrolling** behavior aligns carousel items to the layout grid after they're scrolled. Items snap to the grid when released. Use this for multi-browse, hero, and full-screen layouts.
 
-_footer: Carousel items with snap-scrolling maintain the same layout when released_
-_altText: Multi-browse carousel with snap-scrolling. Items slot into the layout once scrolled._
+> **Video:** Carousel items with snap-scrolling maintain the same layout when released *(Picture: Multi-browse carousel with snap-scrolling. Items slot into the layout once scrolled.)*
 
 In full-screen layouts, make sure the carousel items snap to the edges of the carousel container. Avoid letting them scroll freely or stop halfway.
 
 Full-screen layouts must use snap-scrolling.
 
-_footer: Avoid scrolling freely on full-screen carousels_
-_altText: Full-screen carousel with items stopping halfway off screen once scrolled._
+> **Don't:** Avoid scrolling freely on full-screen carousels *(Picture: Full-screen carousel with items stopping halfway off screen once scrolled.)*
 
-<!-- section: Accessibility -->
+## Accessibility
 
-## Use cases
+### Use cases
 
 Users should be able to do the following with assistive technology:
 
@@ -476,97 +429,83 @@ Users should be able to do the following with assistive technology:
 - Activate a carousel item
 - Skip over the carousel items
 
-## Requirements on scrolling pages
+### Requirements on scrolling pages
 
 On vertically-scrolling pages, carousels require an accessible way to view all the items without horizontally scrolling. (This requirement doesn't apply to full-screen carousels.)
 
 Material recommends adding a **Show all** button below the carousel, which opens a dedicated vertically-scrolling page of all carousel items.
 
-_footer: Carousels without headers should use a **Show all**button to view all carousel items_
-_altText: Carousel on mobile has a "show all" button that opens a page with all carousel items._
+> **Video:** Carousels without headers should use a **Show all** button to view all carousel items *(Picture: Carousel on mobile has a "show all" button that opens a page with all carousel items.)*
 
-_footer: The **Show all** button should have a padding of 4dp_
-_altText: Measurements of a "show all" button added below a carousel._
+> **Figure:** The **Show all** button should have a padding of 4dp *(Picture: Measurements of a "show all" button added below a carousel.)*
 
 If the carousel has a header, you can use an arrow icon button instead. Place the arrow icon directly next to the header or in the same row.
 
 Make sure the header is also displayed on the page of all carousel items.
 
-_footer: Carousels with headers should use an arrow to view all carousel items_
-_altText: Carousels in a list on mobile with headers have an arrow icon that opens a page with all carousel items._
+> **Video:** Carousels with headers should use an arrow to view all carousel items *(Picture: Carousels in a list on mobile with headers have an arrow icon that opens a page with all carousel items.)*
 
-_footer: Headers should align with the leading edge, and the arrow icon should have a size of 48dp_
-_altText: Measurements of an arrow icon button added next to a carousel header._
+> **Figure:** Headers should align with the leading edge, and the arrow icon should have a size of 48dp *(Picture: Measurements of an arrow icon button added next to a carousel header.)*
 
 Avoid customizing the accessibility solution when possible. However, if your product needs an alternative solution, consider adding a **Show all** button in nearby navigation, or add alternative control buttons close to the carousel.
 
 Avoid adding UI elements, like arrows or other icons, within or beside the carousel.
 
-_footer: Avoid adding buttons into the carousel container or beside it. Place any buttons above or below the carousel._
-_altText: Arrow icons on the left and right of the carousel, reducing container width._
+> **Don't:** Avoid adding buttons into the carousel container or beside it. Place any buttons above or below the carousel. *(Picture: Arrow icons on the left and right of the carousel, reducing container width.)*
 
-_footer: Don't cover the carousel with buttons or other UI_
-_altText: Arrow icons floating on top of the carousel edge, concealing items._
+> **Don't:** Don't cover the carousel with buttons or other UI *(Picture: Arrow icons floating on top of the carousel edge, concealing items.)*
 
-## Interaction & style
+### Interaction & style
 
-### Touch
+#### Touch
 
 Tapping on a carousel item changes the shape slightly, and creates a touch ripple for interaction feedback.
 
-_footer: Touch: Tap_
-_altText: Carousel providing a ripple feedback when being tapped._
+> **Video:** Touch: Tap *(Picture: Carousel providing a ripple feedback when being tapped.)*
 
-### Cursor
+#### Cursor
 
 The hover state provides a visual cue that the carousel item is interactive.
 
 When the carousel item is clicked (in both active and inactive states), a ripple appears for interaction feedback.
 
-_footer: Cursor: Hover, click_
-_altText: Carousel changing state when hovered._
+> **Video:** Cursor: Hover, click *(Picture: Carousel changing state when hovered.)*
 
-### Initial focus
+#### Initial focus
 
 When navigating to a carousel using assistive technology, use **Tab** to place initial focus on the first carousel item. Then, use **Tab** or the arrow keys to navigate the carousel items.
 
 Use the up and down arrow keys to leave the carousel and focus on the next element on the page, like the **Show all** button.
 
-_footer: Set initial focus on the first carousel item, and use arrows to navigate items_
-_altText: Diagram of how to navigate a carousel using assistive technology._
+> **Do:** Set initial focus on the first carousel item, and use arrows to navigate items *(Picture: Diagram of how to navigate a carousel using assistive technology.)*
 
-_footer: Avoid focusing on the carousel container_
-_altText: Diagram of how not to navigate a carousel using assistive technology._
+> **Don't:** Avoid focusing on the carousel container *(Picture: Diagram of how not to navigate a carousel using assistive technology.)*
 
-## Keyboard navigation
+### Keyboard navigation
 
-Keys | Actions |
-**Tab**or **Arrows** | Moves to the previous or next carousel item
- |
-**Space** or **Enter** | Activates the focused carousel item |
+| Keys | Actions |
+| --- | --- |
+| **Tab** or **Arrows** | Moves to the previous or next carousel item |
+| **Space** or **Enter** | Activates the focused carousel item |
 
-## Labeling elements
+### Labeling elements
 
 The carousel container has the **container** role.
 
-_footer: The carousel container is labelled appropriately and has the **container** role_
-_altText: Accessibility labels of a carousel._
+> **Figure:** The carousel container is labelled appropriately and has the **container** role *(Picture: Accessibility labels of a carousel.)*
 
 Each carousel may have a different number of items, so the label reads out the total amount of items and the current item in focus.
 
-_footer: The carousel item label indicates the current item in focus and the total number of items_
-_altText: Accessibility labels of a carousel item._
+> **Figure:** The carousel item label indicates the current item in focus and the total number of items *(Picture: Accessibility labels of a carousel item.)*
 
-## Reduced motion
+### Reduced motion
 
 When reduced motion settings are turned on, the parallax effect should be removed and carousel items should no longer expand as they come into view. All items are the same size.
 
 Make sure carousels with reduced motion reach the edges of the window to avoid clipping visuals.
 
-_footer: - Default carousel for multi-scroll - Carousel with reduced motion settings turned on_
-_altText: Comparison of a multi-browse carousel with the reduced motion setting off and on._
+> **Video:** Default carousel for multi-scroll; Carousel with reduced motion settings turned on *(Picture: Comparison of a multi-browse carousel with the reduced motion setting off and on.)*
 
 For hero carousels with reduced motion, the small carousel item is only partially shown on screen.
 
-_footer: - Default carousel for single-scroll - Carousel with reduced motion settings turned on_
-_altText: Comparison of a hero carousel with the reduced motion setting off and on._
+> **Video:** Default carousel for single-scroll; Carousel with reduced motion settings turned on *(Picture: Comparison of a hero carousel with the reduced motion setting off and on.)*

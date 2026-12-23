@@ -1,6 +1,6 @@
 # Where feedback goes: field errors, snackbars, dialogs and waits
 
-Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). This file picks where a message or a wait indicator goes; the component files give the values ([feedback](../components/feedback.md), [containment → dialogs](../components/containment.md#dialogs), [inputs → text fields](../components/inputs.md#text-fields)).
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). This file picks where a message or a wait indicator goes; the component files give the values ([feedback](../components/feedback.md), [containment → dialogs](../components/containment.md#dialogs), [inputs → text fields](../components/inputs.md#text-fields)).
 
 ## Choosing the place
 
