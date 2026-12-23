@@ -37,7 +37,7 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Component values 
 
 ## Submitting
 
-- **The submit button is a filled button**, the final or unblocking step, and the screen's one high-emphasis button; Cancel or Back is an outlined or text button beside it, not stacked under it when there's room ([all buttons → choosing buttons](../sources/m3/components_all-buttons.md#choosing-buttons), [hierarchy](../sources/m3/components_all-buttons.md#hierarchy), [placement](../sources/m3/components_all-buttons.md#placement)).
+- **The submit button is a filled button.** It's the final or unblocking step, and the screen's one high-emphasis button. Cancel or Back is an outlined or text button beside it, not stacked under it when there's room ([all buttons → choosing buttons](../sources/m3/components_all-buttons.md#choosing-buttons), [hierarchy](../sources/m3/components_all-buttons.md#hierarchy), [placement](../sources/m3/components_all-buttons.md#placement)).
 - **In a dialog**: the confirming action may be disabled until a choice is made; **the dismissing action never is** ([dialogs → buttons](../sources/m3/components_dialogs.md#buttons)).
 - **A form in a dialog**: on compact, a form with typing uses a full-screen dialog (a basic dialog from medium up). Its confirm label says what happens (Send, Create), **never Done, OK or Close**; closing with unsaved changes asks first ([dialogs → full-screen dialog](../sources/m3/components_dialogs.md#full-screen-dialog), [containment → dialogs](../components/containment.md#dialogs)).
 - **While submitting**, a progress indicator can sit in the pressed button ([feedback placement → waits](feedback-placement.md#waits)).

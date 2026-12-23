@@ -29,7 +29,7 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). This file picks t
 The table is in [inputs → choosing a selection control](../components/inputs.md#choosing-a-selection-control): checkboxes for several options, radio buttons for one of five or fewer, a menu for one where space matters, a switch for a standalone setting that applies at once, a connected button group for two opposing options, filter chips to filter a collection.
 
 - **Chip variants**: **filter** to narrow down results, **input** for content the person entered (a recipient). Assist and suggestion chips are baseline only; M3 Expressive replaces them with XS buttons ([chips → choosing a chip](../sources/m3/components_chips.md#choosing-a-chip), [variants](../sources/m3/components_chips.md#variants)).
-- **Dates**: a modal date picker swipes months, so **a distant date such as a date of birth uses modal input or the docked picker** ([inputs → date and time pickers](../components/inputs.md#date-and-time-pickers)).
+- **Dates**: a modal date picker swipes months, so **a distant date such as a date of birth uses modal input or the docked picker**. A browser's own `<input type="date">` isn't an M3 date picker ([inputs → date and time pickers](../components/inputs.md#date-and-time-pickers)).
 
 ## Navigation
 

@@ -51,7 +51,7 @@ M3 publishes exact values, and a plausible number that isn't M3's looks exactly 
 
 The rule files in `foundations/`, `components/` and `patterns/` answer a task; `sources/` (about 45,000 lines) is the evidence behind them, not something to read. In a project that uses these rules:
 
-1. **Answer from the rule files.** Don't open `sources/` to repeat what a rule already says.
+1. **Answer from the rule files, and decide what they settle.** When a rule settles a choice (tabs for two destinations, a dialog for a failed confirming action), apply it and name the rule; don't hand the user a list of options to pick from. Ask only about what the rules leave open. Don't open `sources/` to repeat what a rule already says.
 2. **Ask before opening `sources/`.** When a rule leaves the question open, a value looks wrong, or no rule covers it, stop and ask the user first, naming the exact file and section and why: "The rules don't give the tabs divider's colour for dark mode. May I read `sources/m3/components_tabs.md` → *Primary tabs color*?" Wait for a yes.
 3. **Read only that section**: find its heading with a search, then read its lines. Never a whole page, never the whole folder, never a search across all of `sources/` without asking.
 4. **Say what you read**: an answer that used `sources/` ends with a line `Sources read: <file> → <section>, …`. When the section changes the answer, say which rule file should be fixed in m3-rules.

@@ -47,7 +47,7 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). A review checklis
 - **Chips for primary choices**, or **assist and suggestion chips** in a new design (they become XS buttons) ([inputs → chips](../components/inputs.md#chips); [chips vs. buttons in expressive](../sources/m3/components_chips.md#chips-vs-buttons-in-expressive)).
 - **Underlined text buttons**, text buttons used as links in body text, or **links that aren't underlined** ([actions → buttons](../components/actions.md#buttons), [typography → colour and contrast](../foundations/typography.md#colour-and-contrast); [buttons → text style](../sources/m3/components_buttons.md#text-style), [typography → color & contrast](../sources/m3/styles_typography.md#color--contrast)).
 - **Icon-only buttons with no accessible name or tooltip**, or a name that repeats the role ("Edit button") ([icons and accessibility → accessibility labels](../foundations/icons-and-accessibility.md#accessibility-labels); [do not include the element name in labels](../sources/m3/foundations_designing.md#do-not-include-the-element-name-in-labels)).
-- **Targets under 48 × 48** (44 for a pointer), or under 8 apart; an XS or S button of any style whose target is only as big as what it shows ([icons and accessibility → targets](../foundations/icons-and-accessibility.md#targets); [touch and pointer target sizes](../sources/m3/foundations_designing.md#touch-and-pointer-target-sizes)).
+- **Targets under 48 × 48** (44 for a pointer), or under 8 apart; an XS or S button of any style whose target is only as big as what it shows. A button drawn smaller than 48 (an S button is 40 high) is fine when its target is 48 × 48; don't flag the drawn size ([icons and accessibility → targets](../foundations/icons-and-accessibility.md#targets); [touch and pointer target sizes](../sources/m3/foundations_designing.md#touch-and-pointer-target-sizes)).
 
 ## Navigation
 
@@ -67,7 +67,8 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). A review checklis
 
 ## Forms
 
-- **Placeholder text instead of a label**, a label that disappears, is truncated or wraps ([forms → labels](forms.md#labels); [text fields → label text](../sources/m3/components_text-fields.md#label-text)).
+- **Placeholder text instead of a label**, a label that disappears, is truncated or wraps. An `aria-label` alone doesn't fix it: the label must be visible ([forms → labels](forms.md#labels); [text fields → label text](../sources/m3/components_text-fields.md#label-text)).
+- **A browser's own date input** (`<input type="date">`) for a date: it isn't an M3 date picker; use modal input, the docked picker, or a text field with the format in its supporting text ([inputs → date and time pickers](../components/inputs.md#date-and-time-pickers)).
 - **Filled and outlined fields mixed on a page**, or outlined fields where filled ones have enough contrast ([forms → fields](forms.md#fields); [text fields → usage](../sources/m3/components_text-fields.md#usage)).
 - **Required fields not identified**, or asterisks never explained ([forms → required fields](forms.md#required-fields); [indicating required text fields](../sources/m3/components_text-fields.md#indicating-required-text-fields)).
 - **Errors in a banner or snackbar** instead of at the field, shown one at a time, shown under the supporting text instead of replacing it, or shown by red alone ([feedback placement → field errors](feedback-placement.md#field-errors); [dialogs → error messages](../sources/m3/components_dialogs.md#error-messages)).

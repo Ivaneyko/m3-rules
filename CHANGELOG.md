@@ -2,6 +2,30 @@
 
 Each version is a git tag (`vX.Y.Z`) on `main`; `npm run sync` copies a tagged version into a project. A minor version adds rules, files or sections; a patch version fixes or completes existing rules.
 
+## 0.4.2 (2026-12-23)
+
+The rules are written in plainer language, so smaller models follow them too. Runs of the eval on three models found the gaps ([#32](https://github.com/Ivaneyko/m3-rules/issues/32)).
+
+### Changed
+
+- **Plain-language pass** over every rule file: a bullet that packed several rules into one sentence is now split into one rule per bullet or sentence, with the rule first and its values after it. No value, token or source link was dropped.
+- `SKILL.md`: when a rule settles a choice, apply it and name the rule, and ask only about what the rules leave open.
+- A browser's own `<input type="date">` isn't an M3 date picker (`components/inputs.md`, `patterns/component-selection.md`, `patterns/anti-patterns.md`). M3 doesn't mention native inputs; the rule says so.
+- `patterns/anti-patterns.md`: an `aria-label` alone doesn't replace a visible label; a button drawn smaller than 48 (an S button is 40 high) is fine when its target is 48 × 48.
+- `components/containment.md`: the side sheet's width disagreement (400 on the page, 256 in the site's token table) is its own bullet.
+- The review case's page uses a plain text field instead of a search field, since a search bar is rightly named by its hint text.
+
+### Eval
+
+The answering model's results; Sonnet 5.5 grades every run.
+
+| Model | v0.4.1 | 0.4.2 |
+| --- | --- | --- |
+| Claude Haiku 5.5 | 76 / 82 lines, 15 / 19 cases | 80 / 82 lines, 17 / 19 cases |
+| Claude Sonnet 5.5 | 82 / 82, 19 / 19 | 81 / 82, 18 / 19 (one case rerun after its grader returned no verdict) |
+
+GPT 6 Luna varied too much between runs (68 to 76 of 82) to measure a change.
+
 ## 0.4.1 (2026-12-23)
 
 The test cases now run automatically, and the rules a first baseline run showed agents missing stand out ([#30](https://github.com/Ivaneyko/m3-rules/issues/30)).
