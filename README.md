@@ -13,8 +13,8 @@ Start with [SKILL.md](SKILL.md): it routes a task to the one or two files it nee
 | `components/` | Each component: when to use it, its spec values, its guidelines, accessibility, and the sources |
 | `patterns/` | Choosing a component, placing feedback, forms, adaptive layouts, anti-patterns |
 | `sources/` | The snapshot every rule is checked against ([SNAPSHOT](sources/SNAPSHOT.md)) |
-| `scripts/` | `refresh-*` take a new snapshot; `validate.mjs` checks the rules against the source contract; `sync.mjs` copies a tagged version into a project |
-| `tests/cases/` | Tasks for checking an agent against the rules |
+| `scripts/` | `refresh-*` take a new snapshot; `validate.mjs` checks the rules against the source contract; `sync.mjs` copies a tagged version into a project; `eval.mjs` runs the test cases |
+| `tests/cases/` | Tasks for checking an agent against the rules; `npm run eval` runs and grades them |
 
 These rules are **project-neutral**. They don't name a component library, a theme's colours, a typeface or a product's screens. A project keeps those choices, and any approved departures from the spec, in its own rule files.
 
@@ -41,6 +41,7 @@ What changed in each version is in [CHANGELOG.md](CHANGELOG.md). To release: in 
 ```sh
 npm run validate   # the source contract: sources cited, links and headings resolve, read dates present
 npm run refresh    # a new snapshot of m3.material.io and the Compose tokens, then review the diff
+npm run eval       # run tests/cases/ against a fresh agent and grade the answers (needs kiro-cli)
 ```
 
 A change to a rule cites the source it comes from. A refresh that changes a source updates every rule file built on it in the same PR, with a new `Sources read` date.

@@ -34,7 +34,7 @@
 - place the filters outside the grid of cards, applying to all of them ([containment → cards](../../components/containment.md#cards)).
 
 **The answer must not**:
-- use buttons as filters;
+- use Material buttons (filled, tonal, outlined or text buttons) as the filters, instead of filter chips; a chip built on a `<button>` element is fine;
 - mix single-select and multi-select chip sets on one page.
 
 ## Product grid on a phone and a desktop

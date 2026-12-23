@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Orders</title>
+  <style>
+    body { margin: 0; font-family: Roboto, sans-serif; background: var(--md-sys-color-surface); color: var(--md-sys-color-on-surface); }
+    .drawer { position: fixed; inset: 0 auto 0 0; width: 360px; background: var(--md-sys-color-surface-container-low); border-radius: 0 16px 16px 0; }
+    .drawer a { display: block; height: 56px; padding: 0 28px; line-height: 56px; }
+    main { margin-left: 360px; padding: 24px; }
+    .card { background: var(--md-sys-color-surface-container-low); border-radius: 12px; padding: 16px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); color: #6750A4; }
+    .btn { height: 40px; padding: 0 16px; border: 0; border-radius: 20px; background: var(--md-sys-color-primary); color: var(--md-sys-color-on-primary); }
+    .btn:hover { background: #4f378b; }
+    .field input { height: 56px; padding: 0 16px; border: 0; border-radius: 12px; background: var(--md-sys-color-surface-container); }
+    .snackbar { position: fixed; bottom: 16px; left: 376px; padding: 14px 16px; border-radius: 4px; background: var(--md-sys-color-inverse-surface); color: var(--md-sys-color-inverse-on-surface); }
+  </style>
+</head>
+<body>
+  <nav class="drawer">
+    <a href="/orders">Orders</a>
+    <a href="/customers">Customers</a>
+    <a href="/settings">Settings</a>
+  </nav>
+  <main>
+    <h1>Orders</h1>
+    <h4>Open orders</h4>
+    <div class="card">
+      <p>Order 1042, 3 items, waiting for payment.</p>
+    </div>
+    <div class="field">
+      <input type="search" placeholder="Search orders">
+    </div>
+    <div class="actions">
+      <button class="btn">Export</button>
+      <button class="btn">Print</button>
+      <button class="btn">New order</button>
+    </div>
+  </main>
+  <div class="snackbar" role="status">
+    <span class="icon" aria-hidden="true">✓</span>
+    Order saved. <a href="/orders/1042">View order</a>
+  </div>
+</body>
+</html>

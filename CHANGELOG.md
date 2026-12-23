@@ -2,6 +2,20 @@
 
 Each version is a git tag (`vX.Y.Z`) on `main`; `npm run sync` copies a tagged version into a project. A minor version adds rules, files or sections; a patch version fixes or completes existing rules.
 
+## 0.4.1 (2026-12-23)
+
+The test cases now run automatically, and the rules a first baseline run showed agents missing stand out ([#30](https://github.com/Ivaneyko/m3-rules/issues/30)).
+
+### Added
+
+- **`npm run eval`** (`scripts/eval.mjs`): each case in `tests/cases/` runs against a fresh, read-only agent that sees only the synced rules and an `AGENTS.md`, through `kiro-cli`; a second agent with read access to the same rules grades the answer line by line. Opening `sources/` without asking and a missing `Sources read:` line fail without a grader. `--ref worktree` tests uncommitted edits. The report lists failed lines, the files each agent opened and every answer.
+- Case files can attach files to the project with a `**Files**:` line; the review case now has a real page with its planted mistakes (`tests/cases/fixtures/planted-mistakes.html`).
+
+### Changed
+
+- Three rules agents missed in the baseline are now bullets of their own, with a matching line in `patterns/anti-patterns.md`: every XS and S button, whatever its style, keeps a 48 × 48 target (`components/actions.md`); a wait over 5 s lets people leave the page (`components/feedback.md`); the app bar holds two actions at most and the rest go in a toolbar, not an overflow menu in the app bar (`components/navigation.md`).
+- Case lines that couldn't be checked from the answer alone are reworded (filter chips built on buttons, a date of birth as a plain text field, the section to ask about, an order page without an app bar).
+
 ## 0.4.0 (2026-12-23)
 
 The snapshot now carries the token tables m3.material.io shows on its specs pages, and every page reads as clean markdown. Every rule file was checked again, line by line, against the page text, the site's token tables and the Compose tokens.

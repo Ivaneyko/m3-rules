@@ -47,7 +47,7 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). A review checklis
 - **Chips for primary choices**, or **assist and suggestion chips** in a new design (they become XS buttons) ([inputs → chips](../components/inputs.md#chips); [chips vs. buttons in expressive](../sources/m3/components_chips.md#chips-vs-buttons-in-expressive)).
 - **Underlined text buttons**, text buttons used as links in body text, or **links that aren't underlined** ([actions → buttons](../components/actions.md#buttons), [typography → colour and contrast](../foundations/typography.md#colour-and-contrast); [buttons → text style](../sources/m3/components_buttons.md#text-style), [typography → color & contrast](../sources/m3/styles_typography.md#color--contrast)).
 - **Icon-only buttons with no accessible name or tooltip**, or a name that repeats the role ("Edit button") ([icons and accessibility → accessibility labels](../foundations/icons-and-accessibility.md#accessibility-labels); [do not include the element name in labels](../sources/m3/foundations_designing.md#do-not-include-the-element-name-in-labels)).
-- **Targets under 48 × 48** (44 for a pointer), or under 8 apart ([icons and accessibility → targets](../foundations/icons-and-accessibility.md#targets); [touch and pointer target sizes](../sources/m3/foundations_designing.md#touch-and-pointer-target-sizes)).
+- **Targets under 48 × 48** (44 for a pointer), or under 8 apart; an XS or S button of any style whose target is only as big as what it shows ([icons and accessibility → targets](../foundations/icons-and-accessibility.md#targets); [touch and pointer target sizes](../sources/m3/foundations_designing.md#touch-and-pointer-target-sizes)).
 
 ## Navigation
 
@@ -55,7 +55,7 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). A review checklis
 - **A hidden collapsed rail**, a horizontal rail, or a FAB below the rail's destinations ([navigation → navigation rail](../components/navigation.md#navigation-rail); [navigation rail → container](../sources/m3/components_navigation-rail.md#container)).
 - **Truncated or shrunk navigation labels**; an outlined icon on the active destination ([navigation → navigation bar](../components/navigation.md#navigation-bar); [navigation bar → visual indicators](../sources/m3/components_navigation-bar.md#visual-indicators)).
 - **Tabs for sequential content**, more than four tabs at once, tabs that scroll behind the app bar ([navigation → tabs](../components/navigation.md#tabs); [tabs → related content](../sources/m3/components_tabs.md#related-content)).
-- **An app bar crowded with actions** or several filled icon buttons; a truncated headline ([navigation → app bars](../components/navigation.md#app-bars); [app bars → usage](../sources/m3/components_app-bars.md#usage)).
+- **An app bar crowded with actions**: more than two, an overflow menu of more actions in it, or several filled icon buttons; a truncated headline ([navigation → app bars](../components/navigation.md#app-bars); [app bars → usage](../sources/m3/components_app-bars.md#usage)).
 
 ## Surfaces and feedback
 
@@ -63,7 +63,7 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). A review checklis
 - **A dialog for low-priority news**, a dialog with three actions, a disabled Cancel, a full-screen dialog on a wide window ([containment → dialogs](../components/containment.md#dialogs); [dialogs → usage](../sources/m3/components_dialogs.md#usage)).
 - **A snackbar with an icon, a link or a filled button**, several snackbars stacked, one over the navigation or the FAB, or an auto-closing snackbar as the web's only notice ([feedback → snackbar](../components/feedback.md#snackbar); [feedback placement → snackbar or dialog](feedback-placement.md#snackbar-or-dialog); [snackbar → accessibility requirements for web](../sources/m3/components_snackbar.md#accessibility-requirements-for-web)).
 - **Critical information in a tooltip** ([feedback → tooltips](../components/feedback.md#tooltips); [tooltips → usage](../sources/m3/components_tooltips.md#usage)).
-- **A spinner over existing content**, one per item in a group, or an indicator for a wait under 200 ms ([feedback placement → waits](feedback-placement.md#waits); [progress indicators → placement](../sources/m3/components_progress-indicators.md#placement)).
+- **A spinner over existing content**, one per item in a group, an indicator for a wait under 200 ms, or a wait over 5 s that holds people on the page when the product could let them leave ([feedback placement → waits](feedback-placement.md#waits); [progress indicators → placement](../sources/m3/components_progress-indicators.md#placement)).
 
 ## Forms
 
