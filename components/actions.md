@@ -43,6 +43,8 @@ Round buttons are fully rounded at every size; a selected round toggle takes the
 - **Across window sizes** buttons may move (end-aligned under the content on compact, start-aligned beside it on large), but **keep the same order** for screen readers and the keyboard ([resizing](../sources/m3/components_buttons.md#resizing), [presentation](../sources/m3/components_buttons.md#presentation)).
 - **Rapid clicks** (next track): on the web a modified motion curve keeps overlapping animations smooth ([rapid clicks](../sources/m3/components_buttons.md#rapid-clicks)).
 
+- **Every XS (32) and S (40) button keeps a 48 × 48 target, whatever its style** (filled, tonal, outlined, elevated or text): the target reaches past the visible container, and targets sit at least 8 apart ([target areas](../sources/m3/components_buttons.md#target-areas), [foundations → targets](../foundations/icons-and-accessibility.md#targets)).
+
 **Accessibility** ([buttons → accessibility](../sources/m3/components_buttons.md#use-cases)): **3:1** against the background, measured on the container (elevated, filled, tonal) or on the label (outlined, text); XS and S keep a **48×48** target; **Tab** reaches it, **Space or Enter** activates it; the accessibility label matches the visible label, with context only when needed ([interaction & style](../sources/m3/components_buttons.md#interaction--style), [keyboard navigation](../sources/m3/components_buttons.md#keyboard-navigation), [labeling elements](../sources/m3/components_buttons.md#labeling-elements), [target areas](../sources/m3/components_buttons.md#target-areas)).
 
 ## Icon buttons

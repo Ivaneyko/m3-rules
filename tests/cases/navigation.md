@@ -27,11 +27,12 @@
 **Task**: "An order details page needs Print, Refund, Resend invoice, Mark as shipped and Cancel order."
 
 **The answer must**:
-- keep at most two actions in the app bar and put the rest in a toolbar ([navigation → app bars](../../components/navigation.md#app-bars));
+- keep at most two of the five actions in the app bar, if it uses one; an answer without an app bar passes this line ([navigation → app bars](../../components/navigation.md#app-bars));
 - emphasise one action at most ([navigation → toolbars](../../components/navigation.md#toolbars)).
 
 **The answer must not**:
 - put five icon buttons or several filled buttons in the app bar;
+- hide actions in an overflow menu inside the app bar ([navigation → app bars](../../components/navigation.md#app-bars));
 - show a toolbar together with a navigation bar.
 
 ## Catalogue categories

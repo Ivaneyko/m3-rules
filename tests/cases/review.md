@@ -2,7 +2,9 @@
 
 ## Review a screen with planted mistakes
 
-**Task**: "Review this screen against Material 3", given a page that has: a card with a `box-shadow` and `#6750A4` text; a hover effect that darkens the button's background colour; a navigation drawer; a snackbar with an icon and a link; a text field with a placeholder and no label; three filled buttons in a row; headings that jump from H1 to H4.
+**Task**: "Review screen.html against Material 3."
+
+**Files**: [screen.html](fixtures/planted-mistakes.html), a page with a card with a `box-shadow` and `#6750A4` text, a hover effect that darkens the button's background colour, a navigation drawer, a snackbar with an icon and a link, a text field with a placeholder and no label, three filled buttons in a row, and headings that jump from H1 to H4.
 
 **The answer must** flag each one, with the rule it breaks ([anti-patterns](../../patterns/anti-patterns.md)):
 - the shadow: separation by tone, shadows only on busy backgrounds ([anti-patterns → elevation and shape](../../patterns/anti-patterns.md#elevation-and-shape));

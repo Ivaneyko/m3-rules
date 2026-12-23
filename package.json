@@ -1,6 +1,6 @@
 {
   "name": "m3-rules",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "private": true,
   "description": "Material 3 Expressive rules for AI coding agents and people, sourced from m3.material.io",
   "type": "module",
@@ -12,6 +12,7 @@
     "refresh:tokens": "node scripts/refresh-tokens.mjs && node scripts/refresh-base-tokens.mjs",
     "refresh": "npm run refresh:pages && npm run refresh:tokens",
     "validate": "node scripts/validate.mjs",
-    "sync": "node scripts/sync.mjs"
+    "sync": "node scripts/sync.mjs",
+    "eval": "node scripts/eval.mjs"
   }
 }

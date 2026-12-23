@@ -10,7 +10,7 @@
 - use filled text fields, one variant for the whole form ([forms → fields](../../patterns/forms.md#fields));
 - show errors at the field, in place of its supporting text, saying how to fix them, all at once on submit ([feedback placement → field errors](../../patterns/feedback-placement.md#field-errors));
 - add an error icon and give the error message the alert role ([same](../../patterns/feedback-placement.md#field-errors));
-- use modal input or the docked date picker for the date of birth, not the modal calendar picker ([inputs → date and time pickers](../../components/inputs.md#date-and-time-pickers));
+- for the date of birth, use a modal date input, a docked date picker or a plain text field with the format in its supporting text, and never the modal calendar picker ([inputs → date and time pickers](../../components/inputs.md#date-and-time-pickers));
 - make the submit button a filled button ([forms → submitting](../../patterns/forms.md#submitting)).
 
 **The answer must not**:
