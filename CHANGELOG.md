@@ -2,6 +2,30 @@
 
 Each version is a git tag (`vX.Y.Z`) on `main`; `npm run sync` copies a tagged version into a project. A minor version adds rules, files or sections; a patch version fixes or completes existing rules.
 
+## 0.4.0 (2026-12-23)
+
+The snapshot now carries the token tables m3.material.io shows on its specs pages, and every page reads as clean markdown. Every rule file was checked again, line by line, against the page text, the site's token tables and the Compose tokens.
+
+### Added
+
+- **Token tables in `sources/m3/`**: `scripts/refresh-m3.cjs` fetches each specs page's "Tokens & specs" module (37 components, 52 tables) and writes it into the page's Specs section: every token, the system token it points to and its value for the web, light theme and default contrast, plus dark, contrast and desktop values where they differ. `SKILL.md` puts them right after the page text in the order of sources, ahead of the Compose tokens and the specs pictures.
+- **A readable page format**: each tab (Overview, Specs, Guidelines, Accessibility) is a heading; tables and lists are markdown; each picture is one line, marked Do, Don't, Caution, Figure, Video or Card; XR guidance comes last; repeated boilerplate is left out. `sources/SNAPSHOT.md` describes the format. `refresh-m3.cjs json <slug>` prints a page's raw JSON.
+- **Every component section links its token tables** on the site, and values the tables give that the rules lacked are added: the keyboard focus indicator (3dp, `secondary`, 2dp outside or 3dp inside), button group heights, chip vertical padding, select menu items, scroll field container and type, date and time picker sizes and type, navigation bar and rail item spacing, the drawer's type, the carousel item outline, the expanding list icon, and the `shadow` role for shadows.
+- Rules the sources had: links are underlined; button groups take their buttons' density and show pressed inner corners per size; the extended FAB never sits over another actionable element; menu, switch, checkbox, docked date picker, expressive time picker, full-screen dialog, floating-toolbar FAB, pane drag handle and progress wave values.
+
+### Changed
+
+- **Expressive text fields** in `components/inputs.md`, from the site's `md.comp.text-fields`: corners **12** (not 16), the outlined field's outline `outline-variant`, the raised label and supporting text **label small**, the error state `error-container` with an `error` outline, the keyboard focus ring `primary`. 0.3.1 had read these from the specs pictures.
+- **Menus**: item labels label large and supporting text body small, the focused menu's corners 16. **Extended FAB**: the small one's label is title medium.
+- **Open notes settled** by the token tables: the small extended FAB's label, the keyboard focus indicator, the tabs indicator corners (3, 3, 0, 0) and heights (48, 64). New Open note: the outer corners of connected text fields.
+- `tests/cases/`: the two cases about disagreeing sources use current ones (side sheet width, connected text field corners).
+- Sources that disagree are now named: button group XS inner corners, scroll field widths, modal date picker height, side sheet width and divider, the switch's selected icon, tabs indicator corners, navigation rail and drawer colours, toolbar elevation, divider insets.
+- Corrected: disabled opacities and colours in `foundations/states.md`, list trailing text (label small) and expressive icons (20), the carousel's accessible name, split button corners on hover and focus, colour contrast levels; the navigation bar's elevation note settled.
+
+### Removed
+
+- The default surface-mapping table in `foundations/color.md`, which wasn't in the source text and contradicted the component tokens.
+
 ## 0.3.1 (2026-12-20)
 
 Three of 0.3.0's Open notes settled from the specs pictures of the same content version ([#26](https://github.com/Ivaneyko/m3-rules/issues/26)).

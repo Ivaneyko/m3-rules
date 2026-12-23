@@ -1,6 +1,6 @@
 # Motion
 
-Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)).
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)).
 
 ## Two systems
 
@@ -13,7 +13,8 @@ Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)).
 - Tokens come in two kinds and three speeds ([spring tokens](../sources/m3/styles_motion_overview.md#spring-tokens)):
   - **Spatial**: anything that moves on screen (position, rotation, size, rounded corners); overshoots and bounces into place ([style](../sources/m3/styles_motion_overview.md#style)).
   - **Effects**: colour and opacity, with no overshoot ([same](../sources/m3/styles_motion_overview.md#style)).
-  - **Default** for animations that cover part of the screen (a bottom sheet, the expanded rail); **fast** for small components (switches, buttons); **slow** for full-screen animations ([speed](../sources/m3/styles_motion_overview.md#speed)).
+  - **Default**, the speed for most motion, for animations that cover part of the screen (a bottom sheet, the expanded rail); **fast** for small components (switches, buttons); **slow** for full-screen animations. Each token's values differ by device (watch, phone, tablet) while keeping their order ([speed](../sources/m3/styles_motion_overview.md#speed)).
+  - Material's own component motion uses **expressive fast spatial** and **expressive fast effects** ([how it works: springs](../sources/m3/styles_motion_overview.md#how-it-works-springs)).
 - The scheme is chosen at the product level, not in the token: `md.sys.motion.spring.fast.spatial` in the expressive scheme ([spring tokens](../sources/m3/styles_motion_overview.md#spring-tokens)).
 
 ### On the web: springs as curves
@@ -82,7 +83,7 @@ The spring values themselves (damping, stiffness) are in [ExpressiveMotionTokens
 - **Lateral**: never for hierarchical screens, and don't fade the content while it slides ([choosing → lateral](../sources/m3/styles_motion_transitions.md#lateral-1)).
 - **Top level**: never lateral, since that implies swiping between destinations, which clashes with carousels and swipeable list items ([choosing → top level](../sources/m3/styles_motion_transitions.md#top-level-1)).
 - **Enter and exit**: never for navigating hierarchical screens ([choosing → enter and exit](../sources/m3/styles_motion_transitions.md#enter-and-exit-1)).
-- A component enters **away from its nearest edge**: a menu at the top expands downwards, a snackbar at the bottom upwards. Avoid scale and z-axis motion, which imply an elevation change ([enter and exit → within screen bounds](../sources/m3/styles_motion_transitions.md#within-screen-bounds)).
+- A component enters **away from its nearest edge**: a menu at the top expands downwards, a snackbar at the bottom upwards. On **Android** components expand and collapse along x or y, avoiding scale and z-axis motion, which imply an elevation change; on **iOS** they scale uniformly as they enter and fade out to exit. The page names no web behaviour ([enter and exit → within screen bounds](../sources/m3/styles_motion_transitions.md#within-screen-bounds)).
 - Where things enter sets the app's spatial model: notifications from the top, a navigation drawer from the left, bottom sheets and the keyboard from the bottom ([beyond screen bounds](../sources/m3/styles_motion_transitions.md#beyond-screen-bounds)).
 - App bars and the navigation bar may slide off on scroll to give space ([same](../sources/m3/styles_motion_transitions.md#beyond-screen-bounds)).
 

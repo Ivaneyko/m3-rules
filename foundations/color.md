@@ -1,12 +1,12 @@
 # Color
 
-Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)).
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)).
 
 ## Roles, not colours
 
 - UI uses **colour roles**, never a colour value. Roles are mapped to the components and are the same whether the scheme is the baseline, a brand scheme or dynamic colour; a custom component is mapped to the same roles ([color roles](../sources/m3/styles_color_roles.md#what-are-color-roles)).
 - Roles are implemented as **tokens** ([same](../sources/m3/styles_color_roles.md#what-are-color-roles)).
-- Each role comes in light and dark and in three contrast levels: **standard** (the default), **medium** (at least 3:1) and **high** (7:1). A component that uses the roles supports all of them; one with fixed colours supports none ([color system → contrast](../sources/m3/styles_color_system.md#color-roles-support-three-levels-of-contrast)).
+- Each role comes in light and dark and in three contrast levels: **standard** (the default), **medium** and **high**, chosen by the user. A component that uses the roles supports all of them; one with fixed colours supports none ([color system → contrast](../sources/m3/styles_color_system.md#color-roles-support-three-levels-of-contrast)). The paired tones give 3:1; tones set farther apart give 7:1, which is what user-controlled contrast uses; the page gives no ratio per level ([pairing accessible tones](../sources/m3/styles_color_system.md#pairing-accessible-tones)).
 
 ## Naming
 
@@ -45,16 +45,7 @@ Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)).
 - The most common combination is **`surface` for the background and `surface-container` for a navigation area** ([color roles → surface](../sources/m3/styles_color_roles.md#surface)).
 - Text and icons on any surface use `on-surface` and `on-surface-variant` ([same](../sources/m3/styles_color_roles.md#surface)).
 - **A layout region keeps its roles at every breakpoint**: the body is `surface` and the navigation `surface-container` on a phone and on a tablet alike. Larger windows may add other surface container roles, applied consistently ([same](../sources/m3/styles_color_roles.md#surface)).
-- Neutral components are mapped to surface containers by default; the roles can be remapped ([same](../sources/m3/styles_color_roles.md#surface)). The defaults shown:
-
-  | Role | Components |
-  | --- | --- |
-  | `surface-container-low` | Elevated button, elevated card |
-  | `surface-container` | Top and bottom bars |
-  | `surface-container-high` | FAB, basic dialog |
-  | `surface-container-highest` | A baseline text field's container (expressive filled fields use `surface-container`, [inputs → text fields](../components/inputs.md#text-fields)), a switch's track when off |
-
-  ([color roles → surface, the default mappings figure](../sources/m3/styles_color_roles.md#surface)). Each component's own role is in its component file.
+- Neutral components, such as navigation bars, menus and dialogs, are mapped to surface container roles by default; the roles can be remapped ([same](../sources/m3/styles_color_roles.md#surface)). Each component's own role is in its component file.
 
 ## Outlines
 
@@ -76,4 +67,5 @@ Most products don't need these; if you're not sure, don't use them ([color roles
 - **Static** comes as the **baseline** scheme (the default, accessible pairings, light and dark) or a hand-picked **brand** scheme, which the team creates and maintains ([static color](../sources/m3/styles_color_static.md)). **Dynamic** takes its source from the user's **wallpaper** (personalised; Android) or from **content** (an album or book cover), best for contained elements next to that image; both can be combined ([dynamic color](../sources/m3/styles_color_dynamic.md), [content-based color](../sources/m3/styles_color_dynamic.md#content-based-color)). Design with roles, never hex values, since dynamic colours differ per device ([design with user-generated color](../sources/m3/styles_color_dynamic.md#design-with-user-generated-color)).
 - A **brand baseline scheme** is generated from input colours for primary, secondary, tertiary, neutral and neutral variant (Material Theme Builder). Primary and tertiary are the most prominent; secondary, neutral variant and neutral share primary's hue at less chroma ([advanced → define your own baseline scheme](../sources/m3/styles_color_advanced.md#define-your-own-baseline-scheme)).
 - An **extra static colour** (formerly "custom colour", such as a green Success) is generated from a reference colour into four roles, main, on-main, container and on-container, used like the accent roles. Error already exists, so don't define your own red. In a dynamic scheme it may be harmonised towards primary, or stay exact when it represents something literal (brand, transit line colours) ([advanced → define static colors](../sources/m3/styles_color_advanced.md#define-static-colors)).
+- **At most two schemes from different source types on one screen** (a baseline or wallpaper scheme plus one piece of content, such as album art), and **content-based colour never replaces a semantic colour** (a red error, a green positive action) ([advanced → apply dynamic color, best practices](../sources/m3/styles_color_advanced.md#best-practices)).
 - A **custom colour role** is a last resort, defined like Material's: a palette and reference tone for light and dark, its pairings, and contrast that meets Material's minimums ([advanced → define custom color roles](../sources/m3/styles_color_advanced.md#define-custom-color-roles)).

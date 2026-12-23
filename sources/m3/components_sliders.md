@@ -2,26 +2,18 @@
 
 slug: sliders  |  updated: 2026-07-17T07:12:59.594Z
 
-<!-- section: Overview -->
+## Overview
 
--
-Three variants: Standard, centered, range
+- Three variants: Standard, centered, range
+- Has five sizes, vertical and horizontal orientation, and an optional inset icon
+- Sliders should present the full range of available values
+- The slider value should take effect immediately
 
--
-Has five sizes, vertical and horizontal orientation, and an optional inset icon
+> **Video:** Sliders change values along a range *(Picture: A vertical slider changes the brightness of bedroom lights.)*
 
--
-Sliders should present the full range of available values
+### Availability & resources
 
--
-The slider value should take effect immediately
-
-_footer: Sliders change values along a range_
-_altText: A vertical slider changes the brightness of bedroom lights._
-
-## Availability & resources
-
-## M3 Expressive update
+### M3 Expressive update
 
 **May 2025**
 
@@ -29,293 +21,274 @@ The slider includes expressive configurations for orientation, shape sizes, and 
 
 Updated on Android Views (MDC-Android) and Jetpack Compose.
 
-Variants and naming: 
+Variants and naming:
 
--
-Changed **continuous** slider to **standard** slider
+- Changed **continuous** slider to **standard** slider
+- The **discrete** slider is now the **stops** configuration
 
--
-The **discrete** slider is now the **stops** configuration
+New configurations:
 
-New configurations: 
+- Orientation: Horizontal, vertical
+- Optional inset icon (standard slider only)
+- Sizes: XS (existing default), S, M, L, XL
 
--
-Orientation: Horizontal, vertical
+> **Figure:** Standard slider; Centered slider; Range slider *(Picture: 3 M3 Expressive sliders.)*
 
--
-Optional inset icon (standard slider only)
+### Previous updates
 
--
-Sizes: XS (existing default), S, M, L, XL
-
-_footer: - Standard slider - Centered slider - Range slider_
-_altText: 3 M3 Expressive sliders._
-
-## Previous updates
-
-### Visual refresh to improve non-text contrast
+#### Visual refresh to improve non-text contrast
 
 **Dec 2023:** Updated on Android Views (MDC-Android) and Jetpack Compose.
 
--
-**Configuration:** Added centered configuration and range selection
+- **Configuration:** Added centered configuration and range selection
+- **Shape:** New shape for slider tracks and handles. Slider elements change shape when selected.
+- **Motion:** Slider handle adjusts width upon selection. Slider tracks adjust in shape when sliding to the edge.
+- **Color:** Refreshed color mappings
 
--
-**Shape:**New shape for slider tracks and handles. Slider elements change shape when selected.
+> **Figure:** M3 visual refresh: Sliders have a stop indicator, larger label text, and a vertical handle that narrows when pressed. Centered sliders start from the middle instead of the leading edge. *(Picture: M3 visually-refreshed slider.)*
 
--
-**Motion:** Slider handle adjusts width upon selection. Slider tracks adjust in shape when sliding to the edge.
-
--
-**Color:**Refreshed color mappings
-
-_footer: M3 visual refresh: Sliders have a stop indicator, larger label text, and a vertical handle that narrows when pressed. Centered sliders start from the middle instead of the leading edge._
-_altText: M3 visually-refreshed slider._
-
-## Differences from M2
+### Differences from M2
 
 - **Color**: New color mappings and compatibility with dynamic color
 
-_footer: M2: Sliders have a circular handle and a small label when pressed_
-_altText: M2 slider._
+> **Figure:** M2: Sliders have a circular handle and a small label when pressed *(Picture: M2 slider.)*
 
-_footer: M3: Sliders have new color mappings and support dynamic color_
-_altText: Original M3 slider._
+> **Figure:** M3: Sliders have new color mappings and support dynamic color *(Picture: Original M3 slider.)*
 
-<!-- section: Specs -->
+## Specs
 
-## Variants
+### Variants
 
-_footer: - Standard  - Centered  - Range_
-_altText: 3 variants of sliders._
+> **Figure:** Standard; Centered; Range *(Picture: 3 variants of sliders.)*
 
-Variant
- |
-M3
- |
-M3 Expressive
- |
+| Variant | M3 | M3 Expressive |
+| --- | --- | --- |
+| Standard | Available as “continuous” slider | Available |
+| Centered | Available (web only) | Available |
+| Range | Available | Available |
+| Discrete | Available | Available as “stops” configuration |
 
-Standard
- |
-Available as “continuous” slider
- |
-Available
- |
+### Configurations
 
-Centered
- |
-Available (web only)
- |
-Available
- |
+> **Figure:** Orientation: Horizontal, vertical; Size: XS, S, M, L, XL *(Picture: Orientation and size configurations of sliders.)*
 
-Range
- |
-Available
- |
-Available
- |
+> **Figure:** Inset icon; Stops; Value indicator *(Picture: Optional anatomy configurations of sliders.)*
 
-Discrete
- |
-Available
- |
-Available as “stops” configuration
- |
-
-## Configurations
-
-_footer: - Orientation: Horizontal, vertical - Size: XS, S, M, L, XL_
-_altText: Orientation and size configurations of sliders._
-
-_footer: - Inset icon - Stops - Value indicator_
-_altText: Optional anatomy configurations of sliders._
-
-Category
- |
-Configuration
- |
-M3
- |
-M3 Expressive
- |
-
-Inset icon
- |
-No (default)
- |
-Available
- |
-Available
- |
-
-Yes
- |
---
- |
-Available
- |
-
-Orientation
- |
-Horizontal (default)
- |
-Available
- |
-Available
- |
-
-Vertical
- |
---
- |
-Available
- |
-
-Size
- |
-XS (default)
- |
-Available
- |
-Available
- |
-
-S, M, L, XL
- |
---
- |
-Available on Android Views (MDC-Android).
-Available as tokens on other platforms.*
-
- |
-
-Stop indicators
- |
-No (default), Yes
- |
-Available as “discrete” slider
- |
-Available
- |
-
-Value Indicator
- |
-No (default), Yes
- |
-Available
- |
-Available
- |
+| Category | Configuration | M3 | M3 Expressive |
+| --- | --- | --- | --- |
+| Inset icon | No (default) | Available | Available |
+| Inset icon | Yes | -- | Available |
+| Orientation | Horizontal (default) | Available | Available |
+| Orientation | Vertical | -- | Available |
+| Size | XS (default) | Available | Available |
+| Size | S, M, L, XL | -- | Available on Android Views (MDC-Android). Available as tokens on other platforms.* |
+| Stop indicators | No (default), Yes | Available as “discrete” slider | Available |
+| Value Indicator | No (default), Yes | Available | Available |
 
 *Configurations only available using tokens don’t have implemented presets in code. To change the size, swap the default size tokens md.comp.slider.**xsmall**.[...] with those of the desired size.
 
-## Tokens & specs
+### Tokens & specs
 
 Slider tokens are organized into a common token set, and token sets for each size. Switch token sets from the table’s menu. [Learn more about design tokens](/m3/pages/design-tokens/overview)
 
-## Anatomy
+#### Tokens: Slider (`md.comp.slider`)
 
-_footer: - Value indicator (optional) - Stop indicators (optional) - Active track - Handle - Inactive track - Inset icon (optional)_
-_altText: 6 elements of a slider._
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+| Enabled / Stop indicator | `stop-indicator.size` | 4dp |
+| Enabled / Stop indicator | `stop-indicator.shape` | `md.sys.shape.corner.full` = full |
+| Enabled / Stop indicator | `stop-indicator.trailing-space` | `md.sys.measurement.space50` = 4dp |
+| Enabled / Stop indicator | `stop-indicator.color` | `md.sys.color.on-secondary-container` |
+| Enabled / Stop indicator | `stop-indicator.color-selected` | `md.sys.color.on-primary` |
+| Enabled / Container | `active.stop-indicator.container.color` | `md.sys.color.on-primary` |
+| Enabled / Container | `active.stop-indicator.container.opacity` | 1 |
+| Enabled / Container | `inactive.stop-indicator.container.color` | `md.sys.color.on-secondary-container` |
+| Enabled / Container | `inactive.stop-indicator.container.opacity` | 1 |
+| Enabled / Track | `active.track.height` | 16dp |
+| Enabled / Track | `inactive.track.height` | 16dp |
+| Enabled / Track | `active.track.shape` | `md.sys.shape.corner.full` = full |
+| Enabled / Track | `active.track.outer-corner.corner-size` | `md.sys.shape.corner.full` = full |
+| Enabled / Track | `active.track.inner-corner.corner-size` | corners 0dp 2dp 2dp 0dp (top-left, top-right, bottom-right, bottom-left) |
+| Enabled / Track | `inactive.track.shape` | `md.sys.shape.corner.full` = full |
+| Enabled / Track | `active.track.color` | `md.sys.color.primary` |
+| Enabled / Track | `inactive.track.color` | `md.sys.color.secondary-container` |
+| Enabled / Handle | `handle.height` | 44dp |
+| Enabled / Handle | `handle.width` | 4dp |
+| Enabled / Handle | `handle.shape` | `md.sys.shape.corner.full` = full |
+| Enabled / Handle | `handle.color` | `md.sys.color.primary` |
+| Enabled / Handle | `active.handle.color` | `md.sys.color.primary` |
+| Enabled / Handle | `active.handle.height` | 44dp |
+| Enabled / Handle | `active.handle.width` | 4dp |
+| Enabled / Handle | `active.handle.shape` | `md.sys.shape.corner.full` = full |
+| Enabled / Handle | `active.handle.leading-space` | `md.sys.measurement.space75` = 6dp |
+| Enabled / Handle | `active.handle.trailing-space` | `md.sys.measurement.space75` = 6dp |
+| Enabled / Handle | `active.handle.padding` | `md.sys.measurement.space75` = 6dp |
+| Disabled / Stop indicator | `disabled.active.stop-indicator.container.color` | `md.sys.color.inverse-on-surface` |
+| Disabled / Stop indicator | `disabled.inactive.stop-indicator.container.color` | `md.sys.color.on-surface` |
+| Disabled / Track | `disabled.active.track.color` | `md.sys.color.on-surface` |
+| Disabled / Track | `disabled.active.track.opacity` | 0.38 |
+| Disabled / Track | `disabled.inactive.track.color` | `md.sys.color.on-surface` |
+| Disabled / Track | `disabled.inactive.track.opacity` | 0.12 |
+| Disabled / Handle | `disabled.handle.color` | `md.sys.color.on-surface` |
+| Disabled / Handle | `disabled.handle.opacity` | 0.38 |
+| Disabled / Handle | `disabled.handle.width` | 4dp |
+| Hovered / Handle | `hover.handle.width` | 4dp |
+| Focused / Track | `focus.active.track.color` | `md.sys.color.primary` |
+| Focused / Track | `focus.inactive.track.color` | `md.sys.color.secondary-container` |
+| Focused / Handle | `focus.handle.width` | 2dp |
+| Pressed (ripple) / Handle | `pressed.handle.color` | `md.sys.color.primary` |
+| Pressed (ripple) / Handle | `pressed.handle.width` | 2dp |
+| Pressed (ripple) / Track | `pressed.active.track.color` | `md.sys.color.primary` |
+| Pressed (ripple) / Track | `pressed.inactive.track.color` | `md.sys.color.secondary-container` |
+| Pressed (ripple) / Value indicator | `value-indicator.container.color` | `md.sys.color.inverse-surface` |
+| Pressed (ripple) / Value indicator | `value-indicator.label.label-text.font` | `md.sys.typescale.label-large.font` |
+| Pressed (ripple) / Value indicator | `value-indicator.label.label-text.color` | `md.sys.color.inverse-on-surface` |
+| Pressed (ripple) / Value indicator | `value-indicator.label.label-text.line-height` | `md.sys.typescale.label-large.line-height` = 20pt |
+| Pressed (ripple) / Value indicator | `value-indicator.label.label-text.size` | `md.sys.typescale.label-large.size` = 14pt |
+| Pressed (ripple) / Value indicator | `value-indicator.label.label-text.tracking` | `md.sys.typescale.body-large.tracking` = 0.5pt |
+| Pressed (ripple) / Value indicator | `value-indicator.label.label-text.weight` | `md.sys.typescale.body-large.weight` = 400 |
+| Pressed (ripple) / Value indicator | `value-indicator.active.bottom-space` | `md.sys.measurement.space150` = 12dp |
 
-## Color
+*43 deprecated tokens left out.*
 
-_footer: Slider color roles used for light and dark schemes:  - Inverse surface - Inverse on surface - Primary - On primary - Primary - Secondary container - On secondary container - On secondary container - On primary_
-_altText: 9 color roles of a slider._
+#### Tokens: Slider - Size - Xsmall (`md.comp.slider.xsmall`)
 
-## States
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+| Active track | `active.track.height` | 16dp |
+| Active track | `active.track.shape.leading` | 8dp |
+| Inactive track | `inactive.track.height` | 16dp |
+| Inactive track | `inactive.track.shape.trailing` | 8dp |
+| Handle | `active.handle.height` | 44dp |
 
-_footer: - Enabled - Disabled - Hovered - Focused - Pressed_
-_altText: 5 states of sliders in light and dark schemes._
+#### Tokens: Slider - Size - Small (`md.comp.slider.small`)
 
-## Measurements
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+| Active track | `active.track.height` | 24dp |
+| Active track | `active.track.shape.leading` | 8dp |
+| Inactive track | `inactive.track.height` | 24dp |
+| Inactive track | `inactive.track.shape.trailing` | 8dp |
+| Handle | `active.handle.height` | 44dp |
 
-_footer: Padding and size measurements for common sliders_
-_altText: Common slider padding and size measurements._
+#### Tokens: Slider - Size - Medium (`md.comp.slider.medium`)
 
-_footer: Padding and size measurements for XS, S, M, L, and XL sliders_
-_altText: Slider padding and size measurements at each size configuration, XS to XL._
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+| Active track | `active.track.height` | 40dp |
+| Active track | `active.track.shape.leading` | 12dp |
+| Inactive track | `inactive.track.height` | 40dp |
+| Inactive track | `inactive.track.shape.trailing` | 12dp |
+| Handle | `active.handle.height` | 52dp |
+| Icon | `icon.padding` | 6dp |
+| Icon | `icon.size` | 24dp |
 
-Attribute | XS | S | M
- | L | XL |
-Track height | 16dp | 24dp | 40dp | 56dp | 96dp |
-Label container height
- | 44dp |
-Label container width | 48dp |
-Handle height
- | 44dp | 44dp | 52dp | 68dp | 108dp |
-Handle width
- | 4dp |
-Track shape | 8dp | 8dp | 12dp | 16dp | 28dp |
-Inset icon size | -- | -- | 24dp | 24dp | 32dp |
+#### Tokens: Slider - Size - Large (`md.comp.slider.large`)
 
-<!-- section: Guidelines -->
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+| Active track | `active.track.height` | 56dp |
+| Active track | `active.track.shape.leading` | 16dp |
+| Inactive track | `inactive.track.height` | 56dp |
+| Inactive track | `inactive.track.shape.trailing` | 16dp |
+| Handle | `active.handle.height` | 68dp |
+| Icon | `icon.padding` | 6dp |
+| Icon | `icon.size` | 24dp |
 
-_footer: Sliders can adjust values in real time, such as image attributes_
-_altText: Photo editor with sliders labeled pop, sharpen, and denoise being adjusted._
+#### Tokens: Slider - Size - Xlarge (`md.comp.slider.xlarge`)
 
-## Usage
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+| Active track | `active.track.height` | 96dp |
+| Active track | `active.track.shape.leading` | 28dp |
+| Inactive track | `inactive.track.height` | 96dp |
+| Inactive track | `inactive.track.shape.trailing` | 28dp |
+| Handle | `active.handle.height` | 108dp |
+| Icon | `icon.padding` | 8dp |
+| Icon | `icon.size` | 32dp |
+
+### Anatomy
+
+> **Figure:** Value indicator (optional); Stop indicators (optional); Active track; Handle; Inactive track; Inset icon (optional) *(Picture: 6 elements of a slider.)*
+
+### Color
+
+> **Figure:** Slider color roles used for light and dark schemes: Inverse surface; Inverse on surface; Primary; On primary; Primary; Secondary container; On secondary container; On secondary container; On primary *(Picture: 9 color roles of a slider.)*
+
+### States
+
+> **Figure:** Enabled; Disabled; Hovered; Focused; Pressed *(Picture: 5 states of sliders in light and dark schemes.)*
+
+### Measurements
+
+> **Figure:** Padding and size measurements for common sliders *(Picture: Common slider padding and size measurements.)*
+
+> **Figure:** Padding and size measurements for XS, S, M, L, and XL sliders *(Picture: Slider padding and size measurements at each size configuration, XS to XL.)*
+
+| Attribute | XS | S | M | L | XL |
+| --- | --- | --- | --- | --- | --- |
+| Track height | 16dp | 24dp | 40dp | 56dp | 96dp |
+| Label container height | 44dp |  |  |  |  |
+| Label container width | 48dp |  |  |  |  |
+| Handle height | 44dp | 44dp | 52dp | 68dp | 108dp |
+| Handle width | 4dp |  |  |  |  |
+| Track shape | 8dp | 8dp | 12dp | 16dp | 28dp |
+| Inset icon size | -- | -- | 24dp | 24dp | 32dp |
+
+## Guidelines
+
+> **Video:** Sliders can adjust values in real time, such as image attributes *(Picture: Photo editor with sliders labeled pop, sharpen, and denoise being adjusted.)*
+
+### Usage
 
 Sliders are used to select values along a track. They’re ideal for adjusting settings such as volume and brightness, or changing the intensity of image filters.
 
 Sliders can use icons or labels to represent a numeric or relative scale.
 
-_footer: Use sliders to pick a value from a range, like volume loudness_
-_altText: Sound settings screen with continuous sliders labeled call volume and alarm volume._
+> **Figure:** Use sliders to pick a value from a range, like volume loudness *(Picture: Sound settings screen with continuous sliders labeled call volume and alarm volume.)*
 
 Changes made with sliders must take effect immediately, so people can understand the effects of their selection as they're moving the slider.
 
-_footer: Selection changes are immediate_
-_altText: The brightness slider changes the screen’s brightness in real time._
+> **Video:** Selection changes are immediate *(Picture: The brightness slider changes the screen’s brightness in real time.)*
 
 There are three different variants of sliders: **standard**, **centered**, and **range:**
 
 Standard sliders select one value from a range of values. Use this when the slider should start from zero or the beginning of a sequence.
 
-_footer: Horizontal standard slider_
-_altText: Horizontal standard slider with an end stop indicator._
+> **Figure:** Horizontal standard slider *(Picture: Horizontal standard slider with an end stop indicator.)*
 
-_footer: Vertical standard slider_
-_altText: Vertical standard slider  with an end stop indicator._
+> **Figure:** Vertical standard slider *(Picture: Vertical standard slider with an end stop indicator.)*
 
 Centered sliders select a value from a positive and negative value range. Use this when zero, or the default value, is in the middle of the range.
 
-_footer: Horizontal centered slider_
-_altText: Horizontal centered slider with a negative value and visible stop indicators at each end._
+> **Figure:** Horizontal centered slider *(Picture: Horizontal centered slider with a negative value and visible stop indicators at each end.)*
 
-_footer: Vertical centered slider_
-_altText: Vertical centered slider with a negative value and visible stop indicators at each end._
+> **Figure:** Vertical centered slider *(Picture: Vertical centered slider with a negative value and visible stop indicators at each end.)*
 
 Range sliders select two values on one slider to create a range. Use this when defining a minimum and maximum value.
 
 Avoid using range sliders vertically, as this can add too much cognitive load. People are used to most sliders being horizontal.
 
-_footer: Horizontal range slider_
-_altText: Horizontal range selection slider with 2 values selected, and a stop indicator at each end._
+> **Do:** Horizontal range slider *(Picture: Horizontal range selection slider with 2 values selected, and a stop indicator at each end.)*
 
-_footer: Because of the additional cognitive load of a range slider, avoid using it in vertical orientation._
-_altText: Vertical range slider with 2 values selected, and a stop indicator at each end._
+> **Don't:** Because of the additional cognitive load of a range slider, avoid using it in vertical orientation. *(Picture: Vertical range slider with 2 values selected, and a stop indicator at each end.)*
 
-## Anatomy
+### Anatomy
 
-_footer: - Value indicator (optional) - Stop indicators (optional) - Active track - Handle - Inactive track - Inset icon (optional)_
-_altText: 6 elements of a slider._
+> **Figure:** Value indicator (optional); Stop indicators (optional); Active track; Handle; Inactive track; Inset icon (optional) *(Picture: 6 elements of a slider.)*
 
-### Track
+#### Track
 
 The track shows the full range of values that can be selected on the slider. It has two sections: active and inactive.
 
-- The **active**section of the track is from the minimum value to the handle. For range sliders, the active track is between the two handles.
+- The **active** section of the track is from the minimum value to the handle. For range sliders, the active track is between the two handles.
 - The **inactive** section of the track is from the handle to the maximum value, or outside the two handles of a range slider.
 
 For left-to-right (LTR) languages, the values increase from left to right. For right-to-left (RTL) languages, this is reversed.
 
-_footer: The track on a slider shows the available range_
-_altText: Sliders for font size and display size with stop indicators along the track._
+> **Figure:** The track on a slider shows the available range *(Picture: Sliders for font size and display size with stop indicators along the track.)*
 
-### Handle
+#### Handle
 
 The handle can be moved along the track to choose a value.
 
@@ -323,62 +296,53 @@ When sliders have two handles, the handles choose the minimum and maximum values
 
 The handle changes shape to indicate when it’s pressed.
 
-_footer: A handle changes shape when it's being pressed or dragged_
-_altText: The handle is a vertical line on the current value of the slider. It shrinks in width when selected._
+> **Figure:** A handle changes shape when it's being pressed or dragged *(Picture: The handle is a vertical line on the current value of the slider. It shrinks in width when selected.)*
 
-_footer: Two handles are used for sliders with range selection_
-_altText: 2 unselected handles on a slider with range selection._
+> **Figure:** Two handles are used for sliders with range selection *(Picture: 2 unselected handles on a slider with range selection.)*
 
-## Configurations
+### Configurations
 
-### Value
+#### Value
 
-The value displays the specific value that corresponds with the handle’s placement. 
+The value displays the specific value that corresponds with the handle’s placement.
 
 A value appears when interacting with the corresponding handle. For range sliders, only one value should be shown at a time.
 
 If the value is shown elsewhere, the indicator is not required.
 
-_footer: A value can appear while the handle is being pressed or dragged_
-_altText: A value of 50 is above a slider handle in the middle of the track._
+> **Figure:** A value can appear while the handle is being pressed or dragged *(Picture: A value of 50 is above a slider handle in the middle of the track.)*
 
-_footer: For range sliders, the value only appears on one handle at a time_
-_altText: A value of 75 is above the pressed range slider handle. The unselected slider doesn’t show the value._
+> **Figure:** For range sliders, the value only appears on one handle at a time *(Picture: A value of 75 is above the pressed range slider handle. The unselected slider doesn’t show the value.)*
 
 Instead of showing the built-in value label, a separate text input field can be added outside of the slider. If this is added, the slider and value in this text field should automatically update to match each other.
 
 Make sure people can tab to the text field directly after the slider.
 
-_footer: Use **Tab** to navigate to values that are shown outside the slider, like a text input field_
-_altText: Navigating to an adjacent text label, changing the value to 100 using arrow keys. The slider auto-updates based on input value._
+> **Video:** Use **Tab** to navigate to values that are shown outside the slider, like a text input field *(Picture: Navigating to an adjacent text label, changing the value to 100 using arrow keys. The slider auto-updates based on input value.)*
 
-### Stop indicators
+#### Stop indicators
 
-Stop indicators show which predetermined values can be chosen on the slider. The slider handle snaps to the closest stop. 
+Stop indicators show which predetermined values can be chosen on the slider. The slider handle snaps to the closest stop.
 
 Avoid having too many stop indicators on a slider, because it can become visually crowded and difficult to adjust the value.
 
 All sliders have stops at the end of the inactive track to ensure at least a 3:1 contrast with the background. If the inactive track has this level of contrast already, the end stops can be removed.
 
-_footer: Stop indicators show each available value on a slider_
-_altText: Stop indicators are equally spaced out on a slider._
+> **Figure:** Stop indicators show each available value on a slider *(Picture: Stop indicators are equally spaced out on a slider.)*
 
 Icons or text can be added outside the slider to indicate the range of values and make the slider more accessible. This can be used instead of a stop indicator.
 
-_footer: Plus and minus icons, or text, can be added to the left and right of the slider_
-_altText: Plus and minus icons on each end of the slider._
+> **Figure:** Plus and minus icons, or text, can be added to the left and right of the slider *(Picture: Plus and minus icons on each end of the slider.)*
 
-### Orientation
+#### Orientation
 
 Sliders can be oriented either horizontally or vertically, depending on what is best for your use case.
 
-_footer: Standard slider in horizontal orientation_
-_altText: Horizontal slider._
+> **Figure:** Standard slider in horizontal orientation *(Picture: Horizontal slider.)*
 
-_footer: Standard slider in vertical orientation_
-_altText: Vertical slider. Zero is at the bottom._
+> **Figure:** Standard slider in vertical orientation *(Picture: Vertical slider. Zero is at the bottom.)*
 
-### Inset icon
+#### Inset icon
 
 Standard sliders that are M, L, or XL can include an icon within the track. This icon should illustrate what the slider controls. Avoid adding inset icons to XS or S sliders.
 
@@ -386,75 +350,63 @@ When there’s not enough space for the icon on the active track, like at a low 
 
 Consider swapping which icon is displayed at zero, like a volume icon becoming a mute icon.
 
-_footer: Inset icons change placement based on the handle_
-_altText: Inset icon on the active track when the handle is at 50%, and on the inactive track when the handle is at 0._
+> **Do:** Inset icons change placement based on the handle *(Picture: Inset icon on the active track when the handle is at 50%, and on the inactive track when the handle is at 0.)*
 
-_footer: Don’t use an inset icon with sliders that have track thicknesses under 40dp_
-_altText: An inset icon on an XS slider. The icon bounds are cut off by the slider container._
+> **Don't:** Don’t use an inset icon with sliders that have track thicknesses under 40dp *(Picture: An inset icon on an XS slider. The icon bounds are cut off by the slider container.)*
 
 Don’t use inset icons on centered or range sliders. It makes it unclear where the start of the slider is.
 
-_footer: Don’t use an inset icon on a centered slider_
-_altText: Centered slider with an inset icon on one end, and a stop indicator on the other._
+> **Don't:** Don’t use an inset icon on a centered slider *(Picture: Centered slider with an inset icon on one end, and a stop indicator on the other.)*
 
-_footer: Don’t use an inset icon on a range slider_
-_altText: Range slider with an inset icon on one end, and a stop indicator on the other._
+> **Don't:** Don’t use an inset icon on a range slider *(Picture: Range slider with an inset icon on one end, and a stop indicator on the other.)*
 
-### Size
+#### Size
 
 Sliders come in different sizes: XS, S, M, L, and XL. Use larger sizes to increase the targets and provide a larger visual emphasis.
 
 The active and inactive tracks should always be the same size.
 
-_footer: - XS: 16dp - S: 24dp - M: 40dp - L: 56dp - XL: 96dp_
-_altText: 5 sizes of sliders._
+> **Figure:** XS: 16dp; S: 24dp; M: 40dp; L: 56dp; XL: 96dp *(Picture: 5 sizes of sliders.)*
 
 XL sliders should be reserved for hero moments, where the slider itself is the most important element on the page.
 
-_footer: XL sliders should be the focus of the page_
-_altText: An XL slider used to adjust living room temperature on mobile. No other controls are on screen._
+> **Figure:** XL sliders should be the focus of the page *(Picture: An XL slider used to adjust living room temperature on mobile. No other controls are on screen.)*
 
-## Behaviors
+### Behaviors
 
-### Select & drag
+#### Select & drag
 
 Select a value by dragging the handle.
 
-_footer: **Standard slider**: The handle drags smoothly_
-_altText: Slider handle moves smoothly. The value increases and decreases by single digits._
+> **Video:** **Standard slider**: The handle drags smoothly *(Picture: Slider handle moves smoothly. The value increases and decreases by single digits.)*
 
-_footer: **Slider with stop indicators:** The handle snaps to the closest stop indicator while dragged_
-_altText: Slider handle snaps to the nearest multiple of 10 when moved._
+> **Video:** **Slider with stop indicators:** The handle snaps to the closest stop indicator while dragged *(Picture: Slider handle snaps to the nearest multiple of 10 when moved.)*
 
-### Select jump
+#### Select jump
 
 Select a value by selecting part of the track.
 
-_footer: Standard**slider**: The handle moves to the selected location_
-_altText: Slider handle moves smoothly to selected value of the slider._
+> **Video:** **Standard****slider**: The handle moves to the selected location *(Picture: Slider handle moves smoothly to selected value of the slider.)*
 
-_footer: Slider with stop indicators: The handle moves to the closest stop indicator_
-_altText: Slider handle moves smoothly to the closest stop indicator value._
+> **Video:** **Slider with stop indicators:** The handle moves to the closest stop indicator *(Picture: Slider handle moves smoothly to the closest stop indicator value.)*
 
-### Select & arrow
+#### Select & arrow
 
 Select a value using the keyboard.
 
-**Tab:** Focus lands on handle 
+**Tab:** Focus lands on handle
 
-**Arrows:**Selected value increases or decreases by one value or stop indicator
+**Arrows:** Selected value increases or decreases by one value or stop indicator
 
 **Space & arrows:** Selected value increases or decreases by a larger interval or stop indicator
 
-_footer: Standard**slider**: The handle moves one value_
-_altText: Tab selects the slider, and arrow keys move the value by 1._
+> **Video:** **Standard****slider**: The handle moves one value *(Picture: Tab selects the slider, and arrow keys move the value by 1.)*
 
-_footer: Slider with stop indicators: The handle moves to the next stop indicator_
-_altText: Tab selects the slider, and arrow keys move the value by 10._
+> **Video:** **Slider with stop indicators:** The handle moves to the next stop indicator *(Picture: Tab selects the slider, and arrow keys move the value by 10.)*
 
-<!-- section: Accessibility -->
+## Accessibility
 
-## Use cases
+### Use cases
 
 People should be able to do the following using assistive technology:
 
@@ -462,7 +414,7 @@ People should be able to do the following using assistive technology:
 - Select a range by controlling a handle along a track
 - Get appropriate feedback based on input type
 
-## Interaction & style
+### Interaction & style
 
 The slider handle shrinks in width and the value appears to provide a visual cue to the user that the handle is being pressed.
 
@@ -474,52 +426,41 @@ When tapped or dragged, the handle width shrinks to provide interaction feedback
 
 When hovered, the cursor changes. When clicked and dragged, the handle width shrinks, and the value appears.
 
-_footer: The slider handle changes width during interaction_
-_altText: Dragging a slider using a mouse cursor and by touch. Handle width shrinks when dragged._
+> **Video:** The slider handle changes width during interaction *(Picture: Dragging a slider using a mouse cursor and by touch. Handle width shrinks when dragged.)*
 
-### Focus and navigation
+#### Focus and navigation
 
-Initial focus lands directly on the handle, since it’s the primary interactive element of the slider.
+Initial focus lands directly on the handle, since it’s the primary interactive element of the slider.
 
 The slider value can then be adjusted using the arrow keys or other keyboard navigation options.
 
-_footer: Use arrow keys to change the slider value_
-_altText: Using keyboard navigation on a slider. Tab to the handle, and use arrow keys to change the value._
+> **Video:** Use arrow keys to change the slider value *(Picture: Using keyboard navigation on a slider. Tab to the handle, and use arrow keys to change the value.)*
 
-## Color contrast
+### Color contrast
 
 Use visual anchors so the end of the slider’s inactive track has at least 3:1 contrast with the background. The stop indicator makes the end easily visible on most backgrounds.
 
-_footer: A stop indicator on the inactive track makes it easier to identify the end of the slider on a low-contrast background_
-_altText: The inactive track has contrast below 3:1 with the background. The stop indicator is above 3:1. Slider is accessible._
+> **Figure:** A stop indicator on the inactive track makes it easier to identify the end of the slider on a low-contrast background *(Picture: The inactive track has contrast below 3:1 with the background. The stop indicator is above 3:1. Slider is accessible.)*
 
 Alternatively, icons or other elements that have a 3:1 contrast with the background can be used to indicate the ends of the slider’s inactive track.
 
-_footer: Icons make it easier to identify the ends of the slider on a low-contrast background_
-_altText: The inactive track has contrast ratio below 3:1 with the background. The icon is above 3:1. The slider is accessible._
+> **Figure:** Icons make it easier to identify the ends of the slider on a low-contrast background *(Picture: The inactive track has contrast ratio below 3:1 with the background. The icon is above 3:1. The slider is accessible.)*
 
-## Keyboard navigation
+### Keyboard navigation
 
-Keys
- | Actions
- |
-Tab
- | Moves focus to the slider handle |
-Arrows
- | Increase and decrease the value by one value or one stop indicator |
-Space & Arrows
- | Increase and decrease the value by one interval or one stop indicator |
-Home or End
- | Set the slider to the first and last values on the slider |
+| Keys | Actions |
+| --- | --- |
+| Tab | Moves focus to the slider handle |
+| Arrows | Increase and decrease the value by one value or one stop indicator |
+| Space & Arrows | Increase and decrease the value by one interval or one stop indicator |
+| Home or End | Set the slider to the first and last values on the slider |
 
-## Labeling elements
+### Labeling elements
 
 The accessibility label for a slider is typically the same as the slider's adjacent text label. It should have the **slider** role.
 
-_footer: A slider’s accessibility label should match the adjacent UI text_
-_altText: Annotated aria tags of a slider._
+> **Figure:** A slider’s accessibility label should match the adjacent UI text *(Picture: Annotated aria tags of a slider.)*
 
 If the UI text is correctly linked to the slider, assistive tech (such as a screenreader) will read the UI text followed by the component’s role.
 
-_footer: Icon buttons placed outside the slider should have the button role_
-_altText: Annotated aria tags of a slider with stepper icons._
+> **Figure:** Icon buttons placed outside the slider should have the button role *(Picture: Annotated aria tags of a slider with stepper icons.)*

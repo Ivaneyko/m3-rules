@@ -1,6 +1,6 @@
 # Navigation: app bars, navigation bar, navigation rail, navigation drawer, tabs and toolbars
 
-Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)). Which navigation component goes with which window size: [layout → navigation by breakpoint](../foundations/layout.md#navigation-by-breakpoint).
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)); *site tokens* marks the token tables on m3.material.io, in each page's Specs section. Which navigation component goes with which window size: [layout → navigation by breakpoint](../foundations/layout.md#navigation-by-breakpoint).
 
 ## Replaced in M3 Expressive
 
@@ -17,6 +17,8 @@ Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 
 ## App bars
 
+Token tables on the site (*site tokens*): [App bar - Common](../sources/m3/components_app-bars.md#tokens-app-bar---common-mdcompapp-bar), [App bar - Size - Small](../sources/m3/components_app-bars.md#tokens-app-bar---size---small-mdcompapp-barsmall), [App bar - Size - Medium Flexible](../sources/m3/components_app-bars.md#tokens-app-bar---size---medium-flexible-mdcompapp-barmedium-flexible), [App bar - Size - Large Flexible](../sources/m3/components_app-bars.md#tokens-app-bar---size---large-flexible-mdcompapp-barlarge-flexible), [Search - View](../sources/m3/components_app-bars.md#tokens-search---view-mdcompsearch-view), [Search - Bar](../sources/m3/components_app-bars.md#tokens-search---bar-mdcompsearch-bar), [App bar - Size - Medium (baseline)](../sources/m3/components_app-bars.md#tokens-app-bar---size---medium-baseline-mdcompapp-barmedium), [App bar - Size - Large (baseline)](../sources/m3/components_app-bars.md#tokens-app-bar---size---large-baseline-mdcompapp-barlarge), [[Deprecated] Top app bar - Small](../sources/m3/components_app-bars.md#tokens-deprecated-top-app-bar---small-mdcomptop-app-barsmall), [[Deprecated] Top app bar - Medium](../sources/m3/components_app-bars.md#tokens-deprecated-top-app-bar---medium-mdcomptop-app-barmedium), [[Deprecated] Top app bar -  Large](../sources/m3/components_app-bars.md#tokens-deprecated-top-app-bar----large-mdcomptop-app-barlarge), [[Deprecated] Top app bar - Small, Center-aligned](../sources/m3/components_app-bars.md#tokens-deprecated-top-app-bar---small-center-aligned-mdcomptop-app-barsmallcentered).
+
 | Variant | Height | Headline | Subtitle |
 | --- | --- | --- | --- |
 | Search | — | body large (the hinted search text) | — |
@@ -29,7 +31,7 @@ Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 | Container | `surface`, square corners, full window width; on scroll `surface-container` |
 | Leading icon, headline | `on-surface` |
 | Trailing icons, subtitle | `on-surface-variant` |
-| Icons | 24; avatar 32 |
+| Icons | 24; avatar 32; 4 padding at each end of the bar, icon buttons 0 apart (*tokens* `LeadingSpace`, `TrailingSpace`, `IconButtonSpace`) |
 | Search container | `surface-container`, on scroll `surface-container-highest`; search text `on-surface-variant`; 56 high, fully round, 8 padding at each end (*tokens* `AppBarTokens.Search…`, `AppBarSmallTokens.Search…`) |
 
 ([app bars → color](../sources/m3/components_app-bars.md#color), [headline](../sources/m3/components_app-bars.md#headline), [subtitle](../sources/m3/components_app-bars.md#subtitle-1); *tokens* `AppBarTokens`, `AppBarSmallTokens`, `AppBarMediumFlexibleTokens`, `AppBarLargeFlexibleTokens`)
@@ -50,6 +52,8 @@ Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 
 ## Navigation bar
 
+Token tables on the site (*site tokens*): [Nav bar - Common](../sources/m3/components_navigation-bar.md#tokens-nav-bar---common-mdcompnav-bar), [Nav bar - Item - Vertical](../sources/m3/components_navigation-bar.md#tokens-nav-bar---item---vertical-mdcompnav-baritemvertical), [Nav bar - Item - Horizontal](../sources/m3/components_navigation-bar.md#tokens-nav-bar---item---horizontal-mdcompnav-baritemhorizontal), [Navigation bar (baseline)](../sources/m3/components_navigation-bar.md#tokens-navigation-bar-baseline-mdcompnavigation-bar).
+
 | Part | Value |
 | --- | --- |
 | Container | `surface-container`, square corners, full window width, height 64 (*tokens* `TallContainerHeight` 80) |
@@ -57,12 +61,12 @@ Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 | Active icon | `on-secondary-container`, 24 |
 | Active label | `secondary` (Expressive changed it from `on-surface-variant`) |
 | Inactive icon and label | `on-surface-variant` |
-| Label | label medium |
+| Label | label medium; 4 between the icon and the label; vertical items 6 apart (*site tokens* `md.comp.nav-bar`, `md.comp.nav-bar.item.vertical`) |
 | States | hover 8%, focus 10%, pressed 10% |
 
 ([navigation bar → color](../sources/m3/components_navigation-bar.md#color), [states](../sources/m3/components_navigation-bar.md#states), [M3 Expressive update](../sources/m3/components_navigation-bar.md#m3-expressive-update); *tokens* `NavigationBarTokens`, `NavigationBarVerticalItemTokens`, `NavigationBarHorizontalItemTokens`)
 
-Open conflict: the page lists "no shadow" as a change from M2, while *tokens* give the container elevation level 2 (`ContainerElevation`) ([differences from M2](../sources/m3/components_navigation-bar.md#differences-from-m2)).
+Elevation: level 2 at rest (*tokens* `ContainerElevation`; the [elevation page](../sources/m3/styles_elevation.md#component-elevation) lists it there too), drawn **without a shadow**, the page's change from M2: a level places a component and has no shadow of its own ([differences from M2](../sources/m3/components_navigation-bar.md#differences-from-m2), [foundations → elevation](../foundations/elevation.md#levels)).
 
 - **Three to five top-level destinations**, on mobile and tablet only, **never on desktop**. **Fewer than three: use tabs**. **More than five**: tabs within a page, or a modal expanded navigation rail behind a menu icon. Not for a single task such as viewing one email ([usage](../sources/m3/components_navigation-bar.md#usage), [resizing](../sources/m3/components_navigation-bar.md#resizing)).
 - **One destination is always active**, and only one has the active indicator ([usage](../sources/m3/components_navigation-bar.md#usage), [active indicator](../sources/m3/components_navigation-bar.md#active-indicator)).
@@ -80,18 +84,21 @@ Open conflict: the page lists "no shadow" as a change from M2, while *tokens* gi
 
 ## Navigation rail
 
+Token tables on the site (*site tokens*): [Nav rail - Common](../sources/m3/components_navigation-rail.md#tokens-nav-rail---common-mdcompnav-rail), [Nav rail - Collapsed](../sources/m3/components_navigation-rail.md#tokens-nav-rail---collapsed-mdcompnav-railcollapsed), [Nav rail - Expanded](../sources/m3/components_navigation-rail.md#tokens-nav-rail---expanded-mdcompnav-railexpanded), [Nav rail item - Common](../sources/m3/components_navigation-rail.md#tokens-nav-rail-item---common-mdcompnav-railitem), [Nav rail item - Vertical](../sources/m3/components_navigation-rail.md#tokens-nav-rail-item---vertical-mdcompnav-railitemvertical), [Nav rail item - Horizontal](../sources/m3/components_navigation-rail.md#tokens-nav-rail-item---horizontal-mdcompnav-railitemhorizontal), [Navigation rail (baseline)](../sources/m3/components_navigation-rail.md#tokens-navigation-rail-baseline-mdcompnavigation-rail).
+
 | Part | Collapsed | Expanded |
 | --- | --- | --- |
 | Width | 96 (*tokens* `NarrowContainerWidth` 80) | 220–360 |
 | Container | fill optional (page `surface-container`, *tokens* `surface`), square corners, elevation 0 | standard: the same; modal: `surface-container`, corners large (16), elevation 2 |
 | Item | vertical: indicator 56 × 32, label medium | horizontal: indicator 56 high, label large |
 | Top space | 44 | 44 |
+| Item spacing (*site tokens* `md.comp.nav-rail.*`) | items 64 high (56 short), icon 24, 4 apart, 4 between the icon and the label; at least 40 above the first destination | icon and label 8 apart |
 
 | Part | Colour |
 | --- | --- |
 | Active indicator | `secondary-container` |
 | Active icon | `on-secondary-container` |
-| Active label | `secondary` on vertical items, `on-secondary-container` on horizontal ones |
+| Active label | `secondary` on vertical items, `on-secondary-container` on horizontal ones (the page; *tokens* give only `secondary`, `ItemActiveLabelText`) |
 | Inactive icon and label | `on-surface-variant` |
 | State layers | `on-secondary-container` |
 
@@ -117,14 +124,16 @@ Open conflict: the page lists "no shadow" as a change from M2, while *tokens* gi
 
 ## Navigation drawer (no longer recommended)
 
+Token tables on the site (*site tokens*): [Navigation drawers (baseline)](../sources/m3/components_navigation-drawer.md#tokens-navigation-drawers-baseline-mdcompnavigation-drawer).
+
 M3 Expressive replaces it with the **expanded navigation rail**; use these values only to keep an existing drawer consistent ([navigation drawer → M3 Expressive update](../sources/m3/components_navigation-drawer.md#m3-expressive-update)).
 
 | Part | Value |
 | --- | --- |
 | Container | full height, 360 wide; standard: corners 0, 16, 16, 0 |
 | Active indicator | 336 × 56, corners 28, 12 padding |
-| Items | icon 24, label start-aligned, 28 padding left and right, 0 between items |
-| Colour | sheet `surface-container-low`; active indicator `secondary-container`, its icon and label `on-secondary-container`; others `on-surface-variant`; modal scrim |
+| Items | icon 24, label start-aligned and label large, section headline title small (*site tokens* `md.comp.navigation-drawer`), 28 padding left and right, 0 between items |
+| Colour | sheet `surface-container-low` (the page; *tokens*: standard `surface` at elevation 0, modal `surface-container-low` at elevation 1); active indicator `secondary-container`, its icon and label `on-secondary-container`; others `on-surface-variant`; modal scrim |
 
 ([standard](../sources/m3/components_navigation-drawer.md#standard-navigation-drawer), [modal navigation drawer measurements](../sources/m3/components_navigation-drawer.md#modal-navigation-drawer))
 
@@ -137,6 +146,8 @@ M3 Expressive replaces it with the **expanded navigation rail**; use these value
 - **Keyboard**: focus starts on the **first destination**; **arrows** move between destinations; **Space** or **Enter** selects one and moves focus to the section it opens. Each item is named by its destination, more descriptive when the text is ambiguous (Recents) ([initial focus](../sources/m3/components_navigation-drawer.md#initial-focus), [keyboard navigation](../sources/m3/components_navigation-drawer.md#keyboard-navigation), [labeling elements](../sources/m3/components_navigation-drawer.md#labeling-elements)).
 
 ## Tabs
+
+Token tables on the site (*site tokens*): [Tabs - Primary navigation](../sources/m3/components_tabs.md#tokens-tabs---primary-navigation-mdcompprimary-navigation-tab), [Tabs - Secondary navigation](../sources/m3/components_tabs.md#tokens-tabs---secondary-navigation-mdcompsecondary-navigation-tab).
 
 | Part | Primary | Secondary |
 | --- | --- | --- |
@@ -151,7 +162,9 @@ Other sizes: icon 24; 8 between an inline icon and its text; 4 between text and 
 
 The divider is `outline-variant` (the page; the Compose tokens no longer give a divider colour).
 
-The page's measurements table gives 47 and 63; its specs picture (content version `2026-12-17_12-20-16`, read 2026-12-20) shows **48** and **64** with the divider inside, as the Compose tokens do (`ContainerHeight`, `LargeContainerHeight`) ([measurements](../sources/m3/components_tabs.md#measurements)).
+The primary indicator's corners are 3, 3, 0, 0: the page's table and the site's token table agree (`md.comp.primary-navigation-tab` `active-indicator.shape`). The page's measurements caption says "fully rounded" and the Compose tokens give 3 on all four corners ([measurements](../sources/m3/components_tabs.md#measurements)).
+
+The page's measurements table gives 47 and 63; the site's token table gives **48** and **64** (`container.height`, `with-icon-and-label-text.container.height`), and so do the specs picture, with the divider inside, and the Compose tokens (`ContainerHeight`, `LargeContainerHeight`) ([measurements](../sources/m3/components_tabs.md#measurements)).
 
 - **Related content at the same level**, never sequential content read in order (chapters) ([usage](../sources/m3/components_tabs.md#usage), [related content](../sources/m3/components_tabs.md#related-content)).
 - **Primary** tabs sit at the top of the content pane, under the app bar, for the main content destinations; use them when there's one set. **Secondary** tabs separate content inside an area, **always below primary tabs**, when a screen needs a second level. Tabs may join an app bar, sit in a region, or be nested in cards and sheets; they control the region below them ([usage](../sources/m3/components_tabs.md#usage), [choosing the tab variant](../sources/m3/components_tabs.md#choosing-the-tab-variant), [placement](../sources/m3/components_tabs.md#placement)).
@@ -170,9 +183,11 @@ The page's measurements table gives 47 and 63; its specs picture (content versio
 
 ## Toolbars
 
+Token tables on the site (*site tokens*): [Toolbar - Color - Standard](../sources/m3/components_toolbars.md#tokens-toolbar---color---standard-mdcomptoolbarstandard), [Toolbar - Color - Vibrant](../sources/m3/components_toolbars.md#tokens-toolbar---color---vibrant-mdcomptoolbarvibrant), [Toolbar - Docked](../sources/m3/components_toolbars.md#tokens-toolbar---docked-mdcomptoolbardocked), [Toolbar - Floating](../sources/m3/components_toolbars.md#tokens-toolbar---floating-mdcomptoolbarfloating), [Toolbar - Floating - FAB](../sources/m3/components_toolbars.md#tokens-toolbar---floating---fab-mdcomptoolbarfloatingfab), [Bottom app bar (baseline)](../sources/m3/components_toolbars.md#tokens-bottom-app-bar-baseline-mdcompbottom-app-bar).
+
 | Part | Docked | Floating |
 | --- | --- | --- |
-| Container | square corners, full window width, height 64 | full corners, height 64 (64 wide when vertical), elevated by default (*tokens* level 3) |
+| Container | square corners, full window width, height 64 | full corners, height 64 (64 wide when vertical), elevated by default (*tokens* level 3; the [elevation page](../sources/m3/styles_elevation.md#component-elevation) lists "Toolbar" at level 2) |
 | Padding | at least 16 at each end; 32 between items by default (*tokens* 4–32) | 8 at each end, 4 between items; 16 from the window edge, 24 when vertical |
 
 | Colours (both variants) | Standard | Vibrant |
@@ -190,7 +205,7 @@ The page's measurements table gives 47 and 63; its specs picture (content versio
 - **Not with a navigation bar**: both live at the bottom. Show the navigation bar on primary pages and a toolbar on the pages under them. **Never a docked toolbar together with other bottom elements**. A floating toolbar may act as tabs between related pages, but never alongside a navigation bar ([toolbars & navigation bars](../sources/m3/components_toolbars.md#toolbars--navigation-bars), [position & orientation](../sources/m3/components_toolbars.md#position--orientation)).
 - **Slots** hold icon buttons, buttons, text fields, images or custom components. Keep the controls consistent and not too many. **Emphasise one action at a time** (a filled or tonal icon button, a wide button, another colour role, or a paired FAB), **never a filled button and a FAB together** ([flexibility & slots](../sources/m3/components_toolbars.md#flexibility--slots-1), [floating toolbar with FAB](../sources/m3/components_toolbars.md#floating-toolbar-with-fab)).
 - **Targets** at least **48 × 48**; not too many controls ([container](../sources/m3/components_toolbars.md#container)).
-- **With a FAB**: a floating toolbar may sit next to a FAB for the view's highest-priority action ([floating toolbar with FAB](../sources/m3/components_toolbars.md#floating-toolbar-with-fab)). The toolbar container itself has no interactions ([interaction & style](../sources/m3/components_toolbars.md#interaction--style)).
+- **With a FAB**: a floating toolbar may sit next to a FAB for the view's highest-priority action ([floating toolbar with FAB](../sources/m3/components_toolbars.md#floating-toolbar-with-fab)). That FAB (*tokens* `FloatingToolbarFabTokens`) is 56 with corners 16 and a 24 icon, or 80 with corners 20 and a 28 icon; `secondary-container` / `on-secondary-container` beside a standard toolbar, `tertiary-container` / `on-tertiary-container` beside a vibrant one; 8 from the toolbar; elevation 1 (2 for the 80 one). The toolbar container itself has no interactions ([interaction & style](../sources/m3/components_toolbars.md#interaction--style)).
 - **Docked**: only at the **bottom**, full width, **square corners**. Items evenly spaced on compact; centred, or a key action centred with the rest at the edges, from medium up. On the web and large screens it may be rounded, placed elsewhere and split with dividers; shrink its height only when vertical space is short ([container](../sources/m3/components_toolbars.md#container), [position & orientation](../sources/m3/components_toolbars.md#position--orientation), [docked](../sources/m3/components_toolbars.md#docked)).
 - **Floating**: **fully on screen**, never past the window or pane edge; only as wide as its items, overflow in the trailing slot. Horizontal at least **16** from the edge; vertical (larger windows) at least **24**, without wide icon buttons, on the edge **opposite the navigation rail** (use the centred rail then). **No square icon buttons** in it. Elevation may go when the content behind is visually distinct ([container](../sources/m3/components_toolbars.md#container), [elevation](../sources/m3/components_toolbars.md#elevation), [position & orientation](../sources/m3/components_toolbars.md#position--orientation), [floating](../sources/m3/components_toolbars.md#floating), [flexibility & slots](../sources/m3/components_toolbars.md#flexibility--slots-1)).
 - **Compact windows**: one toolbar only; avoid vertical toolbars unless the screen is simple. Larger windows may use several floating toolbars on opposite edges, styled to show their hierarchy ([floating](../sources/m3/components_toolbars.md#floating), [presentation](../sources/m3/components_toolbars.md#presentation)).

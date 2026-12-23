@@ -4,30 +4,24 @@
 
 slug: web  |  updated: 2026-07-17T05:36:26.485Z
 
-<!-- section: Tab 1 -->
+## Tab 1
 
-## Announcements
+### Announcements
 
 **Material Web Components are currently in maintenance mode.** No updates are currently being made to this library. Material 3 Expressive is not implemented on Web.
 
-_footer: Start using lightweight and accessible Material Components in any web framework_
-_link: https://github.com/material-components/material-web/discussions/categories/announcements_
+> **Card: Material Web 2.0** — Start using lightweight and accessible Material Components in any web framework (https://github.com/material-components/material-web/discussions/categories/announcements)
 
-_footer: Material Web is currently in maintenance mode; the roadmap lists what used to be planned and all past releases_
-_link: https://github.com/material-components/material-web/blob/main/docs/roadmap.md_
+> **Card: Web roadmap** — Material Web is currently in maintenance mode; the roadmap lists what used to be planned and all past releases (https://github.com/material-components/material-web/blob/main/docs/roadmap.md)
 
-## Resources & documentation
+### Resources & documentation
 
 Guides, developer docs, tutorials, and more
 
-_footer: Install Material Web Components and start building_
-_link: https://github.com/material-components/material-web/blob/main/docs/quick-start.md_
+> **Card: Get started** — Install Material Web Components and start building (https://github.com/material-components/material-web/blob/main/docs/quick-start.md)
 
-_footer: Use theming to apply color, typography, and other styles to your Material Web app_
-_link: https://github.com/material-components/material-web/tree/main/docs/theming_
+> **Card: Theming** — Use theming to apply color, typography, and other styles to your Material Web app (https://github.com/material-components/material-web/tree/main/docs/theming)
 
-_footer: Build using Material’s made-in-house library. Documentation for all Material components and styles available in MWC._
-_link: https://github.com/material-components/material-web/tree/main/docs_
+> **Card: Material Web Components dev docs** — Build using Material’s made-in-house library. Documentation for all Material components and styles available in MWC. (https://github.com/material-components/material-web/tree/main/docs)
 
-_footer: Build using Material 3 in Angular. Note: Implementation may differ from Material Web Components and these guidelines._
-_link: https://material.angular.dev/_
+> **Card: Angular Material dev docs** — Build using Material 3 in Angular. Note: Implementation may differ from Material Web Components and these guidelines. (https://material.angular.dev/)

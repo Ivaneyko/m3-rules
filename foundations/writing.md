@@ -1,6 +1,6 @@
 # Writing: UI text, alt text, truncation and text size
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). Message wording for errors, snackbars and dialogs is in [feedback placement → writing the message](../patterns/feedback-placement.md#writing-the-message).
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Message wording for errors, snackbars and dialogs is in [feedback placement → writing the message](../patterns/feedback-placement.md#writing-the-message).
 
 ## UI text
 

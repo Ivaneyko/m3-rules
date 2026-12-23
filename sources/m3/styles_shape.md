@@ -4,46 +4,24 @@
 
 slug: shape  |  updated: 2026-07-17T05:28:47.757Z
 
-<!-- section: Overview & principles -->
+## Overview & principles
 
 - Use abstract shapes thoughtfully to add emphasis and decorative flair
 - Leverage Material shapes for built-in shape morphing
 - Rectangular shapes are fully rounded in all corners by default
 - Individual corners can be adjusted to create asymmetrical rectangular shapes
 
-_footer: Abstract shapes can help people express themselves_
-_altText: Illustration of range of irregular shapes._
+> **Figure:** Abstract shapes can help people express themselves *(Picture: Illustration of range of irregular shapes.)*
 
-## Availability & resources
+### Availability & resources
 
-Type
- |
-Resource
- |
-Status
- |
+| Type | Resource | Status |
+| --- | --- | --- |
+| Design | [Shape library](http://figma.com/community/file/1035203688168086460/material-3-design-kit) (Figma Design Kit) | Available |
+| Implementation | [Jetpack Compose](https://developer.android.com/reference/kotlin/androidx/compose/material3/MaterialShapes) (Shape Library) | Available |
+| Implementation | [Android Views (MDC-Android)](https://github.com/material-components/material-components-android/blob/master/docs/theming/Shape.md) | Available |
 
-Design
- |
-[Shape library](http://figma.com/community/file/1035203688168086460/material-3-design-kit) (Figma Design Kit)
-
- |
-Available
- |
-
-Implementation
- |
-[Jetpack Compose](https://developer.android.com/reference/kotlin/androidx/compose/material3/MaterialShapes) (Shape Library)
- |
-Available
- |
-
-[Android Views (MDC-Android)](https://github.com/material-components/material-components-android/blob/master/docs/theming/Shape.md)
- |
-Available
- |
-
-## M3 Expressive update
+### M3 Expressive update
 
 **May 2025**
 
@@ -60,27 +38,23 @@ Added corner radii tokens:
 
 [More on M3 Expressive](https://m3.material.io/blog/building-with-m3-expressive)
 
-_footer: Overview of Material shapes_
-_altText: Animation of available Material shapes._
+> **Video:** Overview of Material shapes *(Picture: Animation of available Material shapes.)*
 
-## Shape library
+### Shape library
 
-_footer: M3 has 35 shapes to easily apply to designs_
-_altText: 35 shapes in the shape set._
+> **Figure:** M3 has 35 shapes to easily apply to designs *(Picture: 35 shapes in the shape set.)*
 
-## Use shapes and text in harmony
+### Use shapes and text in harmony
 
-Shapes are expressive elements of Material 3 that echo key visual attributes of [M3 typography](/m3/pages/typography/overview/). 
+Shapes are expressive elements of Material 3 that echo key visual attributes of [M3 typography](/m3/pages/typography/overview/).
 
 Use shape and type together for products to feel cohesive and polished.
 
-_footer: M3 shapes and Google Sans Flex share roundness visual attributes_
-_altText: Fonts and mock UI screens showing a wide range of square, round, thin, and thick shapes._
+> **Figure:** M3 shapes and Google Sans Flex share roundness visual attributes *(Picture: Fonts and mock UI screens showing a wide range of square, round, thin, and thick shapes.)*
 
-_footer: Shape morphing should respond to user interaction_
-_altText: While a person taps water and squeezes a soft cube, a button in the middle responds similarly._
+> **Video:** Shape morphing should respond to user interaction *(Picture: While a person taps water and squeezes a soft cube, a button in the middle responds similarly.)*
 
-## Morph shapes to connect function and feeling
+### Morph shapes to connect function and feeling
 
 Shapes should morph to improve understanding and add moments of delight. Use shape morph to better communicate:
 
@@ -90,7 +64,7 @@ Shapes should morph to improve understanding and add moments of delight. Use sha
 
 Think about how shapes could react to different interactions, such as tapping, swiping, scrolling, releasing, and long pressing.
 
-## Be bold and dare to embrace tension
+### Be bold and dare to embrace tension
 
 Tension happens when the shape story changes unexpectedly, such as when contrasting shapes are used. This can be created using both square and rounded shapes, unconventional shapes, and other contrasting elements.
 
@@ -98,86 +72,76 @@ Material historically focused on rounded shapes. However, using sharp shapes, th
 
 This tension can be used in many ways, like conveying states, drawing attention to an element, or to improve the visual aesthetic.
 
-_footer: Create tension by using a combination of round and square shapes_
-_altText: Round and square shape side-by-side._
+> **Figure:** Create tension by using a combination of round and square shapes *(Picture: Round and square shape side-by-side.)*
 
-_footer: Shapes and motion can communicate actions in progress_
-_altText: Use different types of shape in loading indicators to show progress._
+> **Video:** Shapes and motion can communicate actions in progress *(Picture: Use different types of shape in loading indicators to show progress.)*
 
-## Shape is versatile, not semantic
+### Shape is versatile, not semantic
 
 Avoid making shapes literal or assigning a specific function or meaning to a single shape.
 
-For example, the loading indicator can be wavy, but the waveform is not a strict symbol of progression. Progress could just as easily be shown using rotating shapes or shape morph. 
+For example, the loading indicator can be wavy, but the waveform is not a strict symbol of progression. Progress could just as easily be shown using rotating shapes or shape morph.
 
 Plus, waveforms could be used in other places unrelated to progress, like button containers.
 
-## Use abstract shapes sparingly
+### Use abstract shapes sparingly
 
 Be intentional when using shapes in product UI. Don’t compromise clarity for the sake of visual design.
 
 When incorporating diverse shapes, think about how they fit into the overall design and consider how they balance with the entire composition. Ensure that shapes resonate with the product's narrative. Consider the 'why' behind their inclusion and the value they contribute to the overall user experience.
 
-_footer: Shapes without clear meaning behind why they’re different can add more visual clutter than delight_
-_altText: 8 shapes with icons._
+> **Caution:** Shapes without clear meaning behind why they’re different can add more visual clutter than delight *(Picture: 8 shapes with icons.)*
 
-_footer: Essential shapes can use shape morph to communicate change_
-_altText: Shapes morphing to indicate different states._
+> **Video:** Essential shapes can use shape morph to communicate change *(Picture: Shapes morphing to indicate different states.)*
 
-_footer: Use abstract shapes on imagery and decorative UI_
-_altText: Shapes being applied as masks on photos to make them more interesting._
+> **Video:** Use abstract shapes on imagery and decorative UI *(Picture: Shapes being applied as masks on photos to make them more interesting.)*
 
-## Emphasize aesthetic moments with shape
+### Emphasize aesthetic moments with shape
 
 Get creative when using shape in graphics, for photography cropping, personalized avatar masking, and other non-interactive elements.
 
 Decorative moments offer the most flexible and creative uses of shape.
 
-## Shape can be 2.5D
+### Shape can be 2.5D
 
 When effectively used, shape and motion can make 2D visuals feel 3D. They provide the illusion of depth and volume, making visuals more eye-catching and natural.
 
-_footer: Apply motion and shape differently on each layer to give it the illusion of depth_
-_altText: Shapes spinning and a weather icon transforming into the current temperature._
+> **Video:** Apply motion and shape differently on each layer to give it the illusion of depth *(Picture: Shapes spinning and a weather icon transforming into the current temperature.)*
 
-<!-- section: Corner radius scale -->
+## Corner radius scale
 
 Material components use a corner radius scale to define all rectangular shapes, such as buttons, carousels, and dialogs.
 
-_footer: M3 defines corner radii using a shape scale. This can be used to create both uniform and asymmetrical shapes._
-_altText: Illustration of range of shapes._
+> **Figure:** M3 defines corner radii using a shape scale. This can be used to create both uniform and asymmetrical shapes. *(Picture: Illustration of range of shapes.)*
 
-## Shape tokens
+### Shape tokens
 
 Material has shape corner tokens to define all corners, and corner-value tokens for individual corners. [Learn more about design tokens](/m3/pages/design-tokens/overview)
 
-### Corner radius scale
+#### Corner radius scale
 
-The Material 3 shape system uses a size-based scale with ten styles. Styles are assigned to components based on the desired amount of roundedness. 
+The Material 3 shape system uses a size-based scale with ten styles. Styles are assigned to components based on the desired amount of roundedness.
 
-- None - 0dp
-- Extra small - 4dp
-- Small - 8dp
-- Medium - 12dp
-- Large - 16dp
-- Large increased - 20dp
-- Extra large - 28dp
-- Extra large increased - 32dp
-- Extra extra large - 48dp
-- Full - fully rounded corners
+1. None - 0dp
+2. Extra small - 4dp
+3. Small - 8dp
+4. Medium - 12dp
+5. Large - 16dp
+6. Large increased - 20dp
+7. Extra large - 28dp
+8. Extra large increased - 32dp
+9. Extra extra large - 48dp
+10. Full - fully rounded corners
 
 [Apply shape styles using tokens](/m3/pages/design-tokens/overview)
 
-_footer: Steps on the scale are named for the amount of roundedness applied to the corner_
-_altText: 10 corner radii styles._
+> **Figure:** Steps on the scale are named for the amount of roundedness applied to the corner *(Picture: 10 corner radii styles.)*
 
-_footer: M2: Three-level shape scale based on the size of the component container_
-_altText: Components illustrating the old 3-level shape scale._
+> **Figure:** M2: Three-level shape scale based on the size of the component container *(Picture: Components illustrating the old 3-level shape scale.)*
 
-_footer: M3: Ten-level shape scale based on the roundedness of shape corners_
-_altText: Components illustrating the new 10-level shape scale._
+> **Figure:** M3: Ten-level shape scale based on the roundedness of shape corners *(Picture: Components illustrating the new 10-level shape scale.)*
 
-## Symmetry
+### Symmetry
 
 Components can have either symmetric or asymmetric corner shapes. Symmetric shapes have the same values for all corners, while asymmetric shapes can have corners with different values.
 
@@ -185,47 +149,41 @@ Both symmetric and asymmetric shapes use the same 10-step scale.
 
 Asymmetrical shapes are used in M3 components with closely-grouped items, such as menus and split buttons. These are called **inner corners**.
 
-_footer: **Inner corner**component tokens always map to individual corner shape tokens_
-_altText: 3 shapes illustrating symmetrical and asymmetrical styles._
+> **Figure:** **Inner corner** component tokens always map to individual corner shape tokens *(Picture: 3 shapes illustrating symmetrical and asymmetrical styles.)*
 
-## Customizing shapes
+### Customizing shapes
 
 Generally, products should consistently use the Material 3 shape styles. However, customization is sometimes necessary, and even encouraged, for hero moments or custom components. Shapes can be customized at the **style** or **component** level.
 
-### Style changes
+#### Style changes
 
 The corner radius shape style, like **medium**, can be customized to be a different size.
 
 This applies the change to all components mapped to that shape style, unless they have an override.
 
-_footer: Customizing the corner size of the **medium** style applies the change to all components using this style, such as cards and small FABs_
-_altText: Shapes with different corner radii._
+> **Video:** Customizing the corner size of the **medium** style applies the change to all components using this style, such as cards and small FABs *(Picture: Shapes with different corner radii.)*
 
-### Component changes
+#### Component changes
 
 The style of a specific component, such as a button, can be changed by customizing which corner radius shape style it maps to.
 
 For example, by default, buttons are mapped to the **full** corner radius shape style. If your product needs a less rounded shape, remap the token to another style in the shape scale, such as **small** or **medium**.
 
-_footer: Remapping the shape for a component to a different style applies the change to just that component across the UI_
-_altText: Components with different corner radii._
+> **Video:** Remapping the shape for a component to a different style applies the change to just that component across the UI *(Picture: Components with different corner radii.)*
 
-The shape style family can be customized from **rounded** to **cut**. This makes the corner a straight line instead of curved.  
+The shape style family can be customized from **rounded** to **cut**. This makes the corner a straight line instead of curved.
 
-Add extra padding to avoid cutting off content in information-dense components.   
+Add extra padding to avoid cutting off content in information-dense components.
 
 For example, a large cut corner on a card will clip content and images in the area more than a rounded corner of the same size.
 
-_footer: Be careful not to apply large or full corners to information-dense components, such as cards_
-_altText: Card with text and full corners._
+> **Caution:** Be careful not to apply large or full corners to information-dense components, such as cards *(Picture: Card with text and full corners.)*
 
-_footer: Shapes can be intentionally rounder to add more visual variety_
-_altText: Carousel with images with rounded corners._
+> **Do:** Shapes can be intentionally rounder to add more visual variety *(Picture: Carousel with images with rounded corners.)*
 
-_footer: Add unexpected moments by switching between square and fully rounded shapes_
-_altText: Carousel with full rounded shapes._
+> **Do:** Add unexpected moments by switching between square and fully rounded shapes *(Picture: Carousel with full rounded shapes.)*
 
-### Adjust for optical roundness
+#### Adjust for optical roundness
 
 When nesting rounded objects, avoid using the same corner radii for both objects. This can make the corners look unbalanced.
 
@@ -234,44 +192,37 @@ Instead, adjust the corner radii to be proportional to each other; this is calle
 - Outer radius - padding = inner radius
 - For example: 48dp - 14dp = 34dp
 
-_footer: - Padding - Outer radius - Inner radius_
-_altText: 3 parts of corner radii to adjust._
+> **Figure:** Padding; Outer radius; Inner radius *(Picture: 3 parts of corner radii to adjust.)*
 
-_footer: Use different corner radii values for nested components so they have optical roundness_
-_altText: Nested carousel with optical roundness._
+> **Do:** Use different corner radii values for nested components so they have optical roundness *(Picture: Nested carousel with optical roundness.)*
 
-_footer: Avoid using the same corner radius value for nested objects_
-_altText: Nested radii with the same roundness as its container._
+> **Don't:** Avoid using the same corner radius value for nested objects *(Picture: Nested radii with the same roundness as its container.)*
 
-### Using the shape library
+#### Using the shape library
 
-The Material 3 shape library can be used to create more interesting containers. Use the shape library for mostly visual elements. Avoid applying unconventional shapes to text-heavy containers. 
+The Material 3 shape library can be used to create more interesting containers. Use the shape library for mostly visual elements. Avoid applying unconventional shapes to text-heavy containers.
 
 Shapes should be used sparingly to provide a stronger emphasis and moments of delight.
 
-_footer: Leverage the Material shape library for moments of delight_
-_altText: Unexpected shapes in carousel._
+> **Figure:** Leverage the Material shape library for moments of delight *(Picture: Unexpected shapes in carousel.)*
 
-<!-- section: Shape morph -->
+## Shape morph
 
-The Material shape library supports easy transitioning, or morphing, between shapes. Shape morph is leveraged in the standard button group and loading indicator components.
+The Material shape library supports easy transitioning, or morphing, between shapes. Shape morph is leveraged in the standard button group and loading indicator components.
 
-## Using shape morph
+### Using shape morph
 
-Access to the Material shape library and the shape morph functionality are available through a platform-specific API.
+Access to the Material shape library and the shape morph functionality are available through a platform-specific API.
 
-- For Android, use the [Shapes in Compose API](https://developer.android.com/reference/kotlin/androidx/compose/material3/MaterialShapes)
+- For Android, use the [Shapes in Compose API](https://developer.android.com/reference/kotlin/androidx/compose/material3/MaterialShapes)
 - Web is not currently available
 
 Shape morphing uses the expressive motion scheme by default. This can be switched to the standard motion scheme as needed.
 
-_footer: The Material shape library contains many types of shapes that can all morph seamlessly into each other_
-_altText: Shapes available in the shape morph API library._
+> **Video:** The Material shape library contains many types of shapes that can all morph seamlessly into each other *(Picture: Shapes available in the shape morph API library.)*
 
 Material uses shape morphing in the standard button group and loading indicator components.
 
-_footer: The standard button group uses shape morph to show interaction_
-_altText: Morphing buttons react to user clicking._
+> **Video:** The standard button group uses shape morph to show interaction *(Picture: Morphing buttons react to user clicking.)*
 
-_footer: The loading indicator uses shape morph to show progress_
-_altText: Loading indicator with shape morph._
+> **Video:** The loading indicator uses shape morph to show progress *(Picture: Loading indicator with shape morph.)*

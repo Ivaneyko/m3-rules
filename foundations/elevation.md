@@ -1,6 +1,6 @@
 # Elevation
 
-Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
 
 ## Levels
 
@@ -21,6 +21,7 @@ Elevation is the distance between two surfaces on the z-axis. Material has six l
 - **Keep each component's default elevation**; don't change it ([resting elevation](../sources/m3/styles_elevation.md#resting-elevation-default)).
 - Use **few levels**: the fewer a UI has, the more they direct attention ([shadows](../sources/m3/styles_elevation.md#shadows), overview).
 - **Interaction raises elevation by one level**, the same way for similar elements: a hovered FAB goes from 3 to 4, and every Material button rises one level on hover ([changing elevation](../sources/m3/styles_elevation.md#changing-elevation)).
+- Where a component has a shadow, its colour is the **`shadow`** role (*site tokens* `container.shadow-color` on every raised component's table).
 - A component's elevation only places it relative to others; it has **no shadow or colour of its own** by default. Each platform decides how a level looks ([component elevation](../sources/m3/styles_elevation.md#component-elevation), overview).
 - Surface tint colour is deprecated; use the level tokens 0–5 ([tokens](../sources/m3/styles_elevation.md#tokens)).
 

@@ -1,6 +1,6 @@
 # Input methods: mouse, keyboard, touch and gestures
 
-Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Design for **touch, keyboard and mouse together**; people mix them on every kind of device ([inputs](../sources/m3/foundations_interaction_inputs.md), [external inputs for devices](../sources/m3/foundations_interaction_inputs.md#external-inputs-for-devices)).
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Design for **touch, keyboard and mouse together**; people mix them on every kind of device ([inputs](../sources/m3/foundations_interaction_inputs.md), [external inputs for devices](../sources/m3/foundations_interaction_inputs.md#external-inputs-for-devices)).
 
 ## Mouse, trackpad and stylus
 

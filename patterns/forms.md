@@ -1,6 +1,6 @@
 # Forms: fields, labels, required fields, errors and submitting
 
-Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Component values are in [inputs](../components/inputs.md); where errors go is in [feedback placement](feedback-placement.md#field-errors).
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Component values are in [inputs](../components/inputs.md); where errors go is in [feedback placement](feedback-placement.md#field-errors).
 
 ## Fields
 

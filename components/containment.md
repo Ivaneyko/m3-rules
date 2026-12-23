@@ -1,8 +1,10 @@
 # Containment: cards, lists, dividers, carousel, dialogs, sheets
 
-Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)).
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)); *site tokens* marks the token tables on m3.material.io, in each page's Specs section.
 
 ## Cards
+
+Token tables on the site (*site tokens*): [Card - Elevated](../sources/m3/components_cards.md#tokens-card---elevated-mdcompelevated-card), [Card - Filled](../sources/m3/components_cards.md#tokens-card---filled-mdcompfilled-card), [Card - Outlined](../sources/m3/components_cards.md#tokens-card---outlined-mdcompoutlined-card).
 
 | Variant | Container | Elevation | Outline | Corners |
 | --- | --- | --- | --- | --- |
@@ -28,16 +30,18 @@ Icons 24, `primary` (*tokens* `ElevatedCardTokens`, `FilledCardTokens`, `Outline
 
 ## Lists
 
+Token tables on the site (*site tokens*): [List - Common](../sources/m3/components_lists.md#tokens-list---common-mdcomplist), [List - Expand](../sources/m3/components_lists.md#tokens-list---expand-mdcomplistexpand).
+
 M3 Expressive adds the **expressive list**, recommended for new designs, in **standard** or **segmented** style with highlighted selection ([lists → M3 Expressive update](../sources/m3/components_lists.md#m3-expressive-update)).
 
 | Part | Value |
 | --- | --- |
 | Item height | one line 56, two lines 72, three lines 88 |
 | Padding | 16 start and end, 10 top and bottom, 12 between elements |
-| Leading | icon 24, avatar 40 (full), image 56×56, video 100×56 (large 114×64) |
-| Trailing icon | 24 |
+| Leading | icon 24 (expressive 20), avatar 40 (full), image 56×56 (expressive corners 8, baseline 0), video 100×56 (large 114×64), corners 8 |
+| Trailing icon | 24 (expressive 20) |
 | Container | list 16 corners; expressive item 4, selected item 16; segmented items 2 apart |
-| Colour | item `surface`; label `on-surface` (body large); supporting and trailing text `on-surface-variant` (body medium); overline label small; leading and trailing icons `on-surface-variant`; avatar `primary-container` / `on-primary-container` |
+| Colour | item `surface`; label `on-surface` (body large); supporting text `on-surface-variant` (body medium); trailing text `on-surface-variant` (label small); overline label small; leading and trailing icons `on-surface-variant`; avatar `primary-container` / `on-primary-container` (title medium) |
 | Selected item | `secondary-container`, all content `on-secondary-container` |
 | Divider | 16 inset at both ends (*tokens*); the baseline layout table gives 16 at the start and **24** at the end, and 24 trailing padding |
 | Alignment | elements centred; **top-aligned** when the item is 88 or taller or has three or more lines |
@@ -59,13 +63,15 @@ The baseline list is no longer recommended for new designs; on the web expressiv
 - **Modes**: single-select (radio, no nested actions, no checkboxes); multi-select (checkboxes or switches, no nested actions, no radios); single-action (the whole item does one thing, no nested actions, no selected state); multi-action (the primary action takes most of the item, extra actions at the trailing end); non-interactive ([list selection modes](../sources/m3/components_lists.md#list-selection-modes)).
 - **Gaps for contained (segmented) lists; dividers only for uncontained or complex lists** that need a stronger split ([gaps & dividers](../sources/m3/components_lists.md#gaps--dividers)).
 - **Adaptive**: edge to edge on compact, opening a details page; list and details side by side from medium; may become cards, a carousel or multi-column on larger windows, and show more of each item; keep 40–60 characters per line (up to 120 on large screens, with more line height) ([line length](../sources/m3/components_lists.md#line-length), [swap components](../sources/m3/components_lists.md#swap-components), [compact breakpoints](../sources/m3/components_lists.md#compact-breakpoints), [medium & expanded breakpoints](../sources/m3/components_lists.md#medium--expanded-breakpoints)).
-- **Expand and collapse**: an item holding other items opens like a folder, with a container transform ([expand & collapse](../sources/m3/components_lists.md#expand--collapse)).
+- **Expand and collapse**: an item holding other items opens like a folder, with a container transform; its trailing expand icon sits in a round `surface-container` container while open (*site tokens* `md.comp.list.expand`) ([expand & collapse](../sources/m3/components_lists.md#expand--collapse)).
 - **Swipe to reveal** is Android Views only; the primary action is the last, end-aligned one, and a full swipe triggers it. Swiped actions need another way in: a more icon, a tap, double tap or long press ([swipe](../sources/m3/components_lists.md#swipe), [configurations](../sources/m3/components_lists.md#configurations)).
 - **Selection is never shown by colour alone**: add a radio button or checkbox, an icon, or a non-colour style ([indicate selection with more than color](../sources/m3/components_lists.md#indicate-selection-with-more-than-color)).
 - **Keyboard**: **Tab** moves to the list and out of it; focus goes to the **selected item**, otherwise the first. **Down** or **Right** moves to the next item and **Up** or **Left** to the previous, **wrapping** at the ends; **Space** or **Enter** selects or activates. In a multi-action list the item itself isn't selectable: Tab focuses its first action and the arrows move between all the actions, across items ([keyboard navigation](../sources/m3/components_lists.md#keyboard-navigation), [focus](../sources/m3/components_lists.md#focus)).
 - **Accessible names**: an item is named by its label and supporting text. On the web a selectable list is a **listbox** named by its kind of selection, its items **options** with a selected state; a list you can't select from has no role ([labeling elements](../sources/m3/components_lists.md#labeling-elements)).
 
 ## Dividers
+
+Token tables on the site (*site tokens*): [Divider](../sources/m3/components_divider.md#tokens-divider-mdcompdivider).
 
 1 thick, `outline-variant` (*tokens* `DividerTokens`).
 
@@ -75,7 +81,7 @@ The baseline list is no longer recommended for new designs; on the web expressiv
 | Inset | 16 | 0 |
 | Middle inset | 16 | 16 |
 
-Any width; 4 between a divider and its supporting text; 8 above and 8 below a divider ([divider → measurements](../sources/m3/components_divider.md#measurements)).
+Any width; 4 between a divider and its supporting text; 8 above and 8 below a divider ([divider → measurements](../sources/m3/components_divider.md#measurements)). The page's text calls inset dividers "equally indented from both sides by default", while its table gives the inset divider 0 at the end and only the middle-inset one 16 at both; the table above follows the measurements table ([inset dividers](../sources/m3/components_divider.md#inset-dividers)).
 
 - **Full width** between larger, unrelated sections, or between interactive and non-interactive areas (in a card); **inset** between related items, aligned with their leading element (an icon or avatar) ([divider → full-width](../sources/m3/components_divider.md#full-width-dividers), [inset](../sources/m3/components_divider.md#inset-dividers)).
 - Use them **sparingly**; too many clutter the screen. **Visible but not bold**, only when open space can't group the items, and to **group** things, not to separate every item; list items with a repeating format may need only the space between them ([divider](../sources/m3/components_divider.md), [full-width dividers](../sources/m3/components_divider.md#full-width-dividers), [using dividers both ways on the same screen](../sources/m3/components_divider.md#using-dividers-both-ways-on-the-same-screen)).
@@ -84,6 +90,8 @@ Any width; 4 between a divider and its supporting text; 8 above and 8 below a di
 - Dividers are decorative: **no contrast minimum** ([divider → accessibility](../sources/m3/components_divider.md)).
 
 ## Carousel
+
+Token tables on the site (*site tokens*): [Carousel item](../sources/m3/components_carousel.md#tokens-carousel-item-mdcompcarousel-item).
 
 | Layout | For | Scrolling |
 | --- | --- | --- |
@@ -100,7 +108,7 @@ Any width; 4 between a divider and its supporting text; 8 above and 8 below a di
 | Uncontained (and multi-aspect ratio) | 16 at the leading edge only, 8 top and bottom | 8 | 28 | — |
 | Full-screen | 0 | 16 | — | — |
 
-Items are vertically centred (centred in full-screen); large and medium items are dynamic in width ([carousel → multi-browse measurements](../sources/m3/components_carousel.md#measurements), [full-screen measurements](../sources/m3/components_carousel.md#measurements-5)).
+Items are `surface`, corners 28; an outlined item has a 1 `outline` border (*site tokens* `md.comp.carousel-item`). Items are vertically centred (centred in full-screen); large and medium items are dynamic in width ([carousel → multi-browse measurements](../sources/m3/components_carousel.md#measurements), [full-screen measurements](../sources/m3/components_carousel.md#measurements-5)).
 
 - Items are fully visible except in the uncontained layout ([usage](../sources/m3/components_carousel.md#usage)); items are `surface` ([specs → color](../sources/m3/components_carousel.md#color)). Any layout may be centred; centre-aligned hero is the usual one ([usage](../sources/m3/components_carousel.md#usage)).
 - **Items**: large (adjustable maximum width, never too small to recognise), medium (dynamic), small (40–56); they change size as they move, with a parallax effect. Uncontained items are one size; the multi-aspect ratio layout only when items really differ in width ([carousel items](../sources/m3/components_carousel.md#carousel-items), [uncontained multi-aspect ratio](../sources/m3/components_carousel.md#uncontained-multi-aspect-ratio), [scrolling](../sources/m3/components_carousel.md#scrolling)).
@@ -109,9 +117,11 @@ Items are vertically centred (centred in full-screen); large and medium items ar
 - **On a vertically scrolling page, all items must be reachable without scrolling sideways**: a **Show all** button below it (4 padding), or a **48** arrow icon button beside its leading-aligned header, opening a vertical page of every item that repeats the header. Don't add arrows or icons inside or beside the carousel, or cover it; other buttons go above or below. Not needed for full-screen carousels ([accessibility requirements on scrolling pages](../sources/m3/components_carousel.md#accessibility-requirements-on-scrolling-pages), [requirements on scrolling pages](../sources/m3/components_carousel.md#requirements-on-scrolling-pages)).
 - With **reduced motion**, no parallax and no growing items; items reach the window's edges ([reduced motion](../sources/m3/components_carousel.md#reduced-motion)).
 - **Keyboard**: **Tab** puts focus on the first item; **Tab** or the **arrows** move between items; **Space** or **Enter** activates one; **Up** and **Down** leave the carousel for the next element (such as Show all); the container itself never takes focus ([initial focus](../sources/m3/components_carousel.md#initial-focus), [keyboard navigation](../sources/m3/components_carousel.md#keyboard-navigation)).
-- **Accessible name**: the container's label reads the number of items and which one is focused ([labeling elements](../sources/m3/components_carousel.md#labeling-elements)).
+- **Accessible name**: the container has the **container** role and a label; each item's label says which item it is and how many there are ([labeling elements](../sources/m3/components_carousel.md#labeling-elements)).
 
 ## Dialogs
+
+Token tables on the site (*site tokens*): [Dialog - Basic](../sources/m3/components_dialogs.md#tokens-dialog---basic-mdcompdialog), [Dialog - Full screen](../sources/m3/components_dialogs.md#tokens-dialog---full-screen-mdcompfull-screen-dialog).
 
 | Part | Basic dialog |
 | --- | --- |
@@ -127,7 +137,7 @@ Items are vertically centred (centred in full-screen); large and medium items ar
 - **One task per dialog**; surfaces behind a dialog get a **scrim** ([dialogs](../sources/m3/components_dialogs.md), [container and scrim](../sources/m3/components_dialogs.md#container-and-scrim)).
 - **Headline**: a brief, clear statement or question; **no apologies, no "Warning!", no "Are you sure?"**. It may wrap to a second line; in a full-screen dialog a long or variable headline (translations) goes in the content area, not the app bar ([headline](../sources/m3/components_dialogs.md#headline-optional)).
 - **Buttons** at the **trailing edge**, the **confirming action nearest the edge**, the dismissing one before it. **At most two**: one alone only to acknowledge; two means confirm and dismiss. A confirming action may be disabled until a choice is made; **a dismissing action never is**. **No third action** (Learn more): expand inline instead. Stacked buttons put the confirming one on top ([buttons](../sources/m3/components_dialogs.md#buttons)).
-- **Full-screen dialog**: for a series of tasks (a new calendar event), forms with keyboard input, changes not saved instantly, or content that opens more dialogs. **Compact only**; medium and up use a basic dialog. Save confirms; the close X (the app bar's only navigation) or Cancel dismisses, and closing with unsaved changes asks in a basic dialog. The confirm label says what happens (Send, Create), never Done, OK or Close; **its confirm button is never disabled**, and a basic dialog follows it only when the action fails. It's the only dialog other dialogs or menus may open over; a FAB opens it with a container transform ([saving selections](../sources/m3/components_dialogs.md#saving-selections), [confirmation](../sources/m3/components_dialogs.md#confirmation), [dialog windows](../sources/m3/components_dialogs.md#dialog-windows), [full-screen dialog](../sources/m3/components_dialogs.md#full-screen-dialog), [navigation](../sources/m3/components_dialogs.md#navigation)). Sizes: corners 0, at most 560 wide; header 56 with a start-aligned headline and a 24 close icon; a bottom action bar 56 high across the full width; dividers 1; 24 padding at the top and sides, 8 between elements ([full-screen dialog measurements](../sources/m3/components_dialogs.md#full-screen-dialog-measurements)).
+- **Full-screen dialog**: for a series of tasks (a new calendar event), forms with keyboard input, changes not saved instantly, or content that opens more dialogs. **Compact only**; medium and up use a basic dialog. Save confirms; the close X (the app bar's only navigation) or Cancel dismisses, and closing with unsaved changes asks in a basic dialog. The confirm label says what happens (Send, Create), never Done, OK or Close; **its confirm button is never disabled**, and a basic dialog follows it only when the action fails. It's the only dialog other dialogs or menus may open over; a FAB opens it with a container transform ([saving selections](../sources/m3/components_dialogs.md#saving-selections), [confirmation](../sources/m3/components_dialogs.md#confirmation), [dialog windows](../sources/m3/components_dialogs.md#dialog-windows), [full-screen dialog](../sources/m3/components_dialogs.md#full-screen-dialog), [navigation](../sources/m3/components_dialogs.md#navigation)). Sizes: corners 0, at most 560 wide; header 56 with a start-aligned headline and a 24 close icon; a bottom action bar 56 high across the full width; dividers 1; 24 padding at the top and sides, 8 between elements ([full-screen dialog measurements](../sources/m3/components_dialogs.md#full-screen-dialog-measurements)). Colours (*site tokens* `md.comp.full-screen-dialog`): container and header `surface`, elevation 0; on scroll the header turns `surface-container` at elevation 2; headline `on-surface` title large; close icon 24 `on-surface`; the confirm action `primary` label large. The page's colour list starts with `surface-container-high` instead ([full-screen dialog color](../sources/m3/components_dialogs.md#full-screen-dialog-color)).
 - **Errors**: field errors inline, all at once; general errors (network) in a basic dialog when confirming fails ([error messages](../sources/m3/components_dialogs.md#error-messages)).
 - **Position**: centred by default; on larger windows it may be placed elsewhere, at least **56** from the window's edges; never partly off screen or covered ([adaptive design](../sources/m3/components_dialogs.md#expanded-breakpoint), [position](../sources/m3/components_dialogs.md#position)).
 - **Scrolling**: avoid it; if needed, the title stays at the top and the buttons at the bottom; the dialog never scrolls with the page behind it ([scrolling](../sources/m3/components_dialogs.md#scrolling)).
@@ -136,6 +146,8 @@ Items are vertically centred (centred in full-screen); large and medium items ar
 - **Accessible name**: the headline; on the web a basic dialog has the **alertdialog** role; its buttons and fields are named by their own rules ([labeling elements](../sources/m3/components_dialogs.md#labeling-elements)).
 
 ## Bottom sheets
+
+Token tables on the site (*site tokens*): [Sheets - Bottom](../sources/m3/components_bottom-sheets.md#tokens-sheets---bottom-mdcompsheetbottom).
 
 | Part | Value |
 | --- | --- |
@@ -155,10 +167,12 @@ Items are vertically centred (centred in full-screen); large and medium items ar
 
 ## Side sheets
 
+Token tables on the site (*site tokens*): [Sheets - Side](../sources/m3/components_side-sheets.md#tokens-sheets---side-mdcompsheetside).
+
 - **Standard**: supplementary content or actions beside the main content (filters, details), mostly on **medium and expanded** windows; stays while the content is used, and the content area shrinks to make room. **Modal** on compact; it must be closed to use the content ([side sheets → usage](../sources/m3/components_side-sheets.md#usage), [adaptive design](../sources/m3/components_side-sheets.md#adaptive-design)).
 - At the **trailing edge** (left in RTL), full height, fixed width (**400** max as a third pane, [foundations → layout](../foundations/layout.md#panes)); may be inset **16** from the edges, no more ([usage](../sources/m3/components_side-sheets.md#usage)).
 - **A close affordance (a close icon button) is always present** (the accessibility tab requires it; the anatomy calls it highly recommended); a back button for a second level; a divider between action buttons and content, or between the user's and the system's content; action buttons (Save, Edit) get emphasis by elevation, fill and tone ([anatomy](../sources/m3/components_side-sheets.md#anatomy), [interaction & style](../sources/m3/components_side-sheets.md#interaction--style)).
-- **Colours**: standard `surface`, modal `surface-container-low` with a scrim; modal corners **16**; text and icons `on-surface-variant`, divider `outline-variant` ([standard side sheet color](../sources/m3/components_side-sheets.md#standard-side-sheet-color), [modal side sheet color](../sources/m3/components_side-sheets.md#modal-side-sheet-color), [differences from M2](../sources/m3/components_side-sheets.md#differences-from-m2)).
+- **Colours**: standard `surface`, modal `surface-container-low` with a scrim; modal corners **16** on the side facing the content, a detached sheet 16 all round; headline `on-surface-variant` title large; text and icons `on-surface-variant`, divider `outline-variant` (the page; the site's token table gives the divider `outline`). The token table also gives a docked width of **256**, against the 400 maximum on the page (*site tokens* `md.comp.sheet.side`) ([standard side sheet color](../sources/m3/components_side-sheets.md#standard-side-sheet-color), [modal side sheet color](../sources/m3/components_side-sheets.md#modal-side-sheet-color), [differences from M2](../sources/m3/components_side-sheets.md#differences-from-m2)).
 - A modal sheet on small screens may become a standard one on larger screens; the width has a default but can change with the layout; **in RTL it sits at the left edge**, all elements reversed ([content](../sources/m3/components_side-sheets.md#content-optional), [adaptive design](../sources/m3/components_side-sheets.md#adaptive-design), [RTL language support](../sources/m3/components_side-sheets.md#rtl-language-support)).
 - **Padding**: 24 at the start and end (16 at the start before a leading icon), 12 between the top elements ([side sheets → standard side sheet measurements](../sources/m3/components_side-sheets.md#standard-side-sheet-measurements), [modal side sheet measurements](../sources/m3/components_side-sheets.md#modal-side-sheet-measurements)).
 - **Bottom actions**: 72 high, 16 above and 24 below, aligned to the **start** (left in left-to-right) ([side sheets → modal side sheet measurements](../sources/m3/components_side-sheets.md#modal-side-sheet-measurements)).

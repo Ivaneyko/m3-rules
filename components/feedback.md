@@ -1,8 +1,10 @@
 # Feedback: snackbar, tooltips, badges, progress and loading indicators
 
-Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)).
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)); *site tokens* marks the token tables on m3.material.io, in each page's Specs section.
 
 ## Snackbar
+
+Token tables on the site (*site tokens*): [Snackbars](../sources/m3/components_snackbar.md#tokens-snackbars-mdcompsnackbar).
 
 | Part | Value |
 | --- | --- |
@@ -26,6 +28,8 @@ Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 
 ## Tooltips
 
+Token tables on the site (*site tokens*): [Tooltip - Plain](../sources/m3/components_tooltips.md#tokens-tooltip---plain-mdcompplain-tooltip), [Tooltip - Rich](../sources/m3/components_tooltips.md#tokens-tooltip---rich-mdcomprich-tooltip).
+
 | Variant | Container | Text | Size |
 | --- | --- | --- | --- |
 | Plain | `inverse-surface`, corners 4 | `inverse-on-surface`, body small | at least 24 high, 8 padding (the page); *tokens*: 8 at the sides, 4 top and bottom, 40–320 wide, 24–56 high, 4 from its element |
@@ -42,6 +46,8 @@ Sources read: 2026-12-20 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 - **Accessibility**: role **tooltip**; elements inside are named by their own rules; **Tab** reaches a rich tooltip's button, **Space** or **Enter** activates it ([labeling elements](../sources/m3/components_tooltips.md#labeling-elements), [keyboard navigation](../sources/m3/components_tooltips.md#keyboard-navigation)).
 
 ## Badges
+
+Token tables on the site (*site tokens*): [Badges](../sources/m3/components_badges.md#tokens-badges-mdcompbadge).
 
 | Variant | Size | Colour |
 | --- | --- | --- |
@@ -69,6 +75,8 @@ Both fully rounded (*tokens* `BadgeTokens`). From the icon's top trailing corner
 
 ### Progress indicators
 
+Token tables on the site (*site tokens*): [Progress Indicator - Common](../sources/m3/components_progress-indicators.md#tokens-progress-indicator---common-mdcompprogress-indicator), [Progress indicator - Linear](../sources/m3/components_progress-indicators.md#tokens-progress-indicator---linear-mdcompprogress-indicatorlinear), [Progress indicator - Circular](../sources/m3/components_progress-indicators.md#tokens-progress-indicator---circular-mdcompprogress-indicatorcircular), [[Deprecated] Progress indicator - Circular](../sources/m3/components_progress-indicators.md#tokens-deprecated-progress-indicator---circular-mdcompcircular-progress-indicator), [[Deprecated] Progress indicator - Linear](../sources/m3/components_progress-indicators.md#tokens-deprecated-progress-indicator---linear-mdcomplinear-progress-indicator).
+
 | Part | Linear | Circular |
 | --- | --- | --- |
 | Size | 4 high (10 with the wave) | 40 (48 with the wave) |
@@ -77,7 +85,7 @@ Both fully rounded (*tokens* `BadgeTokens`). From the icon's top trailing corner
 
 (*tokens* `LinearProgressIndicatorTokens`, `CircularProgressIndicatorTokens`, `ProgressIndicatorTokens`)
 
-A linear indicator fills the width of what it sits in, inset at least **4** at each end, and **never sits in an element smaller than 40**. A circular one is **24–240**, the very large sizes only on large and extra-large windows, the wave scaling with it. Track thickness is 4 by default and configurable in Expressive ([measurements](../sources/m3/components_progress-indicators.md#measurements), [large screens](../sources/m3/components_progress-indicators.md#large-screens), [configurations](../sources/m3/components_progress-indicators.md#configurations)).
+The wave (*tokens*): linear amplitude 3 and wavelength 40 (20 when indeterminate); circular amplitude 1.6 and wavelength 15. A linear indicator fills the width of what it sits in, inset at least **4** at each end, and **never sits in an element smaller than 40**. A circular one is **24–240**, the very large sizes only on large and extra-large windows, the wave scaling with it. Track thickness is 4 by default and configurable in Expressive ([measurements](../sources/m3/components_progress-indicators.md#measurements), [large screens](../sources/m3/components_progress-indicators.md#large-screens), [configurations](../sources/m3/components_progress-indicators.md#configurations)).
 
 - **One indicator for a group** of loading items, not one each ([usage](../sources/m3/components_progress-indicators.md#usage)).
 - **Linear** along the edge of what loads (the top of the page for the whole page, the expanding edge of a card); **circular** centred on what loads, or in the empty space where new items will appear, **never over existing content** ([placement](../sources/m3/components_progress-indicators.md#placement)).
@@ -90,6 +98,8 @@ A linear indicator fills the width of what it sits in, inset at least **4** at e
 - **Accessible name**: role **progressbar**, named by the process and what it affects (Loading news article, Refreshing page) ([labeling elements](../sources/m3/components_progress-indicators.md#labeling-elements)).
 
 ### Loading indicator
+
+Token tables on the site (*site tokens*): [Loading indicator](../sources/m3/components_loading-indicator.md#tokens-loading-indicator-mdcomploading-indicator).
 
 | Part | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Right-to-left (RTL)
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). Arabic, Hebrew, Farsi and Urdu read right to left; a layout supports both directions by **mirroring** ([bidirectionality & RTL](../sources/m3/foundations_layout_bidirectionality-rtl.md)).
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Arabic, Hebrew, Farsi and Urdu read right to left; a layout supports both directions by **mirroring** ([bidirectionality & RTL](../sources/m3/foundations_layout_bidirectionality-rtl.md)).
 
 ## Mirroring
 
@@ -15,7 +15,7 @@ Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). Arabic, Hebrew, F
 
 | Mirrors | Stays as in LTR |
 | --- | --- |
-| Directional icons (back, forward, arrows in app bars) | Media controls for audio and video, always |
+| Directional icons (back, forward, send, arrows in app bars); the help icon in some languages (Urdu, Persian) | Media controls for audio and video, always |
 | Linear progress indicators and linear time | In **Hebrew**: timelines, media controls and linear progress |
 | | Clocks (still clockwise), clock icons, circular refresh icons, clockwise progress arrows; circular representations of time |
 

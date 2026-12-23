@@ -1,6 +1,6 @@
 # Shape
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
 
 ## The corner radius scale
 
@@ -44,7 +44,7 @@ Every rectangular shape in a component (buttons, carousels, dialogs…) takes a 
 ## Expressive shapes and morphing
 
 - M3 Expressive adds a library of **35 shapes** and **shape morphing** between them ([M3 Expressive update](../sources/m3/styles_shape.md#m3-expressive-update)).
-- **On the web the shape library and morph API aren't available**; they exist for Jetpack Compose ([using shape morph](../sources/m3/styles_shape.md#using-shape-morph)). Material itself uses morphing in the standard button group and the loading indicator ([same](../sources/m3/styles_shape.md#using-shape-morph)).
+- **On the web the shape library and morph API aren't available**; they exist for Jetpack Compose ([using shape morph](../sources/m3/styles_shape.md#using-shape-morph)). Material itself uses morphing in the standard button group and the loading indicator. Morphing uses the **expressive motion scheme** by default and can switch to the standard one ([same](../sources/m3/styles_shape.md#using-shape-morph); [motion](motion.md#springs-components)).
 - Use morphing to communicate states (a selected button), actions in progress (loading, someone typing) and changes in the environment ([morph shapes to connect function and feeling](../sources/m3/styles_shape.md#morph-shapes-to-connect-function-and-feeling)).
 - Shapes aren't symbols: don't give one shape a fixed meaning ([shape is versatile, not semantic](../sources/m3/styles_shape.md#shape-is-versatile-not-semantic)).
 - **Use abstract shapes sparingly**, mostly for imagery, avatars and decoration; never at the cost of clarity, and never for text-heavy containers ([use abstract shapes sparingly](../sources/m3/styles_shape.md#use-abstract-shapes-sparingly), [using the shape library](../sources/m3/styles_shape.md#using-the-shape-library)).

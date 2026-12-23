@@ -2,318 +2,271 @@
 
 slug: side-sheets  |  updated: 2026-07-28T07:57:43.329Z
 
-<!-- section: Overview -->
+## Overview
 
--
-Use side sheets to provide optional content and actions without interrupting the main content
+- Use side sheets to provide optional content and actions without interrupting the main content
+- Two variants: standard and modal
+- People can navigate to another region within the sheet
+- Side sheets can contain a back icon for navigation
 
--
-Two variants: standard and modal
+> **Figure:** Standard side sheet; Modal side sheet *(Picture: The 2 variants of side sheets.)*
 
--
-People can navigate to another region within the sheet
+### Availability & resources
 
--
-Side sheets can contain a back icon for navigation
+### Differences from M2
 
-_footer: - Standard side sheet - Modal side sheet_
-_altText: The 2 variants of side sheets._
+- Right-to-left (RTL) language support with left side sheet
+- Color: New color mappings and compatibility with dynamic color
+- Shape: Modal side sheets have a 16dp corner radius
 
-## Availability & resources
+> **Figure:** Side sheets have new color mappings to support dynamic color *(Picture: A modal side sheet showing the 16dp corner radius.)*
 
-## Differences from M2
+## Specs
 
--
-Right-to-left (RTL) language support with left side sheet
-
--
-Color: New color mappings and compatibility with dynamic color
-
--
-Shape: Modal side sheets have a 16dp corner radius
-
-_footer: Side sheets have new color mappings to support dynamic color_
-_altText: A modal side sheet showing the 16dp corner radius._
-
-<!-- section: Specs -->
-
-## Tokens & specs
+### Tokens & specs
 
 Browse the component elements, attributes, tokens, and their values. [Learn more about design tokens](/m3/pages/design-tokens/overview)
 
-## Standard side sheet
+#### Tokens: Sheets - Side (`md.comp.sheet.side`)
 
-_footer: - Divider (optional) - Headline - Container - Close icon button_
-_altText: 4 elements of a standard side sheet._
+| State / part | Token | Value (web, light, default contrast) |
+| --- | --- | --- |
+| Enabled / Container | `docked.modal.container.color` | `md.sys.color.surface-container-low` |
+| Enabled / Container | `docked.standard.container.color` | `md.sys.color.surface` |
+| Enabled / Container | `docked.modal.container.elevation` | `md.sys.elevation.level1` = 1dp |
+| Enabled / Container | `docked.standard.container.elevation` | `md.sys.elevation.level0` = 0dp |
+| Enabled / Container | `docked.container.height` | 100% |
+| Enabled / Container | `docked.container.shape` | `md.sys.shape.corner.none` = 0dp |
+| Enabled / Container | `detached.container.shape` | `md.sys.shape.corner.large` = 16dp |
+| Enabled / Container | `docked.container.width` | 256dp |
+| Enabled / Container | `docked.modal.container.shape` | `md.sys.shape.corner.large.start` = corners 16dp 0dp 0dp 16dp (top-left, top-right, bottom-right, bottom-left) |
+| Enabled / Headline | `docked.headline.color` | `md.sys.color.on-surface-variant` |
+| Enabled / Headline | `docked.headline.font` | `md.sys.typescale.title-large.font` |
+| Enabled / Headline | `docked.headline.line-height` | `md.sys.typescale.title-large.line-height` = 28pt |
+| Enabled / Headline | `docked.headline.size` | `md.sys.typescale.title-large.size` = 22pt |
+| Enabled / Headline | `docked.headline.tracking` | `md.sys.typescale.title-large.tracking` = 0pt |
+| Enabled / Headline | `docked.headline.weight` | `md.sys.typescale.title-large.weight` = 400 |
+| Enabled / Headline | `docked.headline.type` | `md.comp.sheet.side.docked.headline.font` = 22/28 400 |
+| Enabled / Divider | `docked.divider.color` | `md.sys.color.outline` |
+| Hovered / Label text | `docked.action.hover.label-text.color` | `md.sys.color.primary` |
+| Hovered / State layer | `docked.action.hover.state-layer.color` | `md.sys.color.primary` |
+| Hovered / State layer | `docked.action.hover.state-layer.opacity` | `md.sys.state.hover.state-layer-opacity` = 0.08 |
+| Focused / Focus indicator | `docked.focus.indicator.color` | `md.sys.color.secondary` |
+| Focused / Focus indicator | `docked.focus.indicator.thickness` | `md.sys.state.focus-indicator.thickness` = 3dp |
+| Focused / Focus indicator | `docked.focus.indicator.outline.offset` | `md.sys.state.focus-indicator.outer-offset` = 2dp |
+| Focused / Label text | `docked.action.focus.label-text.color` | `md.sys.color.primary` |
+| Focused / State layer | `docked.action.focus.state-layer.color` | `md.sys.color.primary` |
+| Focused / State layer | `docked.action.focus.state-layer.opacity` | `md.sys.state.focus.state-layer-opacity` = 0.1 |
+| Pressed (ripple) / Label text | `docked.action.pressed.label-text.color` | `md.sys.color.primary` |
+| Pressed (ripple) / State layer | `docked.action.pressed.state-layer.color` | `md.sys.color.primary` |
+| Pressed (ripple) / State layer | `docked.action.pressed.state-layer.opacity` | `md.sys.state.pressed.state-layer-opacity` = 0.1 |
 
-### Standard side sheet color
+*2 deprecated tokens left out.*
 
-Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. [Learn more about design tokens](/m3/pages/design-tokens/overview/)
+### Standard side sheet
 
-_footer: Side sheet color roles used for light and dark themes:  - Outline variant - On surface variant - Surface - On surface variant_
-_altText: 4 color roles applied to a side sheet in light and dark themes._
+> **Figure:** Divider (optional); Headline; Container; Close icon button *(Picture: 4 elements of a standard side sheet.)*
 
-### Standard side sheet measurements
+#### Standard side sheet color
 
-_footer: Side sheet padding and size measurements_
-_altText: Standard side sheet padding and size measurements._
+> **Figure:** Side sheet color roles used for light and dark themes: Outline variant; On surface variant; Surface; On surface variant *(Picture: 4 color roles applied to a side sheet in light and dark themes.)*
 
-Attribute
- | Value
- |
-Start/end padding
- | 24dp |
-Padding between top elements
- | 12dp |
-Bottom actions height
- | 72dp |
-Bottom actions top padding
- | 16dp |
-Bottom actions bottom padding
- | 24dp |
-Bottom actions alignment (horizontal)
- | Left |
-Max-width
- | 400dp |
-Margins (when detached)
- | 16dp |
+#### Standard side sheet measurements
 
-## Modal side sheet
+> **Figure:** Side sheet padding and size measurements *(Picture: Standard side sheet padding and size measurements.)*
 
-_footer: - Back icon button (optional) - Headline - Container - Close icon button - Divider (optional) - Action buttons (optional) - Scrim_
-_altText: 7 elements of a modal side sheet._
+| Attribute | Value |
+| --- | --- |
+| Start/end padding | 24dp |
+| Padding between top elements | 12dp |
+| Bottom actions height | 72dp |
+| Bottom actions top padding | 16dp |
+| Bottom actions bottom padding | 24dp |
+| Bottom actions alignment (horizontal) | Left |
+| Max-width | 400dp |
+| Margins (when detached) | 16dp |
 
-### Modal side sheet color
+### Modal side sheet
 
-Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. [Learn more about design tokens](/m3/pages/design-tokens/overview/).
+> **Figure:** Back icon button (optional); Headline; Container; Close icon button; Divider (optional); Action buttons (optional); Scrim *(Picture: 7 elements of a modal side sheet.)*
 
-_footer: Side sheet color roles used for light and dark themes:  - On surface variant  - On surface variant  - Surface container low  - On surface variant_
-_altText: 4 color roles applied to a modal side sheet in light and dark themes._
+#### Modal side sheet color
 
-### Modal side sheet measurements
+> **Figure:** Side sheet color roles used for light and dark themes: On surface variant; On surface variant; Surface container low; On surface variant *(Picture: 4 color roles applied to a modal side sheet in light and dark themes.)*
 
-_footer: Modal side sheet padding and size measurements_
+#### Modal side sheet measurements
 
-Attribute
- | Value
- |
-Start/end padding
- | 24dp |
-Start padding with icon | 16dp |
-Padding between top elements | 12dp |
-Bottom actions height
- | 72dp |
-Bottom actions top padding
- | 16dp |
-Bottom actions bottom padding | 24dp |
-Bottom actions alignment (horizontal)
- | Left |
-Max-width
- | 400dp |
-Margins (when detached)
- | 16dp |
+> **Figure:** Modal side sheet padding and size measurements
 
-<!-- section: Guidelines -->
+| Attribute | Value |
+| --- | --- |
+| Start/end padding | 24dp |
+| Start padding with icon | 16dp |
+| Padding between top elements | 12dp |
+| Bottom actions height | 72dp |
+| Bottom actions top padding | 16dp |
+| Bottom actions bottom padding | 24dp |
+| Bottom actions alignment (horizontal) | Left |
+| Max-width | 400dp |
+| Margins (when detached) | 16dp |
 
-_footer: - Standard side sheet - Modal side sheet_
-_altText: Side by side comparison of a standard and a modal side sheet._
+## Guidelines
 
-## Usage
+> **Figure:** Standard side sheet; Modal side sheet *(Picture: Side by side comparison of a standard and a modal side sheet.)*
 
-Standard side sheets are supplementary surfaces used mostly in medium to expanded breakpoints, like tablet and desktop. They provide a consistent and predictable surface for contextual actions and information.
+### Usage
 
-Standard side sheets display content that complements the screen’s primary content. They remain visible while people interact with primary content.
+Standard side sheets are supplementary surfaces used mostly in medium to expanded breakpoints, like tablet and desktop. They provide a consistent and predictable surface for contextual actions and information.
+
+Standard side sheets display content that complements the screen’s primary content. They remain visible while people interact with primary content.
 
 Common uses include:
 
--
-Displaying a list of actions that affect the screen’s primary content, such as filters
+- Displaying a list of actions that affect the screen’s primary content, such as filters
+- Displaying supplemental content and features
 
--
-Displaying supplemental content and features
+> **Figure:** Information about a photo in a standard side sheet *(Picture: Standard side sheet showing supplementary information about a photo.)*
 
-_footer: Information about a photo in a standard side sheet_
-_altText: Standard side sheet showing supplementary information about a photo._
-
-Modal side sheets are preferred in compact breakpoints, like mobile, due to limited screen size. 
+Modal side sheets are preferred in compact breakpoints, like mobile, due to limited screen size.
 
 They can display the same kinds of content as standard side sheets, but must be dismissed in order to interact with the underlying content.
 
-_footer: Modal side sheet with filter controls_
-_altText: Modal side sheet showing filter controls._
+> **Figure:** Modal side sheet with filter controls *(Picture: Modal side sheet showing filter controls.)*
 
-Side sheets have a fixed width and typically span the height of the screen. 
+Side sheets have a fixed width and typically span the height of the screen.
 
 Their dimensions depend on how the app’s layout is subdivided into UI regions.
 
-_footer: Place side sheets along the edge of the screen, usually on the right side to avoid interference with any navigational components on the left edge. They can be slightly inset by 16dp._
-_altText: A modal sheet at the right of a screen, with the correct inset._
+> **Do:** Place side sheets along the edge of the screen, usually on the right side to avoid interference with any navigational components on the left edge. They can be slightly inset by 16dp. *(Picture: A modal sheet at the right of a screen, with the correct inset.)*
 
-_footer: Don’t inset a side sheet from the screen edges far beyond the recommended margin. This makes the sheet’s position and scroll behavior unclear, while obscuring primary content._
-_altText: A modal side sheet at the right of the screen with the wrong inset._
+> **Don't:** Don’t inset a side sheet from the screen edges far beyond the recommended margin. This makes the sheet’s position and scroll behavior unclear, while obscuring primary content. *(Picture: A modal side sheet at the right of the screen with the wrong inset.)*
 
-## Anatomy
+### Anatomy
 
-_footer: - Divider (optional) - Headline - Container - Close icon button_
-_altText: 4 elements of a standard side sheet._
+> **Figure:** Divider (optional); Headline; Container; Close icon button *(Picture: 4 elements of a standard side sheet.)*
 
-_footer: - Back icon button (optional) - Headline - Container - Close icon button - Divider (optional) - Action buttons (optional) - Scrim_
-_altText: 7 elements of a modal side sheet._
+> **Figure:** Back icon button (optional); Headline; Container; Close icon button; Divider (optional); Action buttons (optional); Scrim *(Picture: 7 elements of a modal side sheet.)*
 
-### Container
+#### Container
 
 Side sheet containers hold all side sheet elements. Their size is determined by the space those elements occupy.
- 
+
 The container is the only required element of a side sheet.
 
-_footer: - Container_
-_altText: A modal side sheet’s container._
+> **Figure:** Container *(Picture: A modal side sheet’s container.)*
 
-### Back icon button (optional)
+#### Back icon button (optional)
 
 Icon buttons can provide ways to exit a side sheet or move to a different experience.
 
 Because the primary content behind or beside a side sheet is always visible, it’s important to provide affordances for leaving a side sheet and returning to the primary content.
 
-_footer: - Back icon button_
-_altText: Back icon button on the upper left of a modal side sheet._
+> **Figure:** Back icon button *(Picture: Back icon button on the upper left of a modal side sheet.)*
 
-### Close icon button (optional)
+#### Close icon button (optional)
 
-A close affordance provides a consistent method for dismissing a side sheet. 
+A close affordance provides a consistent method for dismissing a side sheet.
 
 A close icon button is highly recommended, increases accessibility, and makes focused side sheets easier to close.
 
-_footer: - Close icon button_
-_altText: Close icon button on the upper right of a modal side sheet._
+> **Figure:** Close icon button *(Picture: Close icon button on the upper right of a modal side sheet.)*
 
-### Action buttons (optional)
+#### Action buttons (optional)
 
 Buttons represent actions available from a side sheet. Examples: **Save**, **Edit**, **Download**
 
 Use elevation, fill, and tone to call attention to specific actions.
 
-_footer: - Action buttons_
-_altText: Save and cancel buttons at the bottom of a modal side sheet._
+> **Figure:** Action buttons *(Picture: Save and cancel buttons at the bottom of a modal side sheet.)*
 
-### Divider (optional)
+#### Divider (optional)
 
-Dividers can separate different kinds of content and create distinct regions in a side sheet. 
+Dividers can separate different kinds of content and create distinct regions in a side sheet.
 
 Use a divider to separate:
 
--
-Action buttons from content
+- Action buttons from content
+- User-generated content from system-generated content
 
--
-User-generated content from system-generated content
+> **Figure:** Divider *(Picture: Horizontal divider on a modal side sheet.)*
 
-_footer: - Divider_
-_altText: Horizontal divider on a modal side sheet._
-
-### Content (optional)
+#### Content (optional)
 
 Side sheets can display a wide variety of content and layouts, ranging from a list of actions to supplemental content in a tabular layout.
 
-_footer: Form controls shown in a side sheet for app settings_
-_altText: 2 side sheets with different content displayed side by side._
+> **Figure:** Form controls shown in a side sheet for app settings *(Picture: 2 side sheets with different content displayed side by side.)*
 
-_footer: Modal side sheets on smaller screens can transition to standard side sheets at larger screen sizes_
-_altText: As a small screen changes to a larger size the modal side sheet transitions to a standard side sheet._
+> **Video:** Modal side sheets on smaller screens can transition to standard side sheets at larger screen sizes *(Picture: As a small screen changes to a larger size the modal side sheet transitions to a standard side sheet.)*
 
-## Adaptive design
+### Adaptive design
 
-Side sheets have a default width, but can be resized depending on the needs of the layout. 
+Side sheets have a default width, but can be resized depending on the needs of the layout.
 
 When a standard side sheet opens, the body area shrinks to accommodate the sheet’s width while maintaining a margin on the body’s trailing edge.
 
-_footer: Entrance of standard side sheets will cause the body area to adjust and accommodate the new content_
-_altText: Body area of a screen adjusts to accommodate entrance and exit of side sheet._
+> **Video:** Entrance of standard side sheets will cause the body area to adjust and accommodate the new content *(Picture: Body area of a screen adjusts to accommodate entrance and exit of side sheet.)*
 
-### RTL language support
+#### RTL language support
 
 In right-to-left (RTL) languages, side sheets should appear on the left edge of the window with all elements reversed.
 
-_footer: Side sheet elements are reversed in RTL languages_
-_altText: Side sheet along the left edge of a screen. All buttons and icons are reversed._
+> **Figure:** Side sheet elements are reversed in RTL languages *(Picture: Side sheet along the left edge of a screen. All buttons and icons are reversed.)*
 
-## Behavior
+### Behavior
 
-Side sheets can vertically scroll independent of the rest of the UI. 
+Side sheets can vertically scroll independent of the rest of the UI.
 
 This allows their scroll position and content to persist while the page is scrolled, and vice versa.
+
 Side sheets cannot scroll horizontally.
 
-_footer: Side sheets can vertically scroll internally when their content exceeds the screen height_
-_altText: Animation showing a side sheet being scrolled vertically to view all the options._
+> **Do:** Side sheets can vertically scroll internally when their content exceeds the screen height *(Picture: Animation showing a side sheet being scrolled vertically to view all the options.)*
 
-_footer: Don’t allow horizontal scrolling or lay out the side sheet in a way that suggests horizontal scrolling. A side sheet’s narrow width leaves limited space to fully view items._
-_altText: A side sheet appears to scroll horizontally._
+> **Don't:** Don’t allow horizontal scrolling or lay out the side sheet in a way that suggests horizontal scrolling. A side sheet’s narrow width leaves limited space to fully view items. *(Picture: A side sheet appears to scroll horizontally.)*
 
-### Predictive back
+#### Predictive back
 
-On Android, a gesture called [predictive back](https://github.com/material-components/material-components-android/blob/master/docs/foundations/PredictiveBack.md) allows a person to swipe left or right on the side sheet. 
+On Android, a gesture called [predictive back](https://github.com/material-components/material-components-android/blob/master/docs/foundations/PredictiveBack.md) allows a person to swipe left or right on the side sheet.
 
 When predictive back is used:
 
--
-The side sheet detaches from the top and bottom edges of the screen to signal it will close
-
--
-The previous screen is revealed in a preview
-
--
-The side sheet and its content always scales in the direction of the gesture
+- The side sheet detaches from the top and bottom edges of the screen to signal it will close
+- The previous screen is revealed in a preview
+- The side sheet and its content always scales in the direction of the gesture
 
 [Find a list of compatible components](/m3/pages/gestures#22462fb2-fbe8-4e0c-b3e7-9278bd18ea0d)
 
-_footer: Preview of the result of the gestures: release to commit, fling to commit, and cancel_
-_altText: Swiping to go back shows a preview of the previous screen._
+> **Video:** Preview of the result of the gestures: release to commit, fling to commit, and cancel *(Picture: Swiping to go back shows a preview of the previous screen.)*
 
-<!-- section: Accessibility -->
+## Accessibility
 
-## Use cases
+### Use cases
 
 People should be able to dismiss the side sheet using assistive technology.
 
-## Interaction & style
+### Interaction & style
 
 Material requires that a close affordance, such as a close icon button, is always present within a side sheet.
 
-_footer: A close icon button makes the side sheet easy to dismiss_
-_altText: Side sheet correctly designed with close icon in upper right corner._
+> **Do:** A close icon button makes the side sheet easy to dismiss *(Picture: Side sheet correctly designed with close icon in upper right corner.)*
 
-_footer: Without a close icon button, people can’t predict the opening and closing flow of side sheets, or know if the sheet is transient or permanent_
-_altText: Side sheet incorrectly designed with no close icon button._
+> **Don't:** Without a close icon button, people can’t predict the opening and closing flow of side sheets, or know if the sheet is transient or permanent *(Picture: Side sheet incorrectly designed with no close icon button.)*
 
-## Initial focus
+### Initial focus
 
 Actions within a side sheet can be focused by tab order using a keyboard or switch control.
 
-_footer: Visible focus shown on the available actions within a side sheet:  - Headline - Close - Cancel - Save_
-_altText: Side sheet diagram showing the focus order of headline, close, save, cancel._
+> **Figure:** Visible focus shown on the available actions within a side sheet: Headline; Close; Cancel; Save *(Picture: Side sheet diagram showing the focus order of headline, close, save, cancel.)*
 
-## Keyboard navigation
+### Keyboard navigation
 
-Keys
- |
-Actions
- |
+| Keys | Actions |
+| --- | --- |
+| **Tab** | Focus lands on (non-disabled) icon button |
+| **Space** or **Enter** | Activates the (non-disabled) icon button |
 
-**Tab**
- |
-Focus lands on (non-disabled) icon button
-
- |
-
-**Space** or **Enter**
- |
-Activates the (non-disabled) icon button
- |
-
-## Labeling
+### Labeling
 
 The accessibility role for a side sheet is **Dialog**.
 
-_footer: The role for side sheets is **Dialog**_
-_altText: Side sheet showing the accessibility role as dialog._
+> **Figure:** The role for side sheets is **Dialog** *(Picture: Side sheet showing the accessibility role as dialog.)*

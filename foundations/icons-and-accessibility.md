@@ -1,13 +1,13 @@
 # Icons and accessibility
 
-Sources read: 2026-11-20 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
+Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
 
 ## Icons
 
 - **Material Symbols** are the default, in three styles: **outlined** (light, for dense UIs), **rounded** (pairs with heavier type and curved brands) and **sharp** (straight corners, legible small). Legacy Material Icons still exist but have no variable axes ([icons → styles](../sources/m3/styles_icons.md#icon--material-symbol-styles)).
 - **Sizes**: **24dp** standard; also **20dp** (desktop, dense layouts), **40dp and 48dp** (beside display or headline type, larger screens) ([icon sizes and layout](../sources/m3/styles_icons.md#icon-sizes-and-layout)). A component sets its own icon size; it's in the component file.
 - **Four axes** ([customizing symbols](../sources/m3/styles_icons.md#customizing-symbols)):
-  - **Weight** 100–700. **At 24dp, at least 200.** Apply one weight consistently; don't mix weights ([weight](../sources/m3/styles_icons.md#weight)).
+  - **Weight** 100–700, **400 (regular, a 2dp stroke) recommended**. **At 24dp, at least 200.** Apply one weight consistently; don't mix weights ([weight and stroke](../sources/m3/styles_icons.md#weight-and-stroke), [weight](../sources/m3/styles_icons.md#weight)).
   - **Fill** 0–1: shows a change of state, such as unselected (0) and selected (1) in a navigation bar ([fill](../sources/m3/styles_icons.md#fill)).
   - **Grade**: finer than weight. Default **0 for a dark icon on a light background, −25 for a light icon on a dark one**, to correct visual bleed; positive grade emphasises an active state; match a text font's grade when it has one ([grade](../sources/m3/styles_icons.md#grade)).
   - **Optical size** 20–48dp: keeps the stroke right as the icon scales, instead of scaling a 24dp vector ([optical sizes](../sources/m3/styles_icons.md#optical-sizes)).

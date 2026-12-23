@@ -43,13 +43,13 @@ Read this file, then **only the files your task touches**.
 M3 publishes exact values, and a plausible number that isn't M3's looks exactly like one that is.
 
 1. **Every value and every rule comes from a source in [sources/](sources/SNAPSHOT.md), never from memory.** A rule file links the source file it took each part from.
-2. **The order of sources**: the m3.material.io page (`sources/m3/`), then the Compose tokens (`sources/tokens/`) for values the page shows only in a picture. When they disagree, the rule says so and names both.
+2. **The order of sources**: the m3.material.io page's text and its token tables (the "Tokens" tables inside each page's Specs section in `sources/m3/`), then the Compose tokens (`sources/tokens/`) for what the site doesn't give, then the specs pictures. When they disagree, the rule says so and names both.
 3. **What the sources don't settle is written as open**, never filled in with a guess.
 4. **When a source changes**, `npm run refresh` takes a new snapshot; every rule file whose sources changed is checked again and gets a new `Sources read` date.
 
 ## Reading sources
 
-The rule files in `foundations/`, `components/` and `patterns/` answer a task; `sources/` (about 48,000 lines) is the evidence behind them, not something to read. In a project that uses these rules:
+The rule files in `foundations/`, `components/` and `patterns/` answer a task; `sources/` (about 45,000 lines) is the evidence behind them, not something to read. In a project that uses these rules:
 
 1. **Answer from the rule files.** Don't open `sources/` to repeat what a rule already says.
 2. **Ask before opening `sources/`.** When a rule leaves the question open, a value looks wrong, or no rule covers it, stop and ask the user first, naming the exact file and section and why: "The rules don't give the tabs divider's colour for dark mode. May I read `sources/m3/components_tabs.md` → *Primary tabs color*?" Wait for a yes.
