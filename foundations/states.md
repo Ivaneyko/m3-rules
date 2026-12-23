@@ -49,8 +49,15 @@ A card takes hover, focus and press only when it is **directly actionable** as a
 - **An unavailable FAB isn't shown disabled; it isn't shown at all** ([states → disabled](../sources/m3/foundations_interaction_states.md#disabled)).
 - The opacities come from each component's tokens ([component tokens](../sources/tokens/component-tokens.md)):
   - label and icon: **38%** in every component that has a disabled state;
-  - container: **10%** for buttons and icon buttons (filled, tonal, outlined, elevated, text); **12%** for the baseline chips' elevated and selected containers, and for a selected expressive chip in Compose (the site's token table gives that one **10%**); **4%** for a filled text field; **38%** for elevated and filled cards, checkboxes and selected list and menu items;
-  - outline: **12%** for the outlined text field, the outlined card and the baseline chips; **10%** for an unselected expressive chip; the outlined button and outlined icon button keep `outline-variant` with no opacity of their own.
+  - container:
+    - **10%** for buttons and icon buttons (filled, tonal, outlined, elevated, text);
+    - **12%** for the baseline chips' elevated and selected containers, and for a selected expressive chip in Compose (the site's token table gives that one **10%**);
+    - **4%** for a filled text field;
+    - **38%** for elevated and filled cards, checkboxes, and selected list and menu items;
+  - outline:
+    - **12%** for the outlined text field, the outlined card and the baseline chips;
+    - **10%** for an unselected expressive chip;
+    - the outlined button and outlined icon button keep `outline-variant`, with no opacity of their own.
   - The colour is usually `on-surface`; a button's disabled label is `on-surface-variant` (its icon `on-surface`).
   - So "disabled container at 12%" is not one value for every component: take it from the component's own tokens.
 
@@ -61,12 +68,17 @@ A card takes hover, focus and press only when it is **directly actionable** as a
 - **Pressed** is high emphasis and shown by a **ripple**. Buttons and cards may also rise in elevation while pressed. Only one element is pressed at a time ([states → pressed](../sources/m3/foundations_interaction_states.md#pressed)).
 - **Dragged** is low emphasis, so it doesn't distract from the task; list items, chips and cards may rise in elevation. Only one element is dragged at a time ([states → dragged](../sources/m3/foundations_interaction_states.md#dragged)).
 
-**The keyboard focus indicator** (*site tokens*, in every component's token table): `md.sys.state.focus-indicator.thickness` **3dp**, colour **`secondary`** (`focus.indicator.color`), drawn **2dp outside** the element (`md.sys.state.focus-indicator.outer-offset`). Lists, menus, the navigation bar and drawer, tabs and text fields draw it **3dp inside** instead (`inner-offset`, −3dp), and the expressive text field's ring is `primary` ([inputs → text fields](../components/inputs.md#text-fields)). On the web that is `outline: 3px solid` in the `secondary` role with `outline-offset: 2px`, or `-3px` for those components.
+**The keyboard focus indicator** (*site tokens*, in every component's token table):
+
+- **3dp** thick (`md.sys.state.focus-indicator.thickness`), colour **`secondary`** (`focus.indicator.color`), drawn **2dp outside** the element (`md.sys.state.focus-indicator.outer-offset`).
+- Lists, menus, the navigation bar and drawer, tabs and text fields draw it **3dp inside** instead (`inner-offset`, −3dp).
+- The expressive text field's ring is `primary` ([inputs → text fields](../components/inputs.md#text-fields)).
+- On the web: `outline: 3px solid` in the `secondary` role with `outline-offset: 2px`, or `-3px` for the components that draw it inside.
 
 ## Selection
 
 - Selection is shown by **a check mark, a checkbox, a change in surface colour, or a combination** ([selection → selection indicators](../sources/m3/foundations_interaction_selection.md#selection-indicators)).
 - Components that can be selected: cards, checkboxes, chips, data tables, icon buttons, list items, menu items, pickers, radio buttons, segmented buttons, sliders, switches ([same](../sources/m3/foundations_interaction_selection.md#selection-indicators)).
 - The navigation bar, navigation drawer, navigation rail and tabs show the selected item with an **active indicator**, and **only one item is selected at a time** ([same](../sources/m3/foundations_interaction_selection.md#selection-indicators)).
-- **Touch**: enter selection mode with a long press or a shortcut (tapping an item's avatar); tap more items to add them; tap selected items, or an action in the toolbar, to leave. Long press and drag selects several at once, unless that gesture already moves items ([selection → types of selection](../sources/m3/foundations_interaction_selection.md#types-of-selection)).
+- **Touch**: enter selection mode with a long press or a shortcut, such as tapping an item's avatar. Tap more items to add them. Tap the selected items, or an action in the toolbar, to leave. Long press and drag selects several at once, unless that gesture already moves items ([selection → types of selection](../sources/m3/foundations_interaction_selection.md#types-of-selection)).
 - **Desktop**: when selection is the main task, checkboxes are always visible. When it's secondary, an item's checkbox appears on hover, and all of them appear once one item is selected ([selection → click](../sources/m3/foundations_interaction_selection.md#click)).

@@ -44,7 +44,7 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). This file picks w
 ## Waits
 
 - **By length**: nothing under 200 ms; a loading indicator for 200 ms – 5 s; a progress indicator beyond 5 s, and consider letting people leave the page ([feedback → progress and loading indicators](../components/feedback.md#progress-and-loading-indicators)).
-- **Where**: a linear indicator along the edge of what loads (the top of the page for the whole page); a circular or loading indicator centred on what loads or in the empty space where new items appear, **never over existing content**; one indicator for a group, not one per item ([progress indicators → placement](../sources/m3/components_progress-indicators.md#placement), [loading indicator → placement](../sources/m3/components_loading-indicator.md#placement), [progress indicators → usage](../sources/m3/components_progress-indicators.md#usage)).
+- **Where**: a linear indicator along the edge of what loads (the top of the page for the whole page). A circular or loading indicator centred on what loads, or in the empty space where new items appear, **never over existing content**. One indicator for a group, not one per item ([progress indicators → placement](../sources/m3/components_progress-indicators.md#placement), [loading indicator → placement](../sources/m3/components_loading-indicator.md#placement), [progress indicators → usage](../sources/m3/components_progress-indicators.md#usage)).
 - **In a button** after it's pressed: a circular indicator in the button's content colour, with no track; not on every button in a list ([progress indicators in buttons](../sources/m3/components_progress-indicators.md#progress-indicators-in-buttons)).
 
 ## Writing the message

@@ -37,13 +37,20 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` 
 ## Focus and keyboard
 
 - Every task works with **Tab, the arrow keys and other common keys**. Keep the **default tab order** (the DOM: left to right, top to bottom) unless a journey needs special handling ([focus order & key traversal](../sources/m3/foundations_designing.md#focus-order--key-traversal), [use defaults](../sources/m3/foundations_designing.md#use-defaults)).
-- Define the **initial focus** of a screen (on the element for the most common goal) and of components with several interactive parts. **A dialog takes focus when it opens, and focus returns to the element that opened it when it closes** ([2. define initial focus](../sources/m3/foundations_designing.md#2-define-initial-focus-and-component-level-focus)).
-- **Tab** moves between interactive elements (Shift+Tab back); **arrow keys** move inside a component (menu items, cells); **Enter** activates a link or button or submits a form. A group of related controls may be one tab stop, traversed with the arrows ([3. define any atypical key traversal](../sources/m3/foundations_designing.md#3-define-any-atypical-key-traversal-through-the-page-and-components)).
+- Define the **initial focus** of a screen, on the element for the most common goal. Do the same for components with several interactive parts ([2. define initial focus](../sources/m3/foundations_designing.md#2-define-initial-focus-and-component-level-focus)).
+- **A dialog takes focus when it opens. When it closes, focus returns to the element that opened it** ([same](../sources/m3/foundations_designing.md#2-define-initial-focus-and-component-level-focus)).
+- Keys ([3. define any atypical key traversal](../sources/m3/foundations_designing.md#3-define-any-atypical-key-traversal-through-the-page-and-components)):
+  - **Tab** moves between interactive elements, **Shift+Tab** back.
+  - **Arrow keys** move inside a component (menu items, cells).
+  - **Enter** activates a link or button, or submits a form.
+  - A group of related controls may be one tab stop, traversed with the arrows.
 - **Keyboard shortcuts** use two or more keys by default, and are listed somewhere in the product. A single-key shortcut must be remappable to include a non-printable key (preferred), or work only while its component has focus ([keyboard shortcuts → requirements](../sources/m3/foundations_designing.md#requirements)).
 
 ## Accessibility labels
 
-- **Need a label**: interactive icons or buttons without enough visible text (a pencil edit button), interactive images, visual cues (progress, errors), meaningful icons and images ([visual elements that need labels](../sources/m3/foundations_designing.md#visual-elements-that-need-labels)); generic links ("Learn more") and generic buttons repeated on a page ("Save") ([text elements need labels](../sources/m3/foundations_designing.md#text-elements-need-labels-to-add-additional-context)).
+- **These need an accessibility label**:
+  - interactive icons or buttons without enough visible text (a pencil edit button), interactive images, visual cues (progress, errors), and meaningful icons and images ([visual elements that need labels](../sources/m3/foundations_designing.md#visual-elements-that-need-labels));
+  - generic links ("Learn more") and generic buttons repeated on a page ("Save") ([text elements need labels](../sources/m3/foundations_designing.md#text-elements-need-labels-to-add-additional-context)).
 - **Need no label**: non-interactive text (screen readers read it), buttons whose text is enough ("Download image") ([elements that do not need labels](../sources/m3/foundations_designing.md#elements-that-do-not-need-labels)).
 - **Never put the role in the label** ("Edit", not "Edit button"): the role is added from the element ([do not include the element name in labels](../sources/m3/foundations_designing.md#do-not-include-the-element-name-in-labels)).
 - A label describes the element's **purpose**, briefly, not its look ([how to add labels](../sources/m3/foundations_designing.md#1-label-elements)).

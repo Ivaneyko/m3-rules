@@ -28,7 +28,12 @@ The sources give medium three readings, which together mean **a navigation bar o
 - The medium section: a **navigation rail for a single-pane layout**, a **navigation bar for a two-pane layout**, so the panes get the full width ([medium → navigation](../sources/m3/foundations_layout_breakpoints.md#navigation-1)).
 - The navigation rail page: on medium use a rail, especially when persistent vertical navigation matters more than vertical space for content ([navigation rail → adaptive design → resizing](../sources/m3/components_navigation-rail.md#resizing)).
 
-Elsewhere: compact uses a navigation bar or a modal expanded rail, placed near the bottom where it's easy to reach ([compact → navigation](../sources/m3/foundations_layout_breakpoints.md#navigation)); from expanded up, a rail, collapsed or expanded; an expanded rail suits extra-large best, and may collapse when space is needed or deeper in the hierarchy ([large & extra-large → navigation](../sources/m3/foundations_layout_breakpoints.md#navigation-3)). On medium and expanded the rail may hide on secondary destinations if Back still reaches the primary one ([medium → navigation](../sources/m3/foundations_layout_breakpoints.md#navigation-1)). Sorting, filtering and secondary navigation go in the pane (tabs or other components) ([expanded → navigation](../sources/m3/foundations_layout_breakpoints.md#navigation-2)).
+Elsewhere:
+
+- **Compact**: a navigation bar or a modal expanded rail, placed near the bottom where it's easy to reach ([compact → navigation](../sources/m3/foundations_layout_breakpoints.md#navigation)).
+- **Expanded and up**: a rail, collapsed or expanded. An expanded rail suits extra-large best. It may collapse when space is needed, or deeper in the hierarchy ([large & extra-large → navigation](../sources/m3/foundations_layout_breakpoints.md#navigation-3)).
+- On medium and expanded, the rail may hide on secondary destinations if Back still reaches the primary one ([medium → navigation](../sources/m3/foundations_layout_breakpoints.md#navigation-1)).
+- Sorting, filtering and secondary navigation go in the pane, as tabs or other components ([expanded → navigation](../sources/m3/foundations_layout_breakpoints.md#navigation-2)).
 
 ## Adapting across breakpoints
 
@@ -38,20 +43,31 @@ Start from one breakpoint and ask, for the next one ([designing across breakpoin
 2. **Divide**: one pane on compact and medium, two on expanded and large, consider three on extra-large. On medium, two panes only for low-density content with clear actions (settings), never for dense content.
 3. **Resize**: cards, feeds, lists and panes may grow. **At every breakpoint keep text at 40–60 characters per line** by adjusting margins and type.
 4. **Reposition**: reflow content, add a column, move actions from the bottom on compact to the leading edge on larger windows, keep navigation and actions reachable.
-5. **Swap** components that do the same job: navigation bar ↔ collapsed rail; modal expanded rail ↔ standard expanded rail; full-screen or basic dialog ↔ basic dialog; bottom sheet ↔ menu ([common swappable components](../sources/m3/foundations_layout_breakpoints.md#common-swappable-components)). Only swap functionally equivalent components for a real reason: **never a button for a chip** or a button for a menu, and take care between list items and cards ([5. what should be swapped](../sources/m3/foundations_layout_breakpoints.md#5-what-should-be-swapped)).
+5. **Swap** components that do the same job: navigation bar ↔ collapsed rail; modal expanded rail ↔ standard expanded rail; full-screen or basic dialog ↔ basic dialog; bottom sheet ↔ menu ([common swappable components](../sources/m3/foundations_layout_breakpoints.md#common-swappable-components)). Swap only components that do the same job, and only for a real reason. **Never swap a button for a chip** or a button for a menu. Take care when swapping list items and cards ([5. what should be swapped](../sources/m3/foundations_layout_breakpoints.md#5-what-should-be-swapped)).
 
 **Reachability** on horizontal tablets and unfolded foldables: keep interactions out of the top 25% of the screen, and essential ones away from the very bottom edge ([medium → reachability](../sources/m3/foundations_layout_breakpoints.md#reachability)).
 
 ## Panes
 
-- Every layout has **1–3 visible panes and at least one flexible pane** ([scaffold → panes](../sources/m3/foundations_layout_scaffold.md#panes)). A pane is **fixed** (its width doesn't follow the window) or **flexible**, and **permanent** or **temporary** (dismissable) ([same](../sources/m3/foundations_layout_scaffold.md#panes)).
-- **Single pane**: one flexible pane filling the width; recommended on compact and medium, possible anywhere, and the right choice for immersive tasks (games, video, calls) and dense media on larger windows ([single-pane layouts](../sources/m3/foundations_layout_scaffold.md#single-pane-layouts), [breakpoints → 2](../sources/m3/foundations_layout_breakpoints.md#2-how-should-a-screen-be-divided)).
-- **Split pane**: two flexible panes, **50% each with the spacer visually centred**; a navigation rail shrinks only the first pane so the spacer stays centred. Don't set custom widths by default ([two-pane layouts](../sources/m3/foundations_layout_scaffold.md#two-pane-layouts), [medium → two-pane layout](../sources/m3/foundations_layout_breakpoints.md#two-pane-layout)).
-- **Fixed and flexible**: common from expanded up. The fixed pane is **360dp on expanded and 412dp on large and extra-large** by default, often temporary (a side sheet, a light list), on either side ([two-pane layouts](../sources/m3/foundations_layout_scaffold.md#two-pane-layouts), [expanded → panes](../sources/m3/foundations_layout_breakpoints.md#panes-2)).
-- **Three panes**: only on extra-large, with a standard side sheet (max **400dp**) as the third; the rail may stay, collapse or hide. **Never more than three** ([three-pane layouts](../sources/m3/foundations_layout_scaffold.md#three-pane-layouts)).
-- **Resizing** with a drag handle: split panes freely or snapping to 360dp, 412dp or the centred split; a fixed pane collapses fully. The handle (*tokens* `DragHandleTokens`) is 4 wide and 48 high, fully round, `outline`; pressed or dragged it becomes 12 × 52 with 12 corners, `on-surface`. Tapping the handle also toggles sizes. Remember the user's width (**persistent**) for most layouts, even across breakpoints; reset it (**temporary**) for supporting panes ([pane expansion & resizing](../sources/m3/foundations_layout_scaffold.md#pane-expansion--resizing)).
-- **How a pane sits**: **co-planar** (side by side; persistent tools belong here), **floating** (above the others; temporary tasks such as a dialog, at every breakpoint) or **docked** (pinned to an edge, such as a bottom sheet) ([displaying multiple panes](../sources/m3/foundations_layout_scaffold.md#displaying-multiple-panes)).
-- **How panes adapt**: **show and hide**; **levitate** (a co-planar pane floats, a docked pane becomes floating or co-planar on medium and expanded; on large screens floating is the default, its scrim optional, and docked panes should become co-planar); **reflow** (stack vertically when there's no room side by side) ([how panes adapt](../sources/m3/foundations_layout_scaffold.md#how-panes-adapt)).
+- Every layout has **1–3 visible panes and at least one flexible pane** ([scaffold → panes](../sources/m3/foundations_layout_scaffold.md#panes)).
+- A pane is **fixed** (its width doesn't follow the window) or **flexible**. It is also **permanent** or **temporary** (dismissable) ([same](../sources/m3/foundations_layout_scaffold.md#panes)).
+- **Single pane**: one flexible pane filling the width. It's recommended on compact and medium and possible anywhere. On larger windows it's the right choice for immersive tasks (games, video, calls) and dense media ([single-pane layouts](../sources/m3/foundations_layout_scaffold.md#single-pane-layouts), [breakpoints → 2](../sources/m3/foundations_layout_breakpoints.md#2-how-should-a-screen-be-divided)).
+- **Split pane**: two flexible panes, **50% each with the spacer visually centred**. A navigation rail shrinks only the first pane, so the spacer stays centred. Don't set custom widths by default ([two-pane layouts](../sources/m3/foundations_layout_scaffold.md#two-pane-layouts), [medium → two-pane layout](../sources/m3/foundations_layout_breakpoints.md#two-pane-layout)).
+- **Fixed and flexible**: common from expanded up. The fixed pane is **360dp on expanded and 412dp on large and extra-large** by default. It's often temporary (a side sheet, a light list) and sits on either side ([two-pane layouts](../sources/m3/foundations_layout_scaffold.md#two-pane-layouts), [expanded → panes](../sources/m3/foundations_layout_breakpoints.md#panes-2)).
+- **Three panes**: only on extra-large, with a standard side sheet (max **400dp**) as the third. The rail may stay, collapse or hide. **Never more than three** ([three-pane layouts](../sources/m3/foundations_layout_scaffold.md#three-pane-layouts)).
+- **Resizing** with a drag handle ([pane expansion & resizing](../sources/m3/foundations_layout_scaffold.md#pane-expansion--resizing)):
+  - Split panes resize freely or snap to 360dp, 412dp or the centred split. A fixed pane collapses fully.
+  - Tapping the handle also toggles sizes.
+  - Remember the user's width (**persistent**) for most layouts, even across breakpoints. Reset it (**temporary**) for supporting panes.
+  - The handle (*tokens* `DragHandleTokens`): 4 wide, 48 high, fully round, `outline`. Pressed or dragged: 12 × 52, corners 12, `on-surface`.
+- **How a pane sits** ([displaying multiple panes](../sources/m3/foundations_layout_scaffold.md#displaying-multiple-panes)):
+  - **Co-planar**: side by side. Persistent tools belong here.
+  - **Floating**: above the others, for temporary tasks such as a dialog, at every breakpoint.
+  - **Docked**: pinned to an edge, such as a bottom sheet.
+- **How panes adapt** ([how panes adapt](../sources/m3/foundations_layout_scaffold.md#how-panes-adapt)):
+  - **Show and hide.**
+  - **Levitate**: a co-planar pane floats. On medium and expanded, a docked pane becomes floating or co-planar. On large screens floating is the default, its scrim is optional, and docked panes should become co-planar.
+  - **Reflow**: panes stack vertically when there's no room side by side.
 
 ## Canonical layouts
 
@@ -69,26 +85,40 @@ Custom layouts build on these, or layer panes (levitate) for focused tasks such 
 
 - Layouts sit on a grid whose column count, width and spacing change with the breakpoint ([grids & spacing → how to use grids](../sources/m3/foundations_layout_grids-spacing.md#how-to-use-grids)).
 - Place what's nearest the screen edges first (navigation bar and rail, toolbars, app bars), then the panes ([same](../sources/m3/foundations_layout_grids-spacing.md#place-bars--rails)).
-- **Rulers** are shared alignment lines: bar and safety rulers (system UI), a **title ruler** (the app bar's title and icons), **content rulers** (the first for hero content and headlines, others where supporting text or actions begin) and margin rulers, which may be narrower or wider for expression, or full width for an immersive photo grid ([rulers & alignment](../sources/m3/foundations_layout_grids-spacing.md#rulers--alignment)).
+- **Rulers** are shared alignment lines ([rulers & alignment](../sources/m3/foundations_layout_grids-spacing.md#rulers--alignment)):
+  - **bar and safety rulers**, for system UI;
+  - a **title ruler**, for the app bar's title and icons;
+  - **content rulers**: the first for hero content and headlines, others where supporting text or actions begin;
+  - **margin rulers**, which may be narrower or wider for expression, or full width for an immersive photo grid.
 
 ## Spacing
 
-- Spacing is on an **8dp scale; `space100` = 8dp**, and new tokens follow the multiplier (`space225` = 18dp) ([spacing → overview](../sources/m3/styles_spacing.md#spacing), [customizing the system](../sources/m3/styles_spacing.md#add-custom-system-spacing--patterns)). The web has no implementation of the spacing tokens yet ([availability](../sources/m3/styles_spacing.md#availability--resources)).
-- **Padding** is inside an element, a **gap** between elements in a container, a **margin** outside an element. **Use padding and gaps before margins**: Material rarely uses margins inside components; margins are for spacing beyond the parent's padding, or for layouts ([parts of spacing](../sources/m3/styles_spacing.md#parts-of-spacing)).
+- Spacing is on an **8dp scale: `space100` = 8dp**. New tokens follow the multiplier (`space225` = 18dp) ([spacing → overview](../sources/m3/styles_spacing.md#spacing), [customizing the system](../sources/m3/styles_spacing.md#add-custom-system-spacing--patterns)).
+- The web has no implementation of the spacing tokens yet ([availability](../sources/m3/styles_spacing.md#availability--resources)).
+- **Padding** is inside an element, a **gap** is between elements in a container, a **margin** is outside an element ([parts of spacing](../sources/m3/styles_spacing.md#parts-of-spacing)).
+- **Use padding and gaps before margins.** Material rarely uses margins inside components. Margins are for spacing beyond the parent's padding, or for layouts ([same](../sources/m3/styles_spacing.md#parts-of-spacing)).
 - Leading and trailing swap in right-to-left languages ([same](../sources/m3/styles_spacing.md#parts-of-spacing); [right-to-left](rtl.md)).
-- The layout overview measures padding **in 4dp steps**; window **margins** grow with the window class; a **spacer** between panes is **24** wide and may hold a drag handle whose target overlaps the panes slightly ([layout overview → padding](../sources/m3/foundations_layout_layout-overview.md#padding), [margins](../sources/m3/foundations_layout_layout-overview.md#margins), [spacers](../sources/m3/foundations_layout_layout-overview.md#spacers)).
+- Padding is measured **in 4dp steps** ([layout overview → padding](../sources/m3/foundations_layout_layout-overview.md#padding)).
+- Window **margins** grow with the window class ([margins](../sources/m3/foundations_layout_layout-overview.md#margins)).
+- A **spacer** between panes is **24** wide. It may hold a drag handle whose target overlaps the panes slightly ([spacers](../sources/m3/foundations_layout_layout-overview.md#spacers)).
 - Keep the same spacing when text is scaled to 200% ([spacing complements text scaling](../sources/m3/styles_spacing.md#spacing-complements-text-scaling)).
 - Use tokens in custom components instead of hard-coded values ([system tokens](../sources/m3/styles_spacing.md#system-tokens)).
 
 ### Spacing to group and direct attention
 
-- **Explicit grouping**: outlines, dividers or shadows around related items (it can also say the area is interactive). **Implicit grouping**: closeness and open space ([spacing to group content](../sources/m3/foundations_layout_grids-spacing.md#spacing-to-group-content)).
-- **Rhythm**: consistent spacing between related elements. **Similarity**: similar elements get the same size and spacing; leading thumbnails, avatars and icons always align. **Proximity**: put a button near what it affects. **Continuity**: related items in one container, row or column ([spacing to direct attention](../sources/m3/foundations_layout_grids-spacing.md#spacing-to-direct-attention)).
-- Give the most important content generous space and the brightest surfaces; keep key actions in the same place across a product ([spacing as expression](../sources/m3/foundations_layout_grids-spacing.md#spacing-as-expression)).
+- **Explicit grouping**: outlines, dividers or shadows around related items. It can also say the area is interactive ([spacing to group content](../sources/m3/foundations_layout_grids-spacing.md#spacing-to-group-content)).
+- **Implicit grouping**: closeness and open space ([same](../sources/m3/foundations_layout_grids-spacing.md#spacing-to-group-content)).
+- To direct attention ([spacing to direct attention](../sources/m3/foundations_layout_grids-spacing.md#spacing-to-direct-attention)):
+  - **Rhythm**: consistent spacing between related elements.
+  - **Similarity**: similar elements get the same size and spacing. Leading thumbnails, avatars and icons always align.
+  - **Proximity**: put a button near what it affects.
+  - **Continuity**: related items go in one container, row or column.
+- Give the most important content generous space and the brightest surfaces. Keep key actions in the same place across a product ([spacing as expression](../sources/m3/foundations_layout_grids-spacing.md#spacing-as-expression)).
 
 ## Density
 
 - Default targets are at least **48×48 CSS px** ([grids & spacing → density](../sources/m3/foundations_layout_grids-spacing.md#information-density), section intro).
-- **Information density** comes from the layout's margins, spacers and padding; higher density suits scanning and comparing (tables, long forms). It shouldn't change by itself across breakpoints or orientation ([information density](../sources/m3/foundations_layout_grids-spacing.md#information-density)).
-- **Component scaling** is a scale from 0 (default) to −1, −2, −3, each usually 4dp less height or vertical padding; the text size doesn't change and content stays centred ([component scaling](../sources/m3/foundations_layout_grids-spacing.md#component-scaling)).
-- **Dense is opt-in**, never the default; the settings that change it keep 48×48 targets. Don't make focused tasks (picking from a menu) or alerts (snackbars, dialogs) denser ([avoid applying component scaling by default](../sources/m3/foundations_layout_grids-spacing.md#avoid-applying-component-scaling-by-default), [component scaling](../sources/m3/foundations_layout_grids-spacing.md#component-scaling)).
+- **Information density** comes from the layout's margins, spacers and padding. Higher density suits scanning and comparing (tables, long forms). It shouldn't change by itself across breakpoints or orientation ([information density](../sources/m3/foundations_layout_grids-spacing.md#information-density)).
+- **Component scaling** goes from 0 (default) to −1, −2, −3. Each step is usually 4dp less height or vertical padding. The text size doesn't change and content stays centred ([component scaling](../sources/m3/foundations_layout_grids-spacing.md#component-scaling)).
+- **Dense is opt-in, never the default.** The settings that change it keep 48×48 targets ([avoid applying component scaling by default](../sources/m3/foundations_layout_grids-spacing.md#avoid-applying-component-scaling-by-default)).
+- **Don't make focused tasks** (picking from a menu) **or alerts** (snackbars, dialogs) **denser** ([component scaling](../sources/m3/foundations_layout_grids-spacing.md#component-scaling)).
