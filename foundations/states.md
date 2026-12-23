@@ -61,7 +61,7 @@ A card takes hover, focus and press only when it is **directly actionable** as a
 - **Pressed** is high emphasis and shown by a **ripple**. Buttons and cards may also rise in elevation while pressed. Only one element is pressed at a time ([states → pressed](../sources/m3/foundations_interaction_states.md#pressed)).
 - **Dragged** is low emphasis, so it doesn't distract from the task; list items, chips and cards may rise in elevation. Only one element is dragged at a time ([states → dragged](../sources/m3/foundations_interaction_states.md#dragged)).
 
-Open: the snapshot doesn't give the keyboard focus indicator's thickness, offset or colour as text. Take them from the component's specs page (`sources/m3/components_*.md`, Measurements) or, if it shows them only in a picture, from m3.material.io in a browser.
+**The keyboard focus indicator** (*site tokens*, in every component's token table): `md.sys.state.focus-indicator.thickness` **3dp**, colour **`secondary`** (`focus.indicator.color`), drawn **2dp outside** the element (`md.sys.state.focus-indicator.outer-offset`). Lists, menus, the navigation bar and drawer, tabs and text fields draw it **3dp inside** instead (`inner-offset`, −3dp), and the expressive text field's ring is `primary` ([inputs → text fields](../components/inputs.md#text-fields)). On the web that is `outline: 3px solid` in the `secondary` role with `outline-offset: 2px`, or `-3px` for those components.
 
 ## Selection
 

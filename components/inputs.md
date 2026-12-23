@@ -17,6 +17,8 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 
 ## Text fields
 
+Token tables on the site (*site tokens*): [Text fields](../sources/m3/components_text-fields.md#tokens-text-fields-mdcomptext-fields), [Text field - Outlined](../sources/m3/components_text-fields.md#tokens-text-field---outlined-mdcompoutlined-text-field), [Text field - Filled](../sources/m3/components_text-fields.md#tokens-text-field---filled-mdcompfilled-text-field), [Text field - Select, outlined](../sources/m3/components_text-fields.md#tokens-text-field---select-outlined-mdcompoutlined-select), [Text field - Select, filled](../sources/m3/components_text-fields.md#tokens-text-field---select-filled-mdcompfilled-select), [Text field - Autocomplete, filled](../sources/m3/components_text-fields.md#tokens-text-field---autocomplete-filled-mdcompfilled-autocomplete), [Text field - Autocomplete, outlined](../sources/m3/components_text-fields.md#tokens-text-field---autocomplete-outlined-mdcompoutlined-autocomplete).
+
 M3 Expressive restyled both variants: **no active indicator**, rounded corners, a compact layout, the outlined field's label placed **inside** like the filled one, the label `on-surface-variant` instead of `primary`, the filled container `surface-container`. Expressive fields are recommended for new designs; baseline ones are still available ([text fields → M3 Expressive update](../sources/m3/components_text-fields.md#m3-expressive-update), [baseline variants](../sources/m3/components_text-fields.md#baseline-variants)).
 
 | Part | Expressive (*site tokens* `md.comp.text-fields`) | Baseline (*site tokens* `md.comp.filled-text-field`, `md.comp.outlined-text-field`) |
@@ -57,7 +59,7 @@ A select is a **text field** (filled or outlined, as above) whose trailing **dro
 | Part | Value |
 | --- | --- |
 | Field | the text field's padding, colours and states; icons 24, except a filled select's leading icon, 20 in `FilledAutocompleteTokens` |
-| Menu | baseline: `surface-container`, corners 4, elevation 2 (*tokens* `MenuContainer…`); items as in the [menu](#menus) |
+| Menu | items 48 high, label large (*site tokens* `md.comp.filled-select`, `md.comp.outlined-select`); baseline: `surface-container`, corners 4, elevation 2 (*tokens* `MenuContainer…`); items as in the [menu](#menus) |
 
 (*tokens* `FilledAutocompleteTokens`, `OutlinedAutocompleteTokens`, which are baseline)
 
@@ -69,6 +71,8 @@ A select is a **text field** (filled or outlined, as above) whose trailing **dro
 - Five or fewer options that should all stay visible are radio buttons instead ([choosing a selection control](#choosing-a-selection-control)).
 
 ## Checkbox
+
+Token tables on the site (*site tokens*): [Checkbox](../sources/m3/components_checkbox.md#tokens-checkbox-mdcompcheckbox).
 
 | Part | Value |
 | --- | --- |
@@ -89,6 +93,8 @@ Open: the checkbox page's keyboard table repeats the chips table (focus moves be
 
 ## Radio button
 
+Token tables on the site (*site tokens*): [Radio Button](../sources/m3/components_radio-button.md#tokens-radio-button-mdcompradio-button).
+
 Icon 20, state layer 40, target 48; selected `primary`, unselected `on-surface-variant`; adjacent label `on-surface` (*tokens* `RadioButtonTokens`; [measurements](../sources/m3/components_radio-button.md#measurements), [adjacent text label color](../sources/m3/components_radio-button.md#adjacent-text-label-color)).
 
 - **One of five or fewer** options, all visible; never nested, never for several choices. To save space a drop-down menu is possible, at the cost of extra taps ([radio button → usage](../sources/m3/components_radio-button.md#usage), [alternate selection controls](../sources/m3/components_radio-button.md#alternate-selection-controls)).
@@ -99,6 +105,8 @@ Icon 20, state layer 40, target 48; selected `primary`, unselected `on-surface-v
 - **Accessible names**: the group is a **radio group** named by its title; each button by its adjacent label ([labeling elements](../sources/m3/components_radio-button.md#labeling-elements)).
 
 ## Switch
+
+Token tables on the site (*site tokens*): [Switch](../sources/m3/components_switch.md#tokens-switch-mdcompswitch).
 
 | Part | Value |
 | --- | --- |
@@ -118,6 +126,8 @@ Icon 20, state layer 40, target 48; selected `primary`, unselected `on-surface-v
 
 ## Chips
 
+Token tables on the site (*site tokens*): [Chips](../sources/m3/components_chips.md#tokens-chips-mdcompchips), [Chip - Assist](../sources/m3/components_chips.md#tokens-chip---assist-mdcompassist-chip), [Chip - Filter](../sources/m3/components_chips.md#tokens-chip---filter-mdcompfilter-chip), [Chip - Input](../sources/m3/components_chips.md#tokens-chip---input-mdcompinput-chip), [Chip - Suggestion](../sources/m3/components_chips.md#tokens-chip---suggestion-mdcompsuggestion-chip).
+
 M3 Expressive keeps two chips, **filter** and **input**, with new corners and colours. **Assist and suggestion chips are no longer recommended: use XS buttons** ([actions](actions.md#buttons)), square, outlined or elevated. Baseline chips are still available but lack the new shape and colour ([chips → M3 Expressive update](../sources/m3/components_chips.md#m3-expressive-update), [variants](../sources/m3/components_chips.md#variants), [chips vs. buttons in expressive](../sources/m3/components_chips.md#chips-vs-buttons-in-expressive)).
 
 | Part | Filter and input chips (expressive) |
@@ -127,7 +137,7 @@ M3 Expressive keeps two chips, **filter** and **input**, with new corners and co
 | Unselected | label and icons `on-surface-variant`, label large |
 | Icons | leading 18; avatar 24, round; trailing 18 |
 | People chip | an input chip with an avatar, **fully round** selected and unselected |
-| Padding | sides **16** (filter) or **12** (input) without an icon, **8** beside an icon, **4** beside an avatar; **4** between elements |
+| Padding | 6 top and bottom (*site tokens* `md.comp.chips` `padding.vertical`); sides **16** (filter) or **12** (input) without an icon, **8** beside an icon, **4** beside an avatar; **4** between elements |
 
 (*tokens* `ChipsTokens`; [measurements](../sources/m3/components_chips.md#measurements), [configurations](../sources/m3/components_chips.md#configurations), [baseline vs. expressive values](../sources/m3/components_chips.md#measurements-1))
 
@@ -152,6 +162,8 @@ The page's baseline-vs-expressive table gives 4 for "padding with icon"; the spe
 - **Show that chips are interactive** by something besides their look: a label before the set (Select type), page context (Filter results), the **`outline`** role instead of `outline-variant` (3:1), or an action label or leading icon ([showing chip interactivity](../sources/m3/components_chips.md#showing-chip-interactivity)).
 
 ## Menus
+
+Token tables on the site (*site tokens*): [Menus - Common](../sources/m3/components_menus.md#tokens-menus---common-mdcompmenus), [Menus - Color - Vibrant](../sources/m3/components_menus.md#tokens-menus---color---vibrant-mdcompmenusvibrant), [Menus - Color - Standard](../sources/m3/components_menus.md#tokens-menus---color---standard-mdcompmenusstandard), [Menu (baseline)](../sources/m3/components_menus.md#tokens-menu-baseline-mdcompmenu).
 
 M3 Expressive adds **vertical menus**, recommended for new designs, in **standard** and **vibrant** colours ([menus → M3 Expressive update](../sources/m3/components_menus.md#m3-expressive-update)).
 
@@ -186,6 +198,8 @@ Baseline menu: **112–280** wide, corners 4; items **48** high, 12 side padding
 
 ## Search
 
+Token tables on the site (*site tokens*): [Search - View](../sources/m3/components_search.md#tokens-search---view-mdcompsearch-view), [Search - Bar](../sources/m3/components_search.md#tokens-search---bar-mdcompsearch-bar).
+
 | Part | Value |
 | --- | --- |
 | Search bar | 56 high, **360–720** wide, fully round, `surface-container-high`, elevation 3; label start-aligned; 4 between the icons' targets and the label; text `on-surface` body large; leading icon `on-surface`, trailing `on-surface-variant`; avatar 30 |
@@ -209,6 +223,8 @@ Baseline menu: **112–280** wide, corners 4; items **48** high, 12 side padding
 - **Never `surface-container-high` on a `surface-container` background** ([container color](../sources/m3/components_search.md#container-color)).
 
 ## Slider
+
+Token tables on the site (*site tokens*): [Slider](../sources/m3/components_sliders.md#tokens-slider-mdcompslider), [Slider - Size - Xsmall](../sources/m3/components_sliders.md#tokens-slider---size---xsmall-mdcompsliderxsmall), [Slider - Size - Small](../sources/m3/components_sliders.md#tokens-slider---size---small-mdcompslidersmall), [Slider - Size - Medium](../sources/m3/components_sliders.md#tokens-slider---size---medium-mdcompslidermedium), [Slider - Size - Large](../sources/m3/components_sliders.md#tokens-slider---size---large-mdcompsliderlarge), [Slider - Size - Xlarge](../sources/m3/components_sliders.md#tokens-slider---size---xlarge-mdcompsliderxlarge).
 
 | Part | Value |
 | --- | --- |
@@ -245,6 +261,8 @@ Handle 4 wide and value label 48 × 44 at every size ([sliders → measurements]
 
 ## Scroll fields
 
+Token tables on the site (*site tokens*): [Scroll field](../sources/m3/components_scroll-fields.md#tokens-scroll-field-mdcompscroll-field).
+
 New in M3 Expressive: a vertical list of values the user scrolls or types into, finite or looping; several fields can sit side by side ([scroll fields → overview](../sources/m3/components_scroll-fields.md), [M3 Expressive update](../sources/m3/components_scroll-fields.md#m3-expressive-update)).
 
 | Size | Digits | Minimum width |
@@ -252,6 +270,8 @@ New in M3 Expressive: a vertical list of values the user scrolls or types into, 
 | Small | 1–2 | 100 |
 | Medium | 3 | 144 (the page; the site's token table gives 120) |
 | Large | 4 | 186 |
+
+The container is 200 high (at least 120), corners 16, values 16 apart; inactive values `outline` display medium, the active value `on-surface` emphasized display large; the selected field gets a 2 `primary` outline (*site tokens* `md.comp.scroll-field`).
 
 ([sizing](../sources/m3/components_scroll-fields.md#sizing)) Colours: container `surface-container-lowest` with an `outline`; values `on-surface`; the selected field, its active value and the cursor `primary`. It supports high contrast mode ([color](../sources/m3/components_scroll-fields.md#color), [high contrast](../sources/m3/components_scroll-fields.md#high-contrast)).
 
@@ -267,15 +287,17 @@ New in M3 Expressive: a vertical list of values the user scrolls or types into, 
 
 ## Date and time pickers
 
+Token tables on the site (*site tokens*): [Date picker - Docked](../sources/m3/components_date-pickers.md#tokens-date-picker---docked-mdcompdate-pickerdocked), [Date picker - Modal](../sources/m3/components_date-pickers.md#tokens-date-picker---modal-mdcompdate-pickermodal), [Date picker - Modal input](../sources/m3/components_date-pickers.md#tokens-date-picker---modal-input-mdcompdate-inputmodal), [Time pickers](../sources/m3/components_time-pickers.md#tokens-time-pickers-mdcomptime-pickers), [Time picker - Input](../sources/m3/components_time-pickers.md#tokens-time-picker---input-mdcomptime-input), [Time picker - Dial](../sources/m3/components_time-pickers.md#tokens-time-picker---dial-mdcomptime-picker).
+
 - **Date pickers** in a **dialog on compact**, in a **text field dropdown on medium and expanded** ([date pickers → usage](../sources/m3/components_date-pickers.md#usage)). Variants:
   - **Docked**: a date field with a dropdown calendar; keyboard or calendar both available; good for near and distant dates.
   - **Modal**: swipe months, scroll years; **not for distant dates such as a date of birth** (use modal input or docked); supports ranges (flights, hotels).
   - **Modal input**: typed dates; switch with the modal picker through the edit or calendar icon.
   - On compact, a **full-screen** modal picker is recommended.
   ([docked date picker](../sources/m3/components_date-pickers.md#docked-date-picker-1), [modal date picker](../sources/m3/components_date-pickers.md#modal-date-picker-1), [modal date input](../sources/m3/components_date-pickers.md#modal-date-input-1))
-- Docked date picker (*site tokens* `md.comp.date-picker.docked`): 360×456, `surface-container-high`, corners 16, elevation 3; days 48, round; selected `primary`; today outlined 1 `primary`; month and year menu buttons 40 high, round; menu items 48 high, selected `surface-variant`.
-- Modal date picker (*tokens* `DatePickerModalTokens`; the site's token table gives 524 high): 360×568, `surface-container-high`, corners 28, elevation 3; days 40, round; selected `primary` / `on-primary`; today outlined 1 `primary`; range `secondary-container`; years 72 × 36 with a round state layer.
-- Modal date input (*tokens* `DateInputModalTokens`): 328×512, corners 28, header 120, elevation 3. Its container is `surface-container-high` on the page and in the site's token table; the Compose tokens give `surface` ([modal date input color](../sources/m3/components_date-pickers.md#modal-date-input-color)).
+- Docked date picker (*site tokens* `md.comp.date-picker.docked`): 360×456, header 64, menu button icons 18, weekdays and dates body large, `surface-container-high`, corners 16, elevation 3; days 48, round; selected `primary`; today outlined 1 `primary`; month and year menu buttons 40 high, round; menu items 48 high, selected `surface-variant`.
+- Modal date picker (*tokens* `DatePickerModalTokens`; the site's token table gives 524 high, and a 128 header for a range): 360×568, `surface-container-high`, corners 28, elevation 3; days 40, round; selected `primary` / `on-primary`; today outlined 1 `primary`; range `secondary-container`; years 72 × 36 with a round state layer.
+- Modal date input (*tokens* `DateInputModalTokens`): 328×512, corners 28, header 120, elevation 3; the header's headline is headline large and its supporting text label large (*site tokens* `md.comp.date-input.modal`). Its container is `surface-container-high` on the page and in the site's token table; the Compose tokens give `surface` ([modal date input color](../sources/m3/components_date-pickers.md#modal-date-input-color)).
 - **Fixed size**: docked and modal date pickers don't scale up on larger windows ([responsive layout](../sources/m3/components_date-pickers.md#responsive-layout)).
 - When a date needs no calendar, the modal date input can be the default view, or a form can use a text field with hint text ([modal date input → usage](../sources/m3/components_date-pickers.md#usage-1)). A range picker scrolls months vertically ([date range selection](../sources/m3/components_date-pickers.md#date-range-selection)).
 - All targets **48 × 48**; no added density ([interaction & style](../sources/m3/components_date-pickers.md#interaction--style)).
@@ -285,7 +307,7 @@ New in M3 Expressive: a vertical list of values the user scrolls or types into, 
   - **Dial**: the most engaging, **modal only**; not for granular values (milliseconds).
   - Follows the **24-hour** setting (no AM/PM, an inner dial).
   - **Only when any minute can be chosen**; preset times use something simpler, such as buttons.
-- **M3 Expressive** added the scroll picker and restyled input and dial pickers (higher-contrast fields and dial selector, expressive AM/PM buttons, no "Select time" label); **baseline input and dial pickers are no longer recommended**. Expressive colours: fields `surface-container-lowest` with `on-surface` values, selected `primary-container` / `on-primary-container`, the dial selector `primary`. Modal container `surface-container`, corners 28; padding 12 (24 in the horizontal dial layout); AM/PM unselected `surface-container-lowest` / `on-surface-variant` title medium, selected `primary-container` / `on-primary-container` emphasized title medium; the separator is emphasized display large, `on-surface` (*site tokens* `md.comp.time-pickers`) ([time pickers → M3 Expressive update](../sources/m3/components_time-pickers.md#m3-expressive-update), [baseline variants](../sources/m3/components_time-pickers.md#baseline-variants), [color](../sources/m3/components_time-pickers.md#color)).
+- **M3 Expressive** added the scroll picker and restyled input and dial pickers (higher-contrast fields and dial selector, expressive AM/PM buttons, no "Select time" label); **baseline input and dial pickers are no longer recommended**. Expressive colours: fields `surface-container-lowest` with `on-surface` values, selected `primary-container` / `on-primary-container`, the dial selector `primary`. Modal container `surface-container`, corners 28; dial numbers body large; scroll fields 100 wide (132 in the vertical dial layout), the AM/PM selector 56 wide (100 in the horizontal dial layout); padding 12 (24 in the horizontal dial layout); AM/PM unselected `surface-container-lowest` / `on-surface-variant` title medium, selected `primary-container` / `on-primary-container` emphasized title medium; the separator is emphasized display large, `on-surface` (*site tokens* `md.comp.time-pickers`) ([time pickers → M3 Expressive update](../sources/m3/components_time-pickers.md#m3-expressive-update), [baseline variants](../sources/m3/components_time-pickers.md#baseline-variants), [color](../sources/m3/components_time-pickers.md#color)).
 - **Placement**: **inline** whenever possible (it can show and hide); on touch devices a scroll picker in a **menu** when inline won't fit; a modal only when the UI is too busy, with a container in front of a scrim (inline needs no container) ([placement](../sources/m3/components_time-pickers.md#placement), [container](../sources/m3/components_time-pickers.md#container-modal)).
 - **Adaptive**: scroll and input pickers resize evenly to their container; a dial picker **never scrolls or gets cut off**: it swaps to the horizontal layout with more width or less height, or to a scroll or input picker when height is very limited or zoomed in ([adaptive design](../sources/m3/components_time-pickers.md#adaptive-design)).
 - **Behaviour**: the dial opens with the hour selected, then moves to minutes; input errors show below the picker, highlighting the wrong field; a modal closes on **OK** (confirm) or **Cancel** or the scrim (discard). The input toggle is always present: keyboard icon to input, clock icon back to the dial, swipe icon back to scroll ([behavior](../sources/m3/components_time-pickers.md#behavior), [toggling to input selector](../sources/m3/components_time-pickers.md#toggling-to-input-selector), [input toggle button](../sources/m3/components_time-pickers.md#input-toggle-button)).

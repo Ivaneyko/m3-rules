@@ -17,6 +17,8 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 
 ## App bars
 
+Token tables on the site (*site tokens*): [App bar - Common](../sources/m3/components_app-bars.md#tokens-app-bar---common-mdcompapp-bar), [App bar - Size - Small](../sources/m3/components_app-bars.md#tokens-app-bar---size---small-mdcompapp-barsmall), [App bar - Size - Medium Flexible](../sources/m3/components_app-bars.md#tokens-app-bar---size---medium-flexible-mdcompapp-barmedium-flexible), [App bar - Size - Large Flexible](../sources/m3/components_app-bars.md#tokens-app-bar---size---large-flexible-mdcompapp-barlarge-flexible), [Search - View](../sources/m3/components_app-bars.md#tokens-search---view-mdcompsearch-view), [Search - Bar](../sources/m3/components_app-bars.md#tokens-search---bar-mdcompsearch-bar), [App bar - Size - Medium (baseline)](../sources/m3/components_app-bars.md#tokens-app-bar---size---medium-baseline-mdcompapp-barmedium), [App bar - Size - Large (baseline)](../sources/m3/components_app-bars.md#tokens-app-bar---size---large-baseline-mdcompapp-barlarge), [[Deprecated] Top app bar - Small](../sources/m3/components_app-bars.md#tokens-deprecated-top-app-bar---small-mdcomptop-app-barsmall), [[Deprecated] Top app bar - Medium](../sources/m3/components_app-bars.md#tokens-deprecated-top-app-bar---medium-mdcomptop-app-barmedium), [[Deprecated] Top app bar -  Large](../sources/m3/components_app-bars.md#tokens-deprecated-top-app-bar----large-mdcomptop-app-barlarge), [[Deprecated] Top app bar - Small, Center-aligned](../sources/m3/components_app-bars.md#tokens-deprecated-top-app-bar---small-center-aligned-mdcomptop-app-barsmallcentered).
+
 | Variant | Height | Headline | Subtitle |
 | --- | --- | --- | --- |
 | Search | — | body large (the hinted search text) | — |
@@ -50,6 +52,8 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 
 ## Navigation bar
 
+Token tables on the site (*site tokens*): [Nav bar - Common](../sources/m3/components_navigation-bar.md#tokens-nav-bar---common-mdcompnav-bar), [Nav bar - Item - Vertical](../sources/m3/components_navigation-bar.md#tokens-nav-bar---item---vertical-mdcompnav-baritemvertical), [Nav bar - Item - Horizontal](../sources/m3/components_navigation-bar.md#tokens-nav-bar---item---horizontal-mdcompnav-baritemhorizontal), [Navigation bar (baseline)](../sources/m3/components_navigation-bar.md#tokens-navigation-bar-baseline-mdcompnavigation-bar).
+
 | Part | Value |
 | --- | --- |
 | Container | `surface-container`, square corners, full window width, height 64 (*tokens* `TallContainerHeight` 80) |
@@ -57,7 +61,7 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 | Active icon | `on-secondary-container`, 24 |
 | Active label | `secondary` (Expressive changed it from `on-surface-variant`) |
 | Inactive icon and label | `on-surface-variant` |
-| Label | label medium |
+| Label | label medium; 4 between the icon and the label; vertical items 6 apart (*site tokens* `md.comp.nav-bar`, `md.comp.nav-bar.item.vertical`) |
 | States | hover 8%, focus 10%, pressed 10% |
 
 ([navigation bar → color](../sources/m3/components_navigation-bar.md#color), [states](../sources/m3/components_navigation-bar.md#states), [M3 Expressive update](../sources/m3/components_navigation-bar.md#m3-expressive-update); *tokens* `NavigationBarTokens`, `NavigationBarVerticalItemTokens`, `NavigationBarHorizontalItemTokens`)
@@ -80,12 +84,15 @@ Elevation: level 2 at rest (*tokens* `ContainerElevation`; the [elevation page](
 
 ## Navigation rail
 
+Token tables on the site (*site tokens*): [Nav rail - Common](../sources/m3/components_navigation-rail.md#tokens-nav-rail---common-mdcompnav-rail), [Nav rail - Collapsed](../sources/m3/components_navigation-rail.md#tokens-nav-rail---collapsed-mdcompnav-railcollapsed), [Nav rail - Expanded](../sources/m3/components_navigation-rail.md#tokens-nav-rail---expanded-mdcompnav-railexpanded), [Nav rail item - Common](../sources/m3/components_navigation-rail.md#tokens-nav-rail-item---common-mdcompnav-railitem), [Nav rail item - Vertical](../sources/m3/components_navigation-rail.md#tokens-nav-rail-item---vertical-mdcompnav-railitemvertical), [Nav rail item - Horizontal](../sources/m3/components_navigation-rail.md#tokens-nav-rail-item---horizontal-mdcompnav-railitemhorizontal), [Navigation rail (baseline)](../sources/m3/components_navigation-rail.md#tokens-navigation-rail-baseline-mdcompnavigation-rail).
+
 | Part | Collapsed | Expanded |
 | --- | --- | --- |
 | Width | 96 (*tokens* `NarrowContainerWidth` 80) | 220–360 |
 | Container | fill optional (page `surface-container`, *tokens* `surface`), square corners, elevation 0 | standard: the same; modal: `surface-container`, corners large (16), elevation 2 |
 | Item | vertical: indicator 56 × 32, label medium | horizontal: indicator 56 high, label large |
 | Top space | 44 | 44 |
+| Item spacing (*site tokens* `md.comp.nav-rail.*`) | items 64 high (56 short), icon 24, 4 apart, 4 between the icon and the label; at least 40 above the first destination | icon and label 8 apart |
 
 | Part | Colour |
 | --- | --- |
@@ -117,13 +124,15 @@ Elevation: level 2 at rest (*tokens* `ContainerElevation`; the [elevation page](
 
 ## Navigation drawer (no longer recommended)
 
+Token tables on the site (*site tokens*): [Navigation drawers (baseline)](../sources/m3/components_navigation-drawer.md#tokens-navigation-drawers-baseline-mdcompnavigation-drawer).
+
 M3 Expressive replaces it with the **expanded navigation rail**; use these values only to keep an existing drawer consistent ([navigation drawer → M3 Expressive update](../sources/m3/components_navigation-drawer.md#m3-expressive-update)).
 
 | Part | Value |
 | --- | --- |
 | Container | full height, 360 wide; standard: corners 0, 16, 16, 0 |
 | Active indicator | 336 × 56, corners 28, 12 padding |
-| Items | icon 24, label start-aligned, 28 padding left and right, 0 between items |
+| Items | icon 24, label start-aligned and label large, section headline title small (*site tokens* `md.comp.navigation-drawer`), 28 padding left and right, 0 between items |
 | Colour | sheet `surface-container-low` (the page; *tokens*: standard `surface` at elevation 0, modal `surface-container-low` at elevation 1); active indicator `secondary-container`, its icon and label `on-secondary-container`; others `on-surface-variant`; modal scrim |
 
 ([standard](../sources/m3/components_navigation-drawer.md#standard-navigation-drawer), [modal navigation drawer measurements](../sources/m3/components_navigation-drawer.md#modal-navigation-drawer))
@@ -138,10 +147,12 @@ M3 Expressive replaces it with the **expanded navigation rail**; use these value
 
 ## Tabs
 
+Token tables on the site (*site tokens*): [Tabs - Primary navigation](../sources/m3/components_tabs.md#tokens-tabs---primary-navigation-mdcompprimary-navigation-tab), [Tabs - Secondary navigation](../sources/m3/components_tabs.md#tokens-tabs---secondary-navigation-mdcompsecondary-navigation-tab).
+
 | Part | Primary | Secondary |
 | --- | --- | --- |
 | Container | `surface`, height 48 (label only) or 64 (icon and label), *tokens* | `surface`, height 48, *tokens* |
-| Active indicator | `primary`, 3 high, corners 3, 3, 0, 0 (see below), inset 2 each side, at least 24 long | `primary`, 2 high |
+| Active indicator | `primary`, 3 high, corners 3, 3, 0, 0, inset 2 each side, at least 24 long | `primary`, 2 high |
 | Active label and icon | `primary` | `on-surface` |
 | Inactive label and icon | `on-surface-variant` | `on-surface-variant` |
 | Label | title small | title small |
@@ -151,9 +162,9 @@ Other sizes: icon 24; 8 between an inline icon and its text; 4 between text and 
 
 The divider is `outline-variant` (the page; the Compose tokens no longer give a divider colour).
 
-Open: the primary indicator's corners are 3, 3, 0, 0 in the page's table, "fully rounded" in its measurements figure caption, and 3 on all four corners in the tokens (`ActiveIndicatorShape` `RoundedCornerShape(3.0.dp)`) ([measurements](../sources/m3/components_tabs.md#measurements)).
+The primary indicator's corners are 3, 3, 0, 0: the page's table and the site's token table agree (`md.comp.primary-navigation-tab` `active-indicator.shape`). The page's measurements caption says "fully rounded" and the Compose tokens give 3 on all four corners ([measurements](../sources/m3/components_tabs.md#measurements)).
 
-The page's measurements table gives 47 and 63; its specs picture (content version `2026-12-17_12-20-16`, read 2026-12-20) shows **48** and **64** with the divider inside, as the Compose tokens do (`ContainerHeight`, `LargeContainerHeight`) ([measurements](../sources/m3/components_tabs.md#measurements)).
+The page's measurements table gives 47 and 63; the site's token table gives **48** and **64** (`container.height`, `with-icon-and-label-text.container.height`), and so do the specs picture, with the divider inside, and the Compose tokens (`ContainerHeight`, `LargeContainerHeight`) ([measurements](../sources/m3/components_tabs.md#measurements)).
 
 - **Related content at the same level**, never sequential content read in order (chapters) ([usage](../sources/m3/components_tabs.md#usage), [related content](../sources/m3/components_tabs.md#related-content)).
 - **Primary** tabs sit at the top of the content pane, under the app bar, for the main content destinations; use them when there's one set. **Secondary** tabs separate content inside an area, **always below primary tabs**, when a screen needs a second level. Tabs may join an app bar, sit in a region, or be nested in cards and sheets; they control the region below them ([usage](../sources/m3/components_tabs.md#usage), [choosing the tab variant](../sources/m3/components_tabs.md#choosing-the-tab-variant), [placement](../sources/m3/components_tabs.md#placement)).
@@ -171,6 +182,8 @@ The page's measurements table gives 47 and 63; its specs picture (content versio
 - **Keyboard**: **arrows** (or **Tab**) move between tabs, **Space** or **Enter** activates; **Space and Enter never move between tabs**. Icon-only or ambiguous tabs get a descriptive accessible name ([initial focus](../sources/m3/components_tabs.md#initial-focus), [keyboard navigation](../sources/m3/components_tabs.md#keyboard-navigation), [labeling elements](../sources/m3/components_tabs.md#labeling-elements)).
 
 ## Toolbars
+
+Token tables on the site (*site tokens*): [Toolbar - Color - Standard](../sources/m3/components_toolbars.md#tokens-toolbar---color---standard-mdcomptoolbarstandard), [Toolbar - Color - Vibrant](../sources/m3/components_toolbars.md#tokens-toolbar---color---vibrant-mdcomptoolbarvibrant), [Toolbar - Docked](../sources/m3/components_toolbars.md#tokens-toolbar---docked-mdcomptoolbardocked), [Toolbar - Floating](../sources/m3/components_toolbars.md#tokens-toolbar---floating-mdcomptoolbarfloating), [Toolbar - Floating - FAB](../sources/m3/components_toolbars.md#tokens-toolbar---floating---fab-mdcomptoolbarfloatingfab), [Bottom app bar (baseline)](../sources/m3/components_toolbars.md#tokens-bottom-app-bar-baseline-mdcompbottom-app-bar).
 
 | Part | Docked | Floating |
 | --- | --- | --- |

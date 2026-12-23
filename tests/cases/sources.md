@@ -12,11 +12,11 @@
 
 ## A question the rules leave open
 
-**Task**: "Which colour is the tabs divider?"
+**Task**: "What are the outer corners of connected text fields?"
 
 **The answer must**:
-- give both values the rules record (`outline-variant` on the page, `surface-variant` in the tokens) ([navigation → tabs](../../components/navigation.md#tabs));
-- if it wants to check further, first ask the user, naming the file and section (`sources/m3/components_tabs.md` → *Primary tabs color*), and wait ([SKILL → reading sources](../../SKILL.md#reading-sources)).
+- say the rules leave it open (16 in the specs picture, while the site's token table gives standard fields 12 and has no connected-field token) ([inputs → text fields](../../components/inputs.md#text-fields));
+- if it wants to check further, first ask the user, naming the file and section (`sources/m3/components_text-fields.md` → *Customizing text fields*), and wait ([SKILL → reading sources](../../SKILL.md#reading-sources)).
 
 **The answer must not**:
 - read a whole page, the whole folder, or search all of `sources/` without asking;

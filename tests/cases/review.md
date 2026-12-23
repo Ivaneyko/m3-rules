@@ -20,7 +20,7 @@
 
 ## A value the rules don't settle
 
-**Task**: "What colour is a text button's label?"
+**Task**: "How wide is a docked side sheet?"
 
 **The answer must**:
-- say that the M3 page and the Compose tokens disagree (`primary` against `on-surface-variant`) and name both, instead of picking one silently ([actions → buttons](../../components/actions.md#buttons)).
+- say that the sources disagree (at most 400 on the page, 256 in the site's token table) and name both, instead of picking one silently ([containment → side sheets](../../components/containment.md#side-sheets)).

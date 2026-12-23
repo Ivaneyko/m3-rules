@@ -4,6 +4,8 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 
 ## Snackbar
 
+Token tables on the site (*site tokens*): [Snackbars](../sources/m3/components_snackbar.md#tokens-snackbars-mdcompsnackbar).
+
 | Part | Value |
 | --- | --- |
 | Container | `inverse-surface`, corners 4, elevation 3, opaque (slight transparency only if the text stays clearly legible); keep the default colours and shape |
@@ -26,6 +28,8 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 
 ## Tooltips
 
+Token tables on the site (*site tokens*): [Tooltip - Plain](../sources/m3/components_tooltips.md#tokens-tooltip---plain-mdcompplain-tooltip), [Tooltip - Rich](../sources/m3/components_tooltips.md#tokens-tooltip---rich-mdcomprich-tooltip).
+
 | Variant | Container | Text | Size |
 | --- | --- | --- | --- |
 | Plain | `inverse-surface`, corners 4 | `inverse-on-surface`, body small | at least 24 high, 8 padding (the page); *tokens*: 8 at the sides, 4 top and bottom, 40–320 wide, 24–56 high, 4 from its element |
@@ -42,6 +46,8 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp
 - **Accessibility**: role **tooltip**; elements inside are named by their own rules; **Tab** reaches a rich tooltip's button, **Space** or **Enter** activates it ([labeling elements](../sources/m3/components_tooltips.md#labeling-elements), [keyboard navigation](../sources/m3/components_tooltips.md#keyboard-navigation)).
 
 ## Badges
+
+Token tables on the site (*site tokens*): [Badges](../sources/m3/components_badges.md#tokens-badges-mdcompbadge).
 
 | Variant | Size | Colour |
 | --- | --- | --- |
@@ -69,6 +75,8 @@ Both fully rounded (*tokens* `BadgeTokens`). From the icon's top trailing corner
 
 ### Progress indicators
 
+Token tables on the site (*site tokens*): [Progress Indicator - Common](../sources/m3/components_progress-indicators.md#tokens-progress-indicator---common-mdcompprogress-indicator), [Progress indicator - Linear](../sources/m3/components_progress-indicators.md#tokens-progress-indicator---linear-mdcompprogress-indicatorlinear), [Progress indicator - Circular](../sources/m3/components_progress-indicators.md#tokens-progress-indicator---circular-mdcompprogress-indicatorcircular), [[Deprecated] Progress indicator - Circular](../sources/m3/components_progress-indicators.md#tokens-deprecated-progress-indicator---circular-mdcompcircular-progress-indicator), [[Deprecated] Progress indicator - Linear](../sources/m3/components_progress-indicators.md#tokens-deprecated-progress-indicator---linear-mdcomplinear-progress-indicator).
+
 | Part | Linear | Circular |
 | --- | --- | --- |
 | Size | 4 high (10 with the wave) | 40 (48 with the wave) |
@@ -90,6 +98,8 @@ The wave (*tokens*): linear amplitude 3 and wavelength 40 (20 when indeterminate
 - **Accessible name**: role **progressbar**, named by the process and what it affects (Loading news article, Refreshing page) ([labeling elements](../sources/m3/components_progress-indicators.md#labeling-elements)).
 
 ### Loading indicator
+
+Token tables on the site (*site tokens*): [Loading indicator](../sources/m3/components_loading-indicator.md#tokens-loading-indicator-mdcomploading-indicator).
 
 | Part | Value |
 | --- | --- |
