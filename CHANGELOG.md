@@ -2,6 +2,19 @@
 
 Each version is a git tag (`vX.Y.Z`) on `main`; `npm run sync` copies a tagged version into a project. A minor version adds rules, files or sections; a patch version fixes or completes existing rules.
 
+## 0.5.0 (2026-12-30)
+
+A local playground shows how the rules look, and the rules are filled in where building it showed a gap ([#19](https://github.com/Ivaneyko/m3-rules/issues/19)). The site's content is unchanged (content version `2026-12-17_12-20-16`).
+
+### Added
+
+- `npm run playground`: a page per component with when to use it, screens at phone, tablet and desktop widths, and a theme builder. It isn't copied into projects.
+- Button shape motion: corners animate on press and selection, with the spring values and a web curve (`components/actions.md`).
+- Spacing inside a rich tooltip, and one tooltip at a time (`components/feedback.md`).
+- The loading indicator's seven shapes, in order (`components/feedback.md`).
+- The radio button's selected dot and ring (`components/inputs.md`).
+- The Compose baseline light and dark colour schemes, the palette and `LoadingIndicator.kt` in `sources/tokens/base/`.
+
 ## 0.4.3 (2026-12-30)
 
 A full re-read of the rule files and their sources fixed wrong values, rules stated more broadly than the source, and a few gaps ([#34](https://github.com/Ivaneyko/m3-rules/issues/34)). The sources are unchanged (content version `2026-12-17_12-20-16`).

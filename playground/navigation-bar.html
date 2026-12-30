@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navigation bar · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Navigation bar</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>Three to five top-level destinations.</li></ul></div><div><h3>Where</h3><ul><li>Bottom of compact and medium windows; a FAB sits above it.</li></ul></div><div><h3>Avoid</h3><ul><li>Desktop.</li><li>Fewer than three destinations: use tabs.</li><li>Truncated labels, or a toolbar on the same screen.</li></ul></div></section>
+<section>
+<h2>Compact: vertical items</h2>
+<div class="frame" style=""><nav class="nav-bar " aria-label="Sample bar"><button type="button" class="nav-item" aria-current="page"><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">home</span></span></span>Home</button><button type="button" class="nav-item" ><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">grid_view</span></span></span>Catalogue</button><button type="button" class="nav-item" ><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">shopping_bag</span><span class="badge">2</span></span></span>Basket</button><button type="button" class="nav-item" ><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">person</span></span></span>Account</button></nav></div>
+</section>
+<section>
+<h2>Medium: horizontal items, centred</h2>
+<div class="frame wide"><nav class="nav-bar horizontal" aria-label="Sample bar"><button type="button" class="nav-item" aria-current="page"><span class="hpill"><span class="icon filled" aria-hidden="true">home</span>Home</span></button><button type="button" class="nav-item" ><span class="hpill"><span class="icon " aria-hidden="true">grid_view</span>Catalogue</span></button><button type="button" class="nav-item" ><span class="hpill"><span class="icon " aria-hidden="true">person</span>Account</span></button></nav></div>
+</section>
+<section>
+<h2>With a FAB above it</h2>
+<div class="frame" style="height:220px;display:flex;flex-direction:column;justify-content:flex-end"><div style="display:flex;justify-content:flex-end;padding:16px"><button type="button" class="fab state " aria-label="Compose" title="Compose"><span class="icon filled" aria-hidden="true">edit</span></button></div><nav class="nav-bar " aria-label="Sample bar"><button type="button" class="nav-item" aria-current="page"><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">mail</span></span></span>Mail</button><button type="button" class="nav-item" ><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">chat</span></span></span>Chat</button><button type="button" class="nav-item" ><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">videocam</span></span></span>Meet</button></nav></div>
+</section>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screens · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page" id="viewer">
+<h1>Screens</h1>
+<p class="note"></p>
+<div class="bar">
+<div class="group" role="group" aria-label="Window size"><button type="button" class="btn state " data-width="390" aria-pressed="true">Phone</button><button type="button" class="btn state " data-width="768" aria-pressed="false">Tablet</button><button type="button" class="btn state " data-width="1200" aria-pressed="false">Desktop</button></div>
+<a class="btn state outlined" data-full href="store.html"><span class="icon " aria-hidden="true">open_in_full</span>Open full screen</a>
+</div>
+<div class="stage"><iframe title="Screen preview" src="about:blank"></iframe></div>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

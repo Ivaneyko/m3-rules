@@ -105,7 +105,7 @@ Open: the checkbox page's keyboard table repeats the chips table (focus moves be
 
 Token tables on the site (*site tokens*): [Radio Button](../sources/m3/components_radio-button.md#tokens-radio-button-mdcompradio-button).
 
-Icon 20, state layer 40, target 48; selected `primary`, unselected `on-surface-variant`; adjacent label `on-surface` (*tokens* `RadioButtonTokens`; [measurements](../sources/m3/components_radio-button.md#measurements), [adjacent text label color](../sources/m3/components_radio-button.md#adjacent-text-label-color)).
+Icon 20 with a **10** dot and a 2 ring when selected (the [specs picture](../sources/m3/components_radio-button.md#measurements)), state layer 40, target 48; selected `primary`, unselected `on-surface-variant`; adjacent label `on-surface` (*tokens* `RadioButtonTokens`; [measurements](../sources/m3/components_radio-button.md#measurements), [adjacent text label color](../sources/m3/components_radio-button.md#adjacent-text-label-color)).
 
 - **One of five or fewer** options, all visible; never nested, never for several choices. To save space a drop-down menu is possible, at the cost of extra taps ([radio button → usage](../sources/m3/components_radio-button.md#usage), [alternate selection controls](../sources/m3/components_radio-button.md#alternate-selection-controls)).
 - **Each has its own adjacent label**; listed **vertically**, never horizontally, with **one option pre-selected**; tapping the label selects it too ([adjacent label text](../sources/m3/components_radio-button.md#adjacent-label-text), [placement](../sources/m3/components_radio-button.md#placement), [behavior](../sources/m3/components_radio-button.md#behavior)).

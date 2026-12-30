@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Search</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>Search bar for one view, search app bar when search is the main function, an icon when secondary.</li></ul></div><div><h3>Where</h3><ul><li>Top of its pane. Docked view on medium and expanded, full-screen on compact.</li></ul></div><div><h3>Avoid</h3><ul><li>surface-container-high on a surface-container background.</li><li>Suggestions a screen reader isn’t told about.</li></ul></div></section>
+<section>
+<h2>Search bar with a docked view</h2>
+<div class="search"><div class="bar"><span class="icon " aria-hidden="true">search</span><input type="search" placeholder="Search your orders" aria-label="Search your orders"><button type="button" class="icon-btn state " aria-label="Voice search" title="Voice search" ><span class="icon " aria-hidden="true">mic</span></button><span class="avatar" role="img" aria-label="Account">A</span></div><ul class="list standard results" hidden><li><button type="button" class="item state"><span class="icon " aria-hidden="true">history</span><span class="text">Invoices from May</span></button></li><li><button type="button" class="item state"><span class="icon " aria-hidden="true">history</span><span class="text">Parcel 1042</span></button></li><li><button type="button" class="item state"><span class="icon " aria-hidden="true">search</span><span class="text">Gift cards</span></button></li><li><button type="button" class="item state"><span class="icon " aria-hidden="true">search</span><span class="text">Delivery addresses</span></button></li></ul><span role="status" class="note" style="position:absolute;clip-path:inset(50%)"></span></div>
+</section>
+<div style="min-height:260px"></div>
+<section>
+<h2>Full-screen view, the default on phones</h2>
+<div class="row"><button type="button" class="btn state tonal" data-open="sf"><span class="icon " aria-hidden="true">search</span>Search</button></div>
+</section>
+<dialog class="search-full" id="sf" aria-label="Search"><div class="search"><div class="bar"><button type="button" class="icon-btn state " aria-label="Back" title="Back" data-close><span class="icon " aria-hidden="true">arrow_back</span></button><input type="search" placeholder="Search your orders" aria-label="Search your orders" autofocus></div><ul class="list standard results"><li><button type="button" class="item state"><span class="icon " aria-hidden="true">history</span><span class="text">Invoices from May</span></button></li><li><button type="button" class="item state"><span class="icon " aria-hidden="true">history</span><span class="text">Parcel 1042</span></button></li><li><button type="button" class="item state"><span class="icon " aria-hidden="true">search</span><span class="text">Gift cards</span></button></li><li><button type="button" class="item state"><span class="icon " aria-hidden="true">search</span><span class="text">Delivery addresses</span></button></li></ul><span role="status" class="note" style="position:absolute;clip-path:inset(50%)"></span></div></dialog>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

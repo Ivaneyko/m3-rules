@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Select · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Select</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>One option from a list where space matters.</li></ul></div><div><h3>Where</h3><ul><li>In forms, as a text field with a dropdown icon.</li></ul></div><div><h3>Avoid</h3><ul><li>Five or fewer options that could stay visible: use radios.</li></ul></div></section>
+<section>
+<h2>Combo box: type to filter</h2>
+<div class="field"><div class="box"><div class="anchor combo"><input id="city" placeholder=" " role="combobox" aria-expanded="false" aria-controls="city-list" aria-autocomplete="list" autocomplete="off"><label for="city">City</label><div class="menu" role="listbox" id="city-list" hidden><button type="button" role="option" class="state" id="city-0" aria-selected="false" tabindex="-1">Aarhus</button><button type="button" role="option" class="state" id="city-1" aria-selected="false" tabindex="-1">Berlin</button><button type="button" role="option" class="state" id="city-2" aria-selected="false" tabindex="-1">Copenhagen</button><button type="button" role="option" class="state" id="city-3" aria-selected="false" tabindex="-1">Gdansk</button><button type="button" role="option" class="state" id="city-4" aria-selected="false" tabindex="-1">Kyiv</button><button type="button" role="option" class="state" id="city-5" aria-selected="false" tabindex="-1">Lviv</button><button type="button" role="option" class="state" id="city-6" aria-selected="false" tabindex="-1">Oslo</button><button type="button" role="option" class="state" id="city-7" aria-selected="false" tabindex="-1">Odesa</button><button type="button" role="option" class="state" id="city-8" aria-selected="false" tabindex="-1">Warsaw</button></div></div><span class="icon " aria-hidden="true">arrow_drop_down</span></div><div class="supporting">Arrows move, Enter picks, Esc closes</div></div>
+</section>
+<section>
+<h2>A text field that opens a menu</h2>
+<div class="field"><div class="box"><div class="anchor"><button type="button" class="select" id="country" data-menu="country-menu" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="country-label country">Ukraine</button><label id="country-label">Country</label><div class="menu" role="listbox" id="country-menu" hidden><button type="button" role="option" class="state" aria-selected="true">Ukraine</button><button type="button" role="option" class="state" aria-selected="false">Poland</button><button type="button" role="option" class="state" aria-selected="false">Denmark</button><button type="button" role="option" class="state" aria-selected="false">Norway</button></div></div><span class="icon " aria-hidden="true">arrow_drop_down</span></div><div class="supporting"></div></div>
+</section>
+<div style="min-height:220px"></div>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

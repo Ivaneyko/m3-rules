@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tooltips · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Tooltips</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>Plain: names an element with no text, such as an icon button.</li><li>Rich: explains a term or a new feature, with up to two text buttons.</li></ul></div><div><h3>Where</h3><ul><li>Plain above its element, below in an app bar.</li><li>Rich at the bottom right, never covering its element.</li></ul></div><div><h3>Avoid</h3><ul><li>Critical information: use a dialog.</li><li>A tooltip on an element that already has a label.</li><li>A persistent tooltip on an icon button.</li></ul></div></section>
+<section>
+<h2>Plain, above icon buttons</h2>
+<div style="padding-top:32px"><div class="row"><button type="button" class="icon-btn state " aria-label="Add to library" title="Add to library" ><span class="icon " aria-hidden="true">library_add</span></button>
+<button type="button" class="icon-btn state " aria-label="Share" title="Share" ><span class="icon " aria-hidden="true">share</span></button></div></div>
+</section>
+<section>
+<h2>Plain, below in an app bar</h2>
+<div class="frame" style="overflow:visible;margin-bottom:32px"><header class="app-bar"><h2>Library</h2><button type="button" class="icon-btn state " aria-label="Search" title="Search" ><span class="icon " aria-hidden="true">search</span></button></header></div>
+</section>
+<section>
+<h2>Rich, on hover or focus</h2>
+<div style="min-height:200px"><span class="tip"><button type="button" class="btn state outlined" aria-describedby="tip-offline" >Offline mode</button><span class="rich" role="tooltip" id="tip-offline"><strong>Offline mode</strong><p>Saved items stay available without a connection.</p><span class="row"><button type="button" class="btn state text xs" >Learn more</button><button type="button" class="btn state text xs" >Settings</button></span></span></span></div>
+</section>
+<section>
+<h2>Persistent, opens on click</h2>
+<div style="min-height:180px"><span class="tip"><button type="button" class="btn state outlined" aria-describedby="tip-lists" data-persist>What is new?</button><span class="rich" role="tooltip" id="tip-lists"><strong>Shared lists</strong><p>Invite people to edit a list with you.</p><span class="row"><button type="button" class="btn state text xs" >Try it</button></span></span></span></div>
+</section>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

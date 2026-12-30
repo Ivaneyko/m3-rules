@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extended FAB · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Extended FAB</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>Long scrolling views needing the action at hand, or when a label explains better than an icon.</li></ul></div><div><h3>Where</h3><ul><li>Bottom centre or trailing edge on compact and medium; bottom right from expanded.</li></ul></div><div><h3>Avoid</h3><ul><li>An icon alone.</li><li>Labels over two words.</li><li>Using it with a floating toolbar or inside cards.</li></ul></div></section>
+<section>
+<h2>Small, medium, large</h2>
+<div class="row"><button type="button" class="fab state " ><span class="icon " aria-hidden="true">add</span><span class="fab-label">Create</span></button>
+<button type="button" class="fab state medium" ><span class="icon " aria-hidden="true">add</span><span class="fab-label">Create</span></button>
+<button type="button" class="fab state large" ><span class="icon " aria-hidden="true">add</span><span class="fab-label">Create</span></button></div>
+</section>
+<section>
+<h2>Shrinks to a FAB while scrolling down</h2>
+<div style="position:relative;max-width:412px"><div data-shrinks="shrink" style="height:280px;overflow:auto" class="frame" tabindex="0" aria-label="Orders, scroll to try"><ul class="list"><li class="item " ><span class="text">Order 1000<small>Scroll to try</small></span></li><li class="item " ><span class="text">Order 1001<small>Scroll to try</small></span></li><li class="item " ><span class="text">Order 1002<small>Scroll to try</small></span></li><li class="item " ><span class="text">Order 1003<small>Scroll to try</small></span></li><li class="item " ><span class="text">Order 1004<small>Scroll to try</small></span></li><li class="item " ><span class="text">Order 1005<small>Scroll to try</small></span></li><li class="item " ><span class="text">Order 1006<small>Scroll to try</small></span></li><li class="item " ><span class="text">Order 1007<small>Scroll to try</small></span></li><li class="item " ><span class="text">Order 1008<small>Scroll to try</small></span></li><li class="item " ><span class="text">Order 1009<small>Scroll to try</small></span></li><li class="item " ><span class="text">Order 1010<small>Scroll to try</small></span></li><li class="item " ><span class="text">Order 1011<small>Scroll to try</small></span></li></ul></div><div style="position:absolute;right:16px;bottom:16px"><button type="button" class="fab state " id="shrink"><span class="icon " aria-hidden="true">add</span><span class="fab-label">New order</span></button></div></div>
+</section>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

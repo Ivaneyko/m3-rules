@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navigation rail · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Navigation rail</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>Collapsed: 3–7 destinations. Expanded (from a menu button) replaces the drawer and may add secondary ones.</li></ul></div><div><h3>Where</h3><ul><li>Leading edge, medium to extra-large windows, outside every pane.</li></ul></div><div><h3>Avoid</h3><ul><li>A rail together with a navigation bar.</li><li>A FAB below the destinations.</li></ul></div></section>
+<section>
+<h2>Collapsed, expands from the menu button</h2>
+<div class="frame wide" style="display:flex;height:480px"><nav class="rail" id="rail1" aria-label="Sample rail"><div class="rail-top"><button type="button" class="icon-btn state " aria-label="Menu" title="Menu" data-rail="rail1" aria-expanded="false" aria-controls="rail1"><span class="icon " aria-hidden="true">menu</span></button><button type="button" class="fab state shrunk" aria-label="Compose"><span class="icon " aria-hidden="true">edit</span><span class="fab-label">Compose</span></button></div><button type="button" class="nav-item rail-item" aria-current="page"><span class="wrap"><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">inbox</span><span class="badge on-icon">3</span></span></span><span>Inbox</span><span class="badge at-end" aria-hidden="true">3</span></span></button><button type="button" class="nav-item rail-item" ><span class="wrap"><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">send</span></span></span><span>Sent</span></span></button><button type="button" class="nav-item rail-item" ><span class="wrap"><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">favorite</span></span></span><span>Saved</span></span></button><button type="button" class="nav-item rail-item" ><span class="wrap"><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">delete</span></span></span><span>Trash</span></span></button></nav><div style="flex:1;padding:16px">The content adjusts as the rail expands.</div></div>
+</section>
+<section>
+<h2>Modal expanded rail, for compact and medium</h2>
+<div class="row"><button type="button" class="btn state outlined" data-open="rm">Open the rail</button></div>
+</section>
+<dialog class="rail-modal" id="rm" aria-label="Destinations"><nav class="rail expanded"><div class="rail-top"><button type="button" class="icon-btn state " aria-label="Close menu" title="Close menu" data-close><span class="icon " aria-hidden="true">menu_open</span></button></div><button type="button" class="nav-item rail-item" aria-current="page"><span class="wrap"><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">inbox</span><span class="badge on-icon">3</span></span></span><span>Inbox</span><span class="badge at-end" aria-hidden="true">3</span></span></button><button type="button" class="nav-item rail-item" ><span class="wrap"><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">send</span></span></span><span>Sent</span></span></button><button type="button" class="nav-item rail-item" ><span class="wrap"><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">favorite</span></span></span><span>Saved</span></span></button><button type="button" class="nav-item rail-item" ><span class="wrap"><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">delete</span></span></span><span>Trash</span></span></button></nav></dialog>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

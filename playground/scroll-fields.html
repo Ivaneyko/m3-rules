@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scroll fields · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Scroll fields</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>Picking a number from a list: weight, distance, temperature.</li></ul></div><div><h3>Where</h3><ul><li>Inline, with a text input alternative.</li></ul></div><div><h3>Avoid</h3><ul><li>Times: use a time picker.</li><li>More than four digits.</li></ul></div></section>
+<section>
+<h2>Scroll, or click the value above or below</h2>
+<div class="row"><ul class="scroll-field wide" tabindex="0" role="listbox" aria-label="Weight, kilograms" data-start="30"><li role="option">40</li><li role="option">41</li><li role="option">42</li><li role="option">43</li><li role="option">44</li><li role="option">45</li><li role="option">46</li><li role="option">47</li><li role="option">48</li><li role="option">49</li><li role="option">50</li><li role="option">51</li><li role="option">52</li><li role="option">53</li><li role="option">54</li><li role="option">55</li><li role="option">56</li><li role="option">57</li><li role="option">58</li><li role="option">59</li><li role="option">60</li><li role="option">61</li><li role="option">62</li><li role="option">63</li><li role="option">64</li><li role="option">65</li><li role="option">66</li><li role="option">67</li><li role="option">68</li><li role="option">69</li><li role="option">70</li><li role="option">71</li><li role="option">72</li><li role="option">73</li><li role="option">74</li><li role="option">75</li><li role="option">76</li><li role="option">77</li><li role="option">78</li><li role="option">79</li><li role="option">80</li><li role="option">81</li><li role="option">82</li><li role="option">83</li><li role="option">84</li><li role="option">85</li><li role="option">86</li><li role="option">87</li><li role="option">88</li><li role="option">89</li><li role="option">90</li><li role="option">91</li><li role="option">92</li><li role="option">93</li><li role="option">94</li><li role="option">95</li><li role="option">96</li><li role="option">97</li><li role="option">98</li><li role="option">99</li><li role="option">100</li><li role="option">101</li><li role="option">102</li><li role="option">103</li><li role="option">104</li><li role="option">105</li><li role="option">106</li><li role="option">107</li><li role="option">108</li><li role="option">109</li><li role="option">110</li><li role="option">111</li><li role="option">112</li><li role="option">113</li><li role="option">114</li><li role="option">115</li><li role="option">116</li><li role="option">117</li><li role="option">118</li><li role="option">119</li></ul><ul class="scroll-field wide" tabindex="0" role="listbox" aria-label="Grams" data-start="0"><li role="option">0</li><li role="option">100</li><li role="option">200</li><li role="option">300</li><li role="option">400</li><li role="option">500</li><li role="option">600</li><li role="option">700</li><li role="option">800</li><li role="option">900</li></ul></div>
+<p class="note">Always offer typing as well.</p>
+<div style="max-width:200px"><div class="field "><div class="box"><input id="kg" type="text" placeholder=" " value="70" aria-describedby="kg-help" inputmode="numeric"><label for="kg">Weight</label><span class="affix suffix">kg</span><button type="button" class="icon-btn state clear" aria-label="Clear" title="Clear" ><span class="icon " aria-hidden="true">cancel</span></button></div><div class="below"><span class="supporting" id="kg-help" ></span></div></div></div>
+</section>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

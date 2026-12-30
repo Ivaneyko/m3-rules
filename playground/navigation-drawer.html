@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navigation drawer · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Navigation drawer</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>Only to keep an existing drawer: the expanded navigation rail replaces it.</li><li>Five or more destinations or two levels of hierarchy.</li></ul></div><div><h3>Where</h3><ul><li>Standard on expanded and larger windows, modal on compact and medium.</li></ul></div><div><h3>Avoid</h3><ul><li>Together with another primary navigation.</li><li>Icons on only some destinations.</li></ul></div></section>
+<p class="note">No longer recommended: M3 Expressive replaces it with the expanded navigation rail. Use it only to keep an existing drawer consistent.</p>
+<section>
+<h2>Standard</h2>
+<div class="frame wide" style="display:flex;height:480px"><nav class="drawer" aria-label="Standard drawer"><h3>Mail</h3><button type="button" class="drawer-item state" aria-current="page"><span class="icon filled" aria-hidden="true">inbox</span><span>Inbox</span><span class="count">24</span></button><button type="button" class="drawer-item state" ><span class="icon " aria-hidden="true">send</span><span>Sent</span></button><button type="button" class="drawer-item state" ><span class="icon " aria-hidden="true">favorite</span><span>Saved</span></button><hr><h3>Labels</h3><button type="button" class="drawer-item state" ><span class="icon " aria-hidden="true">label</span><span>Receipts</span></button><button type="button" class="drawer-item state" ><span class="icon " aria-hidden="true">label</span><span>Travel</span></button></nav><div style="flex:1;padding:16px">Content beside the drawer.</div></div>
+</section>
+<section>
+<h2>Modal</h2>
+<div class="row"><button type="button" class="btn state outlined" data-open="nd">Open the drawer</button></div>
+</section>
+<dialog class="rail-modal" id="nd" aria-label="Destinations"><nav class="drawer modal"><h3>Mail</h3><button type="button" class="drawer-item state" aria-current="page"><span class="icon filled" aria-hidden="true">inbox</span><span>Inbox</span><span class="count">24</span></button><button type="button" class="drawer-item state" ><span class="icon " aria-hidden="true">send</span><span>Sent</span></button><button type="button" class="drawer-item state" ><span class="icon " aria-hidden="true">favorite</span><span>Saved</span></button><hr><h3>Labels</h3><button type="button" class="drawer-item state" ><span class="icon " aria-hidden="true">label</span><span>Receipts</span></button><button type="button" class="drawer-item state" ><span class="icon " aria-hidden="true">label</span><span>Travel</span></button></nav></dialog>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

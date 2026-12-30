@@ -1,0 +1,273 @@
+/* Text fields, select, checkbox, radio, switch, chips, menus, slider, search, scroll fields and
+   pickers: components/inputs.md. */
+
+/* Text field, expressive: 56 high, corners 12, sides 16, no active indicator. */
+.field { display: flex; flex-direction: column; gap: 2px; width: 100%; }
+.field .box { position: relative; display: flex; align-items: center; min-height: 56px; border-radius: var(--corner-medium); background: var(--surface-container); }
+.field .box:hover { background: color-mix(in srgb, var(--on-surface) 8%, var(--surface-container)); }
+.field .box:focus-within { outline: 3px solid var(--primary); outline-offset: -3px; }
+.field input, .field textarea { flex: 1; min-width: 0; width: 100%; border: 0; outline: 0; background: none; color: var(--on-surface); font: var(--body-large); padding: 24px 16px 8px; caret-color: var(--primary); }
+.field textarea { resize: none; field-sizing: content; min-height: 56px; }
+.field textarea.fixed { field-sizing: fixed; height: 120px; }
+.field label { position: absolute; left: 16px; top: 16px; color: var(--on-surface-variant); pointer-events: none; transition: all var(--effects); white-space: nowrap; }
+.field :is(input, textarea):focus + label, .field :is(input, textarea):not(:placeholder-shown) + label, .field .select + label { top: 8px; font: var(--label-small); }
+.field .box > .icon { margin-right: 12px; color: var(--on-surface-variant); }
+.field .box > .icon-btn { margin-right: 4px; }
+.field .box > .icon.leading { margin: 0 0 0 16px; }
+.field .box > .icon.leading ~ label { left: 56px; }
+.field .affix { padding-top: 16px; color: var(--on-surface-variant); visibility: hidden; }
+.field .affix.prefix { padding-left: 16px; }
+.field .affix.prefix + input { padding-left: 4px; }
+.field .affix.suffix { padding-right: 16px; }
+.field .box:focus-within .affix, .field .box:has(input:not(:placeholder-shown)) .affix { visibility: visible; }
+.field .affix.prefix ~ label { left: 16px; }
+.field .clear { display: none; }
+.field .box:focus-within:has(input:not(:placeholder-shown)) .clear { display: inline-grid; }
+.field .below { display: flex; justify-content: space-between; gap: 16px; padding: 0 16px; min-height: 16px; font: var(--label-small); color: var(--on-surface-variant); }
+.field .supporting { padding: 0 16px; min-height: 16px; font: var(--label-small); color: var(--on-surface-variant); }
+.field .below .supporting { padding: 0; }
+.field.outlined .box { background: none; border: 1px solid var(--outline-variant); }
+.field.error .box { background: var(--error-container); border: 1px solid var(--error); }
+.field.error .box:hover { background: color-mix(in srgb, var(--on-error) 8%, var(--error-container)); }
+.field.error :is(label, .supporting, .below, .box > .icon) { color: var(--error); }
+.field.error input { caret-color: var(--error); }
+.field.disabled { pointer-events: none; }
+.field.disabled .box { background: color-mix(in srgb, var(--on-surface) 10%, transparent); }
+.field.disabled :is(input, label, .supporting) { color: color-mix(in srgb, var(--on-surface) 38%, transparent); }
+/* Connected fields: 2 apart, 4 on the inner corners. */
+.connected { display: flex; flex-direction: column; gap: 2px; }
+.connected .field:not(:first-child) .box { border-top-left-radius: 4px; border-top-right-radius: 4px; }
+.connected .field:not(:last-child) .box { border-bottom-left-radius: 4px; border-bottom-right-radius: 4px; }
+.connected .field .supporting:empty { display: none; }
+/* Select: a text field that opens a menu. */
+.field .select { flex: 1; min-height: 56px; padding: 24px 16px 8px; border: 0; background: none; color: var(--on-surface); font: var(--body-large); text-align: left; cursor: pointer; }
+.field .box:has(.select[aria-expanded='true']) { outline: 3px solid var(--primary); outline-offset: -3px; }
+.field .box:has(.select) > .icon { pointer-events: none; }
+.field .anchor { flex: 1; display: flex; }
+.field .menu { left: 0; right: -36px; top: calc(100% + 4px); }
+
+/* Checkbox 18 with corners 2; radio 20; 40 state layer in a 48 target. */
+.check { display: flex; align-items: center; gap: 12px; min-height: 48px; cursor: pointer; }
+.check input:not(.switch) { appearance: none; position: relative; display: grid; place-content: center; width: 18px; height: 18px; margin: 0 3px; flex: none; border: 2px solid var(--on-surface-variant); border-radius: 2px; cursor: pointer; transition: background-color var(--effects); }
+.check input[type='radio'] { width: 20px; height: 20px; margin: 0 2px; border-radius: 50%; }
+.check input:not(.switch)::before { content: ''; position: absolute; left: 50%; top: 50%; width: 40px; height: 40px; translate: -50% -50%; border-radius: 50%; background: var(--on-surface); opacity: 0; }
+.check:hover input:not(.switch, :disabled)::before { opacity: var(--hover-opacity); }
+.check input:not(.switch):focus-visible::before { opacity: var(--focus-opacity); }
+.check input:not(.switch):active::before { opacity: var(--pressed-opacity); }
+.check input:not(.switch):is(:checked, :indeterminate)::before { background: var(--primary); }
+.check input[type='checkbox']:not(.switch):is(:checked, :indeterminate) { border-color: var(--primary); background: var(--primary); }
+.check input[type='checkbox']:not(.switch):checked::after { content: ''; width: 5px; height: 10px; margin-top: -2px; border: solid var(--on-primary); border-width: 0 2px 2px 0; rotate: 45deg; }
+.check input[type='checkbox']:not(.switch):indeterminate::after { content: ''; width: 10px; height: 2px; background: var(--on-primary); }
+.check input[type='radio']:checked { border-color: var(--primary); }
+.check input[type='radio']:checked::after { content: ''; width: 10px; height: 10px; border-radius: 50%; background: var(--primary); }
+.check.invalid input:not(.switch) { border-color: var(--error); }
+.check.invalid input:not(.switch):checked { background: var(--error); }
+.check.invalid input:not(.switch):checked::after { border-color: var(--on-error); }
+.check input:not(.switch):disabled { border-color: color-mix(in srgb, var(--on-surface) 38%, transparent); cursor: default; }
+.check input[type='checkbox']:not(.switch):disabled:checked { border-color: transparent; background: color-mix(in srgb, var(--on-surface) 38%, transparent); }
+.check input[type='checkbox']:not(.switch):disabled:checked::after { border-color: var(--surface); }
+.check.child { padding-left: 32px; }
+.field-error { font: var(--body-small); color: var(--error); }
+fieldset { border: 0; margin: 0; padding: 0; }
+legend { font: var(--title-small); color: var(--on-surface-variant); padding: 0; }
+
+/* Switch: track 52 x 32; handle 16 off, 24 on or with an icon, 28 pressed. */
+.switch { appearance: none; position: relative; width: 52px; height: 32px; flex: none; margin: 0; border: 2px solid var(--outline); border-radius: 16px; background: var(--surface-container-highest); cursor: pointer; transition: background-color var(--effects), border-color var(--effects); }
+.switch::before { content: ''; position: absolute; top: 6px; left: 6px; display: grid; place-items: center; width: 16px; height: 16px; border-radius: 50%; background: var(--outline); font: 16px/1 'Material Symbols Rounded'; transition: all var(--spatial); }
+.switch:checked { background: var(--primary); border-color: var(--primary); }
+.switch:checked::before { left: 22px; top: 2px; width: 24px; height: 24px; background: var(--on-primary); }
+.switch.icons::before { content: 'close'; top: 2px; left: 2px; width: 24px; height: 24px; color: var(--surface-container-highest); }
+.switch.icons:checked::before { content: 'check'; left: 22px; color: var(--primary); }
+.switch:active:not(:disabled)::before { top: 0; left: 0; width: 28px; height: 28px; background: var(--on-surface-variant); }
+.switch:checked:active:not(:disabled)::before { left: 20px; background: var(--primary-container); }
+.switch:disabled { opacity: .38; cursor: default; }
+.switch-row { justify-content: space-between; }
+
+/* Chips, expressive: 32 high, corners 12, full when selected, 8 pressed. */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chip { display: inline-flex; align-items: center; gap: 4px; height: 32px; padding: 0 16px; border: 1px solid var(--outline-variant); border-radius: var(--corner-medium); background: none; color: var(--on-surface-variant); font: var(--label-large); white-space: nowrap; transition: border-radius var(--spatial), background-color var(--effects); }
+.chip::after { content: ''; position: absolute; inset: -8px 0; }
+.chip > .icon { font-size: 18px; }
+.chip[data-toggle] > .icon:first-child { display: none; }
+.chip[aria-pressed='true'] { padding-left: 8px; border-color: transparent; border-radius: 16px; background: var(--secondary-container); color: var(--on-secondary-container); }
+.chip[aria-pressed='true'] > .icon:first-child { display: block; }
+.chip:active { border-radius: var(--corner-small); }
+.chip.elevated { border-color: transparent; background: var(--surface-container-low); box-shadow: 0 1px 2px rgb(0 0 0 / .3), 0 1px 3px 1px rgb(0 0 0 / .15); }
+.chip.elevated[aria-pressed='true'] { background: var(--secondary-container); }
+.chip.input { padding: 0 4px 0 12px; }
+.chip.input.person { padding-left: 4px; border-radius: 16px; }
+.chip.input .remove { position: relative; display: grid; place-items: center; width: 24px; height: 24px; margin-left: 4px; padding: 0; border: 0; border-radius: 50%; background: none; color: inherit; cursor: pointer; }
+.chip.input .remove::after { content: ''; position: absolute; inset: -12px; }
+.chip.input .avatar { width: 24px; height: 24px; font: var(--label-small); }
+
+/* Slider: standard, stops, centred, range, vertical; XS to XL. --p and --q run from 0 to 1. */
+.slider { --track: 16px; --hand: 44px; --corner: 8px; --x: calc(2px + var(--p) * (100% - 4px)); --y: calc(2px + var(--q, 0) * (100% - 4px)); position: relative; height: var(--hand); }
+.slider.s { --track: 24px; } .slider.m { --track: 40px; --hand: 52px; --corner: 12px; } .slider.l { --track: 56px; --hand: 68px; --corner: 16px; } .slider.xl { --track: 96px; --hand: 108px; --corner: 28px; }
+.slider input { -webkit-appearance: none; appearance: none; position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.slider input::-webkit-slider-thumb { -webkit-appearance: none; width: 4px; height: var(--hand); }
+.slider input::-moz-range-thumb { width: 4px; height: var(--hand); border: 0; }
+.slider.range input { pointer-events: none; }
+.slider.range input::-webkit-slider-thumb { pointer-events: auto; width: 24px; }
+.slider.range input::-moz-range-thumb { pointer-events: auto; width: 24px; }
+.slider i, .slider output { position: absolute; pointer-events: none; }
+.slider .active, .slider .inactive, .slider .before { top: calc((var(--hand) - var(--track)) / 2); height: var(--track); }
+.slider .active { left: 0; width: calc(var(--x) - 8px); border-radius: var(--corner) 2px 2px var(--corner); background: var(--primary); }
+.slider .inactive { left: calc(var(--x) + 8px); right: 0; border-radius: 2px var(--corner) var(--corner) 2px; background: var(--secondary-container); }
+.slider .stop, .slider .tick { top: calc(var(--hand) / 2 - 2px); width: 4px; height: 4px; border-radius: 50%; background: var(--on-secondary-container); }
+.slider .stop { right: 4px; }
+.slider .tick { left: calc(var(--at) * (100% - 12px) + 4px); }
+.slider .tick.on { background: var(--on-primary); }
+.slider .handle { left: var(--x); top: 0; width: 4px; height: var(--hand); translate: -50%; border-radius: 2px; background: var(--primary); }
+.slider input:active ~ .handle.a, .slider input:focus-visible ~ .handle.a { width: 2px; }
+.slider input:focus-visible ~ .handle.a { outline: 3px solid var(--secondary); outline-offset: 2px; }
+.slider output { left: var(--x); bottom: calc(100% + 12px); display: grid; place-items: center; width: 48px; height: 44px; translate: -50%; border-radius: 22px; background: var(--inverse-surface); color: var(--inverse-on-surface); font: var(--label-large); visibility: hidden; }
+.slider input:active ~ output, .slider input:focus-visible ~ output { visibility: visible; }
+.slider .inset { left: 8px; top: calc(var(--hand) / 2 - 12px); color: var(--on-primary); }
+/* centred: the active track runs from the middle to the handle */
+.slider.centred .before { left: 0; width: calc(min(var(--x), 50%) - 8px); border-radius: var(--corner) 2px 2px var(--corner); background: var(--secondary-container); }
+.slider.centred .active { left: calc(min(var(--x), 50%) + 1px); width: calc(max(var(--x), 50%) - min(var(--x), 50%) - 9px); border-radius: 2px; }
+.slider.centred .inactive { left: calc(max(var(--x), 50%) + 8px); }
+/* range: two handles */
+.slider.range .before { left: 0; width: calc(var(--y) - 8px); border-radius: var(--corner) 2px 2px var(--corner); background: var(--secondary-container); }
+.slider.range .active { left: calc(var(--y) + 8px); width: calc(var(--x) - var(--y) - 16px); border-radius: 2px; }
+.slider.range .handle.b { left: var(--y); }
+.slider.range input.low:focus-visible ~ .handle.b { width: 2px; outline: 3px solid var(--secondary); outline-offset: 2px; }
+.slider.disabled { opacity: .38; pointer-events: none; }
+.slider-vertical { height: 240px; width: var(--w, 44px); }
+.slider-vertical .slider { width: 240px; transform-origin: 0 0; transform: translateY(240px) rotate(-90deg); }
+
+/* Menus: vertical (expressive). Corners 16, items 44, selected tertiary-container. */
+.anchor { position: relative; display: inline-block; }
+.menu { position: absolute; z-index: 5; margin: 0; min-width: 200px; max-width: 280px; padding: 2px 4px; border: 0; border-radius: var(--corner-large); background: var(--surface-container-low); color: var(--on-surface); box-shadow: 0 1px 2px rgb(0 0 0 / .3), 0 2px 6px 2px rgb(0 0 0 / .15); animation: appear var(--spatial); transform-origin: top left; }
+.menu.static { position: static; animation: none; }
+.menu button { position: relative; display: flex; align-items: center; gap: 12px; width: 100%; min-height: 44px; padding: 8px 16px; border: 0; border-radius: var(--corner-extra-small); background: none; color: inherit; font: var(--label-large); text-align: left; }
+.menu button:first-child { border-top-left-radius: var(--corner-medium); border-top-right-radius: var(--corner-medium); }
+.menu button:last-child { border-bottom-left-radius: var(--corner-medium); border-bottom-right-radius: var(--corner-medium); }
+.menu button .icon { font-size: 20px; color: var(--on-surface-variant); }
+.menu button .text { flex: 1; display: flex; flex-direction: column; }
+.menu button small { font: var(--body-small); color: var(--on-surface-variant); }
+.menu button kbd { font: var(--label-large); color: var(--on-surface-variant); }
+.menu button[aria-checked='true'], .menu button[aria-selected='true'] { border-radius: var(--corner-medium); background: var(--tertiary-container); color: var(--on-tertiary-container); }
+.menu button[aria-checked='true'] .icon, .menu button[aria-selected='true'] .icon { color: inherit; }
+.menu button[aria-disabled='true'] { color: color-mix(in srgb, var(--on-surface) 38%, transparent); cursor: default; }
+.menu button[aria-disabled='true']::before { opacity: 0; }
+.menu button[aria-disabled='true'] .icon { color: inherit; }
+.menu hr { width: auto; margin: 2px 12px; }
+.menu.vibrant { background: var(--tertiary-container); color: var(--on-tertiary-container); }
+.menu.vibrant button :is(.icon, small, kbd) { color: inherit; }
+.menu.vibrant button[aria-checked='true'] { background: var(--tertiary); color: var(--on-tertiary); }
+.menu .submenu { position: absolute; left: calc(100% + 2px); top: 0; }
+
+/* Search: 56 high, 360–720, fully round; the focused view is contained. */
+.search { position: relative; width: 100%; max-width: 720px; }
+.search .bar { display: flex; align-items: center; gap: 4px; height: 56px; padding: 0 16px; border-radius: 28px; background: var(--surface-container-high); box-shadow: 0 1px 2px rgb(0 0 0 / .3), 0 2px 6px 2px rgb(0 0 0 / .15); }
+.search .bar input { flex: 1; min-width: 0; padding: 0 8px; border: 0; outline: 0; background: none; color: var(--on-surface); font: var(--body-large); }
+.search .bar > .icon { color: var(--on-surface); }
+.search .bar:focus-within { outline: 3px solid var(--secondary); outline-offset: 2px; }
+.search .bar .avatar { width: 30px; height: 30px; font: var(--label-large); }
+.search .results { position: absolute; z-index: 5; left: 0; right: 0; top: calc(100% + 2px); max-height: 320px; overflow: auto; border-radius: var(--corner-medium); background: var(--surface-container-high); box-shadow: 0 2px 6px 2px rgb(0 0 0 / .15); }
+.search .results .item { background: var(--surface-container-high); }
+dialog.search-full { width: 100%; max-width: 100%; height: 100%; max-height: 100%; margin: 0; padding: 12px; border: 0; background: var(--surface-container-low); }
+dialog.search-full .search .bar { box-shadow: none; }
+dialog.search-full .search .results { position: static; max-height: none; margin-top: 2px; background: none; box-shadow: none; }
+dialog.search-full .search .results .item { background: var(--surface); }
+
+/* Date pickers: docked 360 (corners 16), modal 360 x 568 (corners 28), input 328. */
+.picker { width: 360px; max-width: 100%; padding: 0 12px 12px; border: 0; border-radius: var(--corner-large); background: var(--surface-container-high); color: var(--on-surface); box-shadow: 0 1px 3px rgb(0 0 0 / .3), 0 4px 8px 3px rgb(0 0 0 / .15); }
+dialog.picker { border-radius: var(--corner-extra-large); }
+.picker header { padding: 16px 12px; }
+.picker header small { font: var(--label-large); color: var(--on-surface-variant); }
+.picker header p { font: var(--headline-large); }
+.picker .nav { display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
+.picker .month { display: grid; grid-template-columns: repeat(7, 48px); justify-content: center; text-align: center; }
+.picker .month span { height: 48px; line-height: 48px; font: var(--body-large); }
+.picker .month button { position: relative; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; background: none; color: inherit; font: var(--body-large); }
+.picker.docked .month button { border-radius: 24px; }
+.picker .month button.today { box-shadow: inset 0 0 0 1px var(--primary); color: var(--primary); }
+.picker .month button[aria-selected='true'] { background: var(--primary); color: var(--on-primary); }
+.picker .month button.in-range { border-radius: 0; background: var(--secondary-container); color: var(--on-secondary-container); }
+.picker .years { display: grid; grid-template-columns: repeat(3, 72px); justify-content: space-around; gap: 12px 0; max-height: 288px; overflow: auto; }
+.picker .years button { width: 72px; height: 36px; padding: 0; border: 0; border-radius: 18px; background: none; color: var(--on-surface-variant); font: var(--body-large); }
+.picker .years button[aria-selected='true'] { background: var(--primary); color: var(--on-primary); }
+.picker .actions { display: flex; justify-content: flex-end; gap: 8px; padding-top: 12px; }
+.date-field .picker { position: absolute; z-index: 5; top: calc(100% - 16px); left: 0; }
+
+/* Time pickers: input fields 96 x 72, dial 256 with a 48 handle, AM/PM 52 wide. */
+.time { display: inline-flex; flex-direction: column; gap: 20px; padding: 24px; border-radius: var(--corner-extra-large); background: var(--surface-container); box-shadow: 0 1px 3px rgb(0 0 0 / .3), 0 4px 8px 3px rgb(0 0 0 / .15); }
+.time .fields { display: flex; align-items: center; gap: 4px; }
+.time .fields input, .time .fields > button.digit { width: 96px; height: 72px; padding: 0; border: 0; border-radius: var(--corner-medium); background: var(--surface-container-lowest); color: var(--on-surface); font: var(--display-large); text-align: center; }
+.time .fields > button.digit { height: 80px; }
+.time .fields input:focus, .time .fields > button.digit[aria-pressed='true'] { background: var(--primary-container); color: var(--on-primary-container); outline: 0; }
+.time .sep { font: var(--display-large); }
+.time .ampm { display: flex; flex-direction: column; gap: 2px; margin-left: 8px; }
+.time .ampm button { width: 52px; height: 35px; padding: 0; border: 0; border-radius: 18px; background: var(--surface-container-lowest); color: var(--on-surface-variant); font: var(--title-medium); transition: border-radius var(--spatial); }
+.time .ampm button[aria-checked='true'] { border-radius: var(--corner-large); background: var(--primary-container); color: var(--on-primary-container); font-weight: 700; }
+.dial { position: relative; width: 256px; height: 256px; align-self: center; border-radius: 50%; background: var(--surface-container-highest); touch-action: none; cursor: pointer; }
+.dial span { position: absolute; display: grid; place-items: center; width: 48px; height: 48px; translate: -50% -50%; border-radius: 50%; font: var(--body-large); z-index: 1; pointer-events: none; }
+.dial span.on { color: var(--on-primary); }
+.dial .hand { position: absolute; left: 127px; top: 24px; width: 2px; height: 104px; background: var(--primary); transform-origin: 50% 100%; }
+.dial .hand::before { content: ''; position: absolute; left: -23px; top: -24px; width: 48px; height: 48px; border-radius: 50%; background: var(--primary); }
+.dial .hand::after { content: ''; position: absolute; left: -3px; bottom: -4px; width: 8px; height: 8px; border-radius: 50%; background: var(--primary); }
+
+/* Scroll field: 200 high, corners 16, values 16 apart; active emphasized display large. */
+.scroll-field { height: 200px; width: 100px; padding: 0; margin: 0; overflow-y: auto; scroll-snap-type: y mandatory; scrollbar-width: none; list-style: none; border-radius: var(--corner-large); background: var(--surface-container-highest); text-align: center; }
+.scroll-field::before, .scroll-field::after { content: ''; display: block; height: 68px; }
+.scroll-field li { height: 64px; line-height: 64px; scroll-snap-align: center; color: var(--outline); font: var(--display-medium); line-height: 64px; cursor: pointer; }
+.scroll-field li[aria-selected='true'] { color: var(--on-surface); font: var(--display-large); font-weight: 700; line-height: 64px; }
+.scroll-field:focus-visible { outline: 2px solid var(--primary); outline-offset: 0; }
+.scroll-field:focus-visible li[aria-selected='true'] { color: var(--primary); }
+
+.field + .field { margin-top: calc(2px - var(--stack-gap, 16px)); }
+form[data-validate], dialog.full-screen .content { --stack-gap: 20px; }
+.connected .field + .field { margin-top: 0; }
+.connected .below:has(> .supporting:empty:only-child) { display: none; }
+.chip.input .remove .icon { font-size: 18px; }
+.slider.disabled { opacity: 1; }
+.slider.disabled :is(.active, .handle) { background: color-mix(in srgb, var(--on-surface) 38%, transparent); }
+.slider.disabled :is(.inactive, .before) { background: color-mix(in srgb, var(--on-surface) 12%, transparent); }
+.slider.disabled .stop { background: var(--on-surface); }
+/* An inline time picker needs no container; its AM/PM is 40 wide with 12 corners when selected. */
+div.time { padding: 0; align-self: flex-start; background: none; box-shadow: none; }
+div.time .ampm button { width: 40px; }
+div.time .ampm button[aria-checked='true'] { border-radius: var(--corner-medium); }
+/* In a time picker the scroll fields are 120 high and 100 wide; three digits need 144. */
+.time-wheels .scroll-field { height: 120px; }
+.time-wheels .scroll-field::before, .time-wheels .scroll-field::after { height: 28px; }
+.scroll-field.wide { width: 144px; }
+/* A popup that would leave the window opens the other way (playground.js). */
+.menu.flip-x { left: auto; right: 0; transform-origin: top right; }
+.menu.flip-y { top: auto; bottom: calc(100% + 4px); }
+
+/* The modal calendar has a fixed size, its actions at the bottom; the dial's AM/PM is 80 high. */
+dialog.picker[data-calendar][open] { display: flex; flex-direction: column; min-height: min(568px, calc(100% - 32px)); }
+dialog.picker[data-calendar] .calendar { flex: 1; }
+.time[data-dial] .ampm button { height: 39px; }
+.time.typing .dial { display: none; }
+.time.typing .digit { cursor: text; }
+
+/* FAB menu items stay fully round, the first and last included. */
+.fab-menu .menu button:is(:first-child, :last-child, button) { border-radius: 28px; }
+
+/* A select menu spans its field; its selected item is surface-container-highest. */
+.field .menu { max-width: none; }
+.menu[role="listbox"] button[aria-selected="true"] { background: var(--surface-container-highest); color: var(--on-surface); }
+
+/* The time picker draws its own shadow. */
+dialog:has(> .time) { overflow: visible; }
+
+.combo input { flex: 1; }
+/* Full-screen date picker: the whole window, close and Save on top. */
+dialog.picker.full[open] { width: 100%; max-width: 100%; height: 100%; max-height: 100%; min-height: 0; border-radius: 0; box-shadow: none; }
+.picker.full .full-bar { display: flex; justify-content: space-between; align-items: center; padding: 8px 0 0; }
+.picker.full .calendar { max-width: 360px; width: 100%; margin: 0 auto; }
+
+/* A scroll field is dragged, not selected. In the 120 high time picker the values are 48 apart,
+   so the neighbours stay at least half visible. */
+.scroll-field { user-select: none; cursor: grab; overscroll-behavior: contain; }
+.scroll-field.dragging { scroll-snap-type: none; cursor: grabbing; }
+.time-wheels .scroll-field li, .time-wheels .scroll-field li[aria-selected='true'] { height: 48px; line-height: 48px; }
+.time-wheels .scroll-field::before, .time-wheels .scroll-field::after { height: 36px; }
+
+.picker.full[open] .calendar { display: flex; flex-direction: column; min-height: 0; }
+.picker.full .months { flex: 1; overflow-y: auto; }
+.picker.full .months h3 { padding: 16px 12px 4px; }

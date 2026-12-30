@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Progress indicators · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Progress indicators</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>A wait over 5 s. Determinate when real progress is known, indeterminate when it isn’t.</li><li>Wavy suits long, expressive processes.</li></ul></div><div><h3>Where</h3><ul><li>Linear along the edge of what loads.</li><li>Circular centred on what loads, or where new items will appear.</li><li>In a button: circular, in the label’s colour, with no track.</li></ul></div><div><h3>Avoid</h3><ul><li>One indicator per item in a group.</li><li>Covering existing content.</li><li>Different variants for the same process.</li><li>Blocking a long wait with no way to leave the page.</li></ul></div></section>
+<section>
+<h2>Determinate</h2>
+<div id="det" style="display:flex;flex-direction:column;gap:24px"><p class="note">Linear, flat</p><div class="progress-linear" role="progressbar" aria-label="Uploading photos" data-value="60" aria-valuenow="60"></div><p class="note">Linear, wavy</p><div class="progress-linear" role="progressbar" aria-label="Exporting video" data-wavy data-value="60" aria-valuenow="60"></div><p class="note">Circular, flat and wavy</p><div class="row"><div class="progress-circular" role="progressbar" aria-label="Downloading map" data-value="60" aria-valuenow="60"></div>
+<div class="progress-circular" role="progressbar" aria-label="Backing up files" data-wavy data-value="60" aria-valuenow="60"></div></div></div>
+<div class="row"><button type="button" class="btn state tonal" data-run="det">Run from 0</button></div>
+</section>
+<section>
+<h2>Indeterminate</h2>
+<p class="note">Linear, flat</p>
+<div class="progress-linear" role="progressbar" aria-label="Loading article" ></div>
+<p class="note">Linear, wavy</p>
+<div class="progress-linear" role="progressbar" aria-label="Syncing mail" data-wavy></div>
+<p class="note">Circular, flat and wavy</p>
+<div class="row"><div class="progress-circular" role="progressbar" aria-label="Loading report" ></div>
+<div class="progress-circular" role="progressbar" aria-label="Refreshing page" data-wavy></div></div>
+</section>
+<section>
+<h2>Large, for large windows</h2>
+<div class="row"><div class="progress-circular" role="progressbar" aria-label="Installing update" data-wavy data-size="120" data-value="70" aria-valuenow="70"></div></div>
+</section>
+<section>
+<h2>In a button</h2>
+<div class="row"><button type="button" class="btn filled state" disabled aria-busy="true"><div class="progress-circular" role="progressbar" aria-label="Saving" data-size="18"></div>Saving</button>
+<button type="button" class="btn tonal state"><div class="progress-circular" role="progressbar" aria-label="Sending" data-size="18"></div>Sending</button></div>
+</section>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

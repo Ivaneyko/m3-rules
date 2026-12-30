@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time pickers · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Time pickers</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>Only when any minute can be chosen. Scroll, input or dial.</li></ul></div><div><h3>Where</h3><ul><li>Inline where possible; the dial only in a modal.</li></ul></div><div><h3>Avoid</h3><ul><li>A dial that scrolls or is cut off.</li><li>No text input alternative.</li><li>Preset times: use buttons.</li></ul></div></section>
+<section>
+<h2>Input: typed, inline or modal</h2>
+<div class="time"><span class="note">Enter time</span><div class="fields"><input aria-label="Hour" inputmode="numeric" maxlength="2" value="07"><span class="sep" aria-hidden="true">:</span><input aria-label="Minute" inputmode="numeric" maxlength="2" value="30"><div class="ampm" role="radiogroup" aria-label="AM or PM"><button type="button" role="radio" class="state" aria-checked="true">AM</button><button type="button" role="radio" class="state" aria-checked="false">PM</button></div></div></div>
+</section>
+<section>
+<h2>Dial: modal only; hour first, then minutes</h2>
+<div class="row"><button type="button" class="btn state tonal" data-open="tp"><span class="icon " aria-hidden="true">schedule</span>Set alarm</button></div>
+</section>
+<dialog id="tp" aria-label="Select time" style="padding:0;border:0;background:none"><form method="dialog" class="time" data-dial><div class="fields"><button type="button" class="digit state" aria-label="Hour"></button><span class="sep" aria-hidden="true">:</span><button type="button" class="digit state" aria-label="Minute"></button><div class="ampm" role="radiogroup" aria-label="AM or PM"><button type="button" role="radio" class="state" aria-checked="true">AM</button><button type="button" role="radio" class="state" aria-checked="false">PM</button></div></div><div class="dial" tabindex="0" role="slider" aria-label="Time dial"></div><div class="row" style="justify-content:space-between"><button type="button" class="icon-btn state " aria-label="Toggle input picker" title="Toggle input picker" data-typing><span class="icon " aria-hidden="true">keyboard</span></button><span><button class="btn text state" >Cancel</button><button class="btn text state" >OK</button></span></div></form></dialog>
+<section>
+<h2>Scroll: compact, inline or on a sheet</h2>
+<div class="row time-wheels"><ul class="scroll-field " tabindex="0" role="listbox" aria-label="Hour" data-start="6"><li role="option">1</li><li role="option">2</li><li role="option">3</li><li role="option">4</li><li role="option">5</li><li role="option">6</li><li role="option">7</li><li role="option">8</li><li role="option">9</li><li role="option">10</li><li role="option">11</li><li role="option">12</li></ul><ul class="scroll-field " tabindex="0" role="listbox" aria-label="Minute" data-start="30"><li role="option">00</li><li role="option">01</li><li role="option">02</li><li role="option">03</li><li role="option">04</li><li role="option">05</li><li role="option">06</li><li role="option">07</li><li role="option">08</li><li role="option">09</li><li role="option">10</li><li role="option">11</li><li role="option">12</li><li role="option">13</li><li role="option">14</li><li role="option">15</li><li role="option">16</li><li role="option">17</li><li role="option">18</li><li role="option">19</li><li role="option">20</li><li role="option">21</li><li role="option">22</li><li role="option">23</li><li role="option">24</li><li role="option">25</li><li role="option">26</li><li role="option">27</li><li role="option">28</li><li role="option">29</li><li role="option">30</li><li role="option">31</li><li role="option">32</li><li role="option">33</li><li role="option">34</li><li role="option">35</li><li role="option">36</li><li role="option">37</li><li role="option">38</li><li role="option">39</li><li role="option">40</li><li role="option">41</li><li role="option">42</li><li role="option">43</li><li role="option">44</li><li role="option">45</li><li role="option">46</li><li role="option">47</li><li role="option">48</li><li role="option">49</li><li role="option">50</li><li role="option">51</li><li role="option">52</li><li role="option">53</li><li role="option">54</li><li role="option">55</li><li role="option">56</li><li role="option">57</li><li role="option">58</li><li role="option">59</li></ul><ul class="scroll-field " tabindex="0" role="listbox" aria-label="AM or PM" data-start="0"><li role="option">AM</li><li role="option">PM</li></ul></div>
+</section>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toolbars · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Toolbars</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>Actions for the page, more than an app bar holds. Docked for global ones, floating for contextual ones.</li></ul></div><div><h3>Where</h3><ul><li>Docked at the bottom; floating 16 from the edge (24 when vertical).</li></ul></div><div><h3>Avoid</h3><ul><li>Together with a navigation bar.</li><li>A filled button and a FAB together.</li></ul></div></section>
+<section>
+<h2>Docked, standard</h2>
+<div class="frame" style=""><div class="toolbar " role="toolbar" aria-label="Formatting"><button type="button" class="icon-btn state tonal" aria-label="Bold" title="Bold" data-toggle aria-pressed="true"><span class="icon " aria-hidden="true">format_bold</span></button><button type="button" class="icon-btn state tonal" aria-label="Italic" title="Italic" data-toggle aria-pressed="false"><span class="icon " aria-hidden="true">format_italic</span></button><button type="button" class="icon-btn state tonal" aria-label="Underline" title="Underline" data-toggle aria-pressed="false"><span class="icon " aria-hidden="true">format_underlined</span></button><button type="button" class="icon-btn state " aria-label="Add link" title="Add link" ><span class="icon " aria-hidden="true">link</span></button><button type="button" class="icon-btn state " aria-label="Add image" title="Add image" ><span class="icon " aria-hidden="true">image</span></button></div></div>
+</section>
+<section>
+<h2>Docked, vibrant</h2>
+<div class="frame" style=""><div class="toolbar vibrant" role="toolbar" aria-label="Editing"><button type="button" class="icon-btn state tonal" aria-label="Bold" title="Bold" data-toggle aria-pressed="true"><span class="icon " aria-hidden="true">format_bold</span></button><button type="button" class="icon-btn state tonal" aria-label="Italic" title="Italic" data-toggle aria-pressed="false"><span class="icon " aria-hidden="true">format_italic</span></button><button type="button" class="icon-btn state tonal" aria-label="Underline" title="Underline" data-toggle aria-pressed="false"><span class="icon " aria-hidden="true">format_underlined</span></button><button type="button" class="icon-btn state " aria-label="Add link" title="Add link" ><span class="icon " aria-hidden="true">link</span></button><button type="button" class="icon-btn state " aria-label="Add image" title="Add image" ><span class="icon " aria-hidden="true">image</span></button></div></div>
+</section>
+<section>
+<h2>Floating</h2>
+<div class="row"><div class="toolbar floating" role="toolbar" aria-label="History"><button type="button" class="icon-btn state " aria-label="Undo" title="Undo" ><span class="icon " aria-hidden="true">undo</span></button><button type="button" class="icon-btn state " aria-label="Redo" title="Redo" ><span class="icon " aria-hidden="true">redo</span></button><button type="button" class="icon-btn state filled wide" aria-label="Insert" title="Insert" ><span class="icon " aria-hidden="true">add</span></button><button type="button" class="icon-btn state " aria-label="Delete" title="Delete" ><span class="icon " aria-hidden="true">delete</span></button></div></div>
+</section>
+<section>
+<h2>Floating with a FAB</h2>
+<div class="toolbar-row"><div class="toolbar floating" role="toolbar" aria-label="Draft"><button type="button" class="icon-btn state " aria-label="Undo" title="Undo" ><span class="icon " aria-hidden="true">undo</span></button><button type="button" class="icon-btn state " aria-label="Redo" title="Redo" ><span class="icon " aria-hidden="true">redo</span></button><button type="button" class="icon-btn state " aria-label="Colour" title="Colour" ><span class="icon " aria-hidden="true">palette</span></button></div><button type="button" class="fab state secondary" aria-label="Done" title="Done"><span class="icon filled" aria-hidden="true">check</span></button></div>
+<div class="toolbar-row"><div class="toolbar floating vibrant" role="toolbar" aria-label="Draft, vibrant"><button type="button" class="icon-btn state " aria-label="Undo" title="Undo" ><span class="icon " aria-hidden="true">undo</span></button><button type="button" class="icon-btn state " aria-label="Redo" title="Redo" ><span class="icon " aria-hidden="true">redo</span></button><button type="button" class="icon-btn state " aria-label="Colour" title="Colour" ><span class="icon " aria-hidden="true">palette</span></button></div><button type="button" class="fab state tertiary" aria-label="Done" title="Done"><span class="icon filled" aria-hidden="true">check</span></button></div>
+</section>
+<section>
+<h2>Floating, vertical, for larger windows</h2>
+<div class="row"><div class="toolbar floating vertical" role="toolbar" aria-label="Drawing"><button type="button" class="icon-btn state " aria-label="Pen" title="Pen" ><span class="icon " aria-hidden="true">edit</span></button><button type="button" class="icon-btn state " aria-label="Eraser" title="Eraser" ><span class="icon " aria-hidden="true">ink_eraser</span></button><button type="button" class="icon-btn state " aria-label="Shapes" title="Shapes" ><span class="icon " aria-hidden="true">shapes</span></button></div></div>
+</section>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

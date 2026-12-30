@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Button groups · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Button groups</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>Standard: related actions that react to each other.</li><li>Connected: choosing options, switching views, sorting. It replaces the segmented button.</li></ul></div><div><h3>Where</h3><ul><li>One line, spanning its page or surface, with a maximum width on large windows.</li></ul></div><div><h3>Avoid</h3><ul><li>Text or standard icon buttons in a group.</li><li>Mixed colour styles in a connected group.</li><li>Wrapping to a second line.</li></ul></div></section>
+<section>
+<h2>Standard group: press a button and its neighbours give way</h2>
+<div class="row"><div class="group-standard xs" role="group" aria-label="Playback"><button type="button" class="icon-btn state tonal xs" aria-label="Previous" title="Previous" ><span class="icon " aria-hidden="true">skip_previous</span></button><button type="button" class="icon-btn state filled wide xs" aria-label="Play" title="Play" ><span class="icon " aria-hidden="true">play_arrow</span></button><button type="button" class="icon-btn state tonal xs" aria-label="Next" title="Next" ><span class="icon " aria-hidden="true">skip_next</span></button></div></div>
+<div class="row"><div class="group-standard " role="group" aria-label="Playback"><button type="button" class="icon-btn state tonal " aria-label="Previous" title="Previous" ><span class="icon " aria-hidden="true">skip_previous</span></button><button type="button" class="icon-btn state filled wide " aria-label="Play" title="Play" ><span class="icon " aria-hidden="true">play_arrow</span></button><button type="button" class="icon-btn state tonal " aria-label="Next" title="Next" ><span class="icon " aria-hidden="true">skip_next</span></button></div></div>
+<div class="row"><div class="group-standard m" role="group" aria-label="Playback"><button type="button" class="icon-btn state tonal m" aria-label="Previous" title="Previous" ><span class="icon " aria-hidden="true">skip_previous</span></button><button type="button" class="icon-btn state filled wide m" aria-label="Play" title="Play" ><span class="icon " aria-hidden="true">play_arrow</span></button><button type="button" class="icon-btn state tonal m" aria-label="Next" title="Next" ><span class="icon " aria-hidden="true">skip_next</span></button></div></div>
+</section>
+<section>
+<h2>Standard group of buttons</h2>
+<div class="row"><div class="group-standard " role="group" aria-label="Playback"><button type="button" class="btn state tonal" >Reply</button><button type="button" class="btn state tonal" >Reply all</button><button type="button" class="btn state tonal" >Forward</button></div></div>
+</section>
+<section>
+<h2>Connected, single select</h2>
+<div class="group " role="group" aria-label="Calendar view" ><button type="button" class="btn state " aria-pressed="true" >Day</button><button type="button" class="btn state " aria-pressed="false" >Week</button><button type="button" class="btn state " aria-pressed="false" >Month</button></div>
+</section>
+<section>
+<h2>Connected, multi select</h2>
+<div class="group " role="group" aria-label="Filters" data-multi><button type="button" class="btn state " aria-pressed="true" data-toggle>Wifi</button><button type="button" class="btn state " aria-pressed="false" data-toggle>Parking</button><button type="button" class="btn state " aria-pressed="false" data-toggle>Pool</button></div>
+</section>
+<section>
+<h2>Connected, sizes XS to XL</h2>
+<div class="group xs" role="group" aria-label="Size XS" ><button type="button" class="btn state xs" aria-pressed="true" >S</button><button type="button" class="btn state xs" aria-pressed="false" >M</button><button type="button" class="btn state xs" aria-pressed="false" >L</button></div>
+<div class="group m" role="group" aria-label="Size M" ><button type="button" class="btn state m" aria-pressed="true" >S</button><button type="button" class="btn state m" aria-pressed="false" >M</button><button type="button" class="btn state m" aria-pressed="false" >L</button></div>
+<div class="group l" role="group" aria-label="Size L" ><button type="button" class="btn state l" aria-pressed="true" >S</button><button type="button" class="btn state l" aria-pressed="false" >M</button><button type="button" class="btn state l" aria-pressed="false" >L</button></div>
+<div class="group xl" role="group" aria-label="Size XL" ><button type="button" class="btn state xl" aria-pressed="true" >S</button><button type="button" class="btn state xl" aria-pressed="false" >M</button><button type="button" class="btn state xl" aria-pressed="false" >L</button></div>
+</section>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

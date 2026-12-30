@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign-up form · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body data-screen>
+<main class="page" style="max-width:448px">
+<h1>Create account</h1>
+<form data-validate="Account created" style="display:flex;flex-direction:column;gap:20px">
+<p class="note">* Required field</p>
+<div class="field">
+<div class="box"><input id="name" name="name" type="text" placeholder=" " value="" aria-describedby="name-help" data-error="Enter your name" required autocomplete="name"><label for="name">Name*</label><span class="icon" data-error-icon role="img" aria-label="Error" hidden>error</span></div>
+<div class="supporting" id="name-help"></div>
+</div>
+<div class="field">
+<div class="box"><input id="email" name="email" type="email" placeholder=" " value="" aria-describedby="email-help" data-error="Enter an address like name@example.com" required autocomplete="email"><label for="email">Email*</label><span class="icon" data-error-icon role="img" aria-label="Error" hidden>error</span></div>
+<div class="supporting" id="email-help"></div>
+</div>
+<div class="field">
+<div class="box"><input id="password" name="password" type="password" placeholder=" " value="" aria-describedby="password-help" data-error="Use 8 characters or more" required minlength="8" autocomplete="new-password"><label for="password">Password*</label><span class="icon" data-error-icon role="img" aria-label="Error" hidden>error</span></div>
+<div class="supporting" id="password-help">At least 8 characters</div>
+</div>
+<div class="field">
+<div class="box"><input id="birth" name="birth" type="text" placeholder=" " value="" aria-describedby="birth-help" data-error="Write the date as YYYY-MM-DD" pattern="\d{4}-\d{2}-\d{2}" autocomplete="bday"><label for="birth">Date of birth</label><span class="icon" data-error-icon role="img" aria-label="Error" hidden>error</span></div>
+<div class="supporting" id="birth-help">Optional. YYYY-MM-DD</div>
+</div>
+<div class="row"><button type="submit" class="btn state filled">Create account</button>
+<a class="btn state text" href="/" target="_top">Cancel</a></div>
+</form>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>
