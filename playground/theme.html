@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theme builder · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page" id="builder">
+<h1>Theme builder</h1>
+<p class="note">Choose a source colour and the whole playground, screens included, takes the theme. It stays in this browser.</p>
+<p class="field-error" data-problem role="alert" hidden></p>
+<div class="builder">
+<section class="controls" aria-label="Theme settings">
+<h3>Source colour</h3>
+<div class="row"><button type="button" class="chip state" data-preset="baseline" aria-pressed="false">Baseline</button>
+<button type="button" class="chip state" data-preset="#0b57d0" aria-pressed="false">Blue</button>
+<button type="button" class="chip state" data-preset="#146c2e" aria-pressed="false">Green</button>
+<button type="button" class="chip state" data-preset="#b3261e" aria-pressed="false">Red</button>
+<button type="button" class="chip state" data-preset="#8c5000" aria-pressed="false">Amber</button></div>
+<div class="row"><label class="swatch-input"><input type="color" name="source"><span>Your colour</span></label></div>
+<label class="pick">Scheme variant<select name="variant"><option value="TonalSpot">Tonal spot</option><option value="Fidelity">Fidelity</option><option value="Content">Content</option><option value="Vibrant">Vibrant</option><option value="Expressive">Expressive</option><option value="Neutral">Neutral</option><option value="Monochrome">Monochrome</option></select></label>
+<h3>Contrast</h3>
+<div class="group" role="group" aria-label="Contrast"><button type="button" class="btn state " data-contrast="0" aria-pressed="false">Standard</button><button type="button" class="btn state " data-contrast="0.5" aria-pressed="false">Medium</button><button type="button" class="btn state " data-contrast="1" aria-pressed="false">High</button></div>
+<h3>Brand colours, optional</h3>
+<div class="row"><label class="swatch-input"><input type="color" name="secondary"><span>Secondary<small class="note" data-optional="secondary"></small></span></label><button type="button" class="icon-btn state " aria-label="Clear secondary" title="Clear secondary" data-clear="secondary"><span class="icon " aria-hidden="true">close</span></button></div>
+<div class="row"><label class="swatch-input"><input type="color" name="tertiary"><span>Tertiary<small class="note" data-optional="tertiary"></small></span></label><button type="button" class="icon-btn state " aria-label="Clear tertiary" title="Clear tertiary" data-clear="tertiary"><span class="icon " aria-hidden="true">close</span></button></div>
+<div class="row"><label class="swatch-input"><input type="color" name="neutral"><span>Neutral<small class="note" data-optional="neutral"></small></span></label><button type="button" class="icon-btn state " aria-label="Clear neutral" title="Clear neutral" data-clear="neutral"><span class="icon " aria-hidden="true">close</span></button></div>
+<h3>Extra colour, such as success</h3>
+<div class="row"><label class="swatch-input"><input type="color" name="extra"><span>Extra<small class="note" data-optional="extra"></small></span></label><button type="button" class="icon-btn state " aria-label="Clear extra" title="Clear extra" data-clear="extra"><span class="icon " aria-hidden="true">close</span></button></div>
+<label class="check"><input type="checkbox" name="harmonise">Harmonise it towards the source</label>
+<label class="pick">Typeface<select name="font"><option value="Roboto Flex">Roboto Flex</option><option value="Inter">Inter</option><option value="Noto Sans">Noto Sans</option><option value="Nunito">Nunito</option><option value="Roboto Serif">Roboto Serif</option></select></label>
+</section>
+<section aria-label="Preview">
+<h2>Components</h2>
+<div class="card outlined">
+<div class="row"><button type="button" class="btn state filled" >Filled</button>
+<button type="button" class="btn state tonal" >Tonal</button>
+<button type="button" class="btn state outlined" >Outlined</button>
+<button type="button" class="btn state text" >Text</button>
+<button type="button" class="icon-btn state filled" aria-label="Favourite" title="Favourite" ><span class="icon " aria-hidden="true">favorite</span></button></div>
+<div class="row"><button type="button" class="chip state" data-toggle aria-pressed="true"><span class="icon " aria-hidden="true">check</span>Selected</button>
+<button type="button" class="chip state" data-toggle aria-pressed="false"><span class="icon " aria-hidden="true">check</span>Filter</button>
+<input type="checkbox" role="switch" class="switch" checked aria-label="Sample switch">
+<button type="button" class="fab state" aria-label="Compose"><span class="icon " aria-hidden="true">edit</span></button></div>
+<div class="field"><div class="box"><input id="t-name" placeholder=" "><label for="t-name">Name</label></div><div class="supporting">Supporting text</div></div>
+<div class="slider" style="--p:.6"><input type="range" min="0" max="100" value="60" aria-label="Sample slider"><i class="active"></i><i class="inactive"></i><i class="stop"></i><i class="handle a"></i></div>
+<ul class="list"><li class="item " ><span class="avatar" aria-hidden="true">A</span><span class="text">Anna Koval<small>Order shipped</small></span></li><li class="item " ><span class="icon " aria-hidden="true">inventory_2</span><span class="text">Parcel 1042<small>Arrives Friday</small></span></li></ul>
+<div class="row"><button type="button" class="btn state tonal" data-snackbar="Saved" data-action="Undo">Show a snackbar</button></div>
+</div>
+<h2>Colour roles</h2>
+<h3>Primary</h3><ul class="roles"><li style="background:var(--primary);color:var(--on-primary)">primary</li><li style="background:var(--on-primary);color:var(--primary)">on-primary</li><li style="background:var(--primary-container);color:var(--on-primary-container)">primary-container</li><li style="background:var(--on-primary-container);color:var(--primary-container)">on-primary-container</li></ul><h3>Secondary</h3><ul class="roles"><li style="background:var(--secondary);color:var(--on-secondary)">secondary</li><li style="background:var(--on-secondary);color:var(--secondary)">on-secondary</li><li style="background:var(--secondary-container);color:var(--on-secondary-container)">secondary-container</li><li style="background:var(--on-secondary-container);color:var(--secondary-container)">on-secondary-container</li></ul><h3>Tertiary</h3><ul class="roles"><li style="background:var(--tertiary);color:var(--on-tertiary)">tertiary</li><li style="background:var(--on-tertiary);color:var(--tertiary)">on-tertiary</li><li style="background:var(--tertiary-container);color:var(--on-tertiary-container)">tertiary-container</li><li style="background:var(--on-tertiary-container);color:var(--tertiary-container)">on-tertiary-container</li></ul><h3>Error</h3><ul class="roles"><li style="background:var(--error);color:var(--on-error)">error</li><li style="background:var(--on-error);color:var(--error)">on-error</li><li style="background:var(--error-container);color:var(--on-error-container)">error-container</li><li style="background:var(--on-error-container);color:var(--error-container)">on-error-container</li></ul><h3>Surface</h3><ul class="roles"><li style="background:var(--surface);color:var(--on-surface)">surface</li><li style="background:var(--on-surface);color:var(--surface)">on-surface</li><li style="background:var(--surface-variant);color:var(--on-surface)">surface-variant</li><li style="background:var(--on-surface-variant);color:var(--surface-variant)">on-surface-variant</li></ul><h3>Surface containers</h3><ul class="roles"><li style="background:var(--surface-container-lowest);color:var(--on-surface)">surface-container-lowest</li><li style="background:var(--surface-container-low);color:var(--on-surface)">surface-container-low</li><li style="background:var(--surface-container);color:var(--on-surface)">surface-container</li><li style="background:var(--surface-container-high);color:var(--on-surface)">surface-container-high</li><li style="background:var(--surface-container-highest);color:var(--on-surface)">surface-container-highest</li></ul><h3>Outline and inverse</h3><ul class="roles"><li style="background:var(--outline);color:var(--on-surface)">outline</li><li style="background:var(--outline-variant);color:var(--on-surface)">outline-variant</li><li style="background:var(--inverse-surface);color:var(--inverse-on-surface)">inverse-surface</li><li style="background:var(--inverse-on-surface);color:var(--inverse-surface)">inverse-on-surface</li><li style="background:var(--inverse-primary);color:var(--inverse-surface)">inverse-primary</li></ul>
+<div data-extra hidden><h3>Extra</h3><ul class="roles"><li style="background:var(--extra);color:var(--on-extra)">extra</li><li style="background:var(--on-extra);color:var(--extra)">on-extra</li><li style="background:var(--extra-container);color:var(--on-extra-container)">extra-container</li><li style="background:var(--on-extra-container);color:var(--extra-container)">on-extra-container</li></ul></div>
+<h2>CSS</h2>
+<div class="row"><button type="button" class="btn state outlined" data-copy data-snackbar="CSS copied"><span class="icon " aria-hidden="true">content_copy</span>Copy CSS</button></div>
+<pre data-code tabindex="0" aria-label="Theme CSS"></pre>
+</section>
+</div>
+</main>
+<script type="module" src="theme-builder.js"></script>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

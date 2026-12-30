@@ -44,6 +44,10 @@ npm run refresh    # a new snapshot of m3.material.io and the Compose tokens, th
 npm run eval       # run tests/cases/ against a fresh agent and grade the answers (needs kiro-cli)
 ```
 
+### Playground
+
+`npm run playground` serves test pages on `http://127.0.0.1:4173`: one per component, listed by the site's categories, and screens that combine them (sign-up, settings, an adaptive store), shown in a viewer at phone, tablet and desktop widths. They show how the rules look; a wrong page means fixing the rule or the page. Each component page starts with when to use the component, where to put it and what to avoid. `tokens.css` is generated from `sources/tokens/base/` and the HTML pages from `scripts/playground-pages.mjs` and `scripts/playground-usage.mjs`, so edit those, not the output. The theme builder generates a colour scheme from a source colour and applies it to every page; it needs `npm install` once, for Google's `material-color-utilities`. The fonts and icons load from Google Fonts. `npm run sync` doesn't copy the playground into projects.
+
 A change to a rule cites the source it comes from. A refresh that changes a source updates every rule file built on it in the same PR, with a new `Sources read` date.
 
 ## License

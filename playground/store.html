@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Store (adaptive) · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body data-screen>
+<style>
+.shell { display:flex; min-height:calc(100vh - 40px); }
+.shell > div { flex:1; min-width:0; padding-bottom:88px; }
+body > .nav-bar { position:fixed; gap:0; z-index:4; left:0; right:0; bottom:0; }
+.panes { display:grid; gap:24px; padding:16px; align-items:start; }
+.fab-spot { position:fixed; z-index:4; right:16px; bottom:80px; }
+@media (min-width:600px) { .panes { padding:24px; } .fab-spot { bottom:24px; } .shell > div { padding-bottom:0; } }
+@media (min-width:840px) { .panes { grid-template-columns:360px 1fr; } .shell .back { display:none; } }
+@media (max-width:839px) { .shell:not(.detail) .detail-pane, .shell.detail .list-pane { display:none; } }
+@media (max-width:599px) { body:has(.shell.detail) .fab-spot { display:none; } }
+@media (max-width:599px) { .shell .rail { display:none; } }
+@media (min-width:600px) { body > .nav-bar { display:none; } body:has(.nav-bar) .snackbar { bottom:16px; } }
+</style>
+<div class="shell">
+<nav class="rail" aria-label="Main"><button type="button" class="nav-item" aria-current="page"><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">home</span></span></span>Home</button><button type="button" class="nav-item" ><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">grid_view</span></span></span>Catalogue</button><button type="button" class="nav-item" ><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">shopping_bag</span></span></span>Basket</button><button type="button" class="nav-item" ><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">person</span></span></span>Account</button></nav>
+<div>
+<header class="app-bar"><h1>Orders</h1><button type="button" class="icon-btn state " aria-label="Search orders" title="Search orders" ><span class="icon " aria-hidden="true">search</span></button><button type="button" class="icon-btn state " aria-label="Account" title="Account" ><span class="icon " aria-hidden="true">account_circle</span></button></header>
+<main class="panes">
+<section class="list-pane" aria-label="Orders">
+<div class="row"><button type="button" class="chip state" data-toggle aria-pressed="false"><span class="icon " aria-hidden="true">check</span>Open</button>
+<button type="button" class="chip state" data-toggle aria-pressed="false"><span class="icon " aria-hidden="true">check</span>This month</button></div>
+<div class="list"><button class="item state" type="button" aria-current="true" data-order="1042" data-status="Shipped. Arrives Friday."><span class="icon " aria-hidden="true">package_2</span><span class="text">Order 1042<small>Shipped · Arrives Friday</small></span></button><button class="item state" type="button"  data-order="1038" data-status="Packing. Leaves tomorrow."><span class="icon " aria-hidden="true">package_2</span><span class="text">Order 1038<small>Packing · Leaves tomorrow</small></span></button><button class="item state" type="button"  data-order="1021" data-status="Delivered. Left at the door."><span class="icon " aria-hidden="true">package_2</span><span class="text">Order 1021<small>Delivered · Left at the door</small></span></button></div>
+</section>
+<section class="card outlined detail-pane" aria-live="polite">
+<div class="row"><button type="button" class="icon-btn state back" aria-label="Back to orders" title="Back to orders" ><span class="icon " aria-hidden="true">arrow_back</span></button><h2 id="order-title">Order 1042</h2></div>
+<p class="note" id="order-status">Shipped. Arrives Friday.</p>
+<div class="progress-linear" role="progressbar" aria-label="Delivery progress" aria-valuenow="70" data-value="70"></div>
+<div class="tabs" role="tablist" aria-label="Order"><button type="button" role="tab" class="state" id="items-tab" aria-controls="items" aria-selected="true" tabindex="0"><span class="label">Items</span></button><button type="button" role="tab" class="state" id="address-tab" aria-controls="address" aria-selected="false" tabindex="-1"><span class="label">Address</span></button></div>
+<div role="tabpanel" id="items" aria-labelledby="items-tab"><ul class="list"><li class="item " ><span class="text">Fabric cover<small>Green, A5</small></span><small>€24</small></li><li class="item " ><span class="text">Card sleeve<small>Pack of 3</small></span><small>€9</small></li></ul></div>
+<div role="tabpanel" id="address" aria-labelledby="address-tab" hidden>12 Harbour Street, Aarhus</div>
+<div class="row"><button type="button" class="btn state filled" data-snackbar="Tracking link copied">Track parcel</button>
+<button type="button" class="btn state outlined" data-open="cancel">Cancel order</button></div>
+</section>
+</main>
+</div>
+</div>
+<button type="button" class="fab state fab-spot"><span class="icon " aria-hidden="true">add</span>New order</button>
+<nav class="nav-bar" aria-label="Main"><button type="button" class="nav-item" aria-current="page"><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">home</span></span></span>Home</button><button type="button" class="nav-item" ><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">grid_view</span></span></span>Catalogue</button><button type="button" class="nav-item" ><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">shopping_bag</span></span></span>Basket</button><button type="button" class="nav-item" ><span class="pill"><span class="badged"><span class="icon " aria-hidden="true">person</span></span></span>Account</button></nav>
+<dialog class="dialog" role="alertdialog" id="cancel" aria-labelledby="cancel-title"><h2 id="cancel-title">Cancel this order?</h2><p>The items go back on sale and you are refunded.</p><form method="dialog" class="actions"><button class="btn text state" >Keep order</button><button class="btn text state" value="cancel">Cancel order</button></form></dialog>
+<script>
+document.addEventListener('click', (event) => {
+  const order = event.target.closest('[data-order]');
+  if (event.target.closest('.back')) document.querySelector('.shell').classList.remove('detail');
+  if (!order) return;
+  document.querySelector('.shell').classList.add('detail');
+  for (const other of document.querySelectorAll('[data-order]')) other.removeAttribute('aria-current');
+  order.setAttribute('aria-current', 'true');
+  document.getElementById('order-title').textContent = 'Order ' + order.dataset.order;
+  document.getElementById('order-status').textContent = order.dataset.status;
+});
+</script>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

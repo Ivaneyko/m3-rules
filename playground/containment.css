@@ -1,0 +1,123 @@
+/* Cards, lists, dividers, carousel, dialogs and sheets: components/containment.md. */
+
+/* Cards: corners 12, sides 16, at most 8 apart. Only an actionable card has state layers. */
+.card { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 16px; border: 0; border-radius: var(--corner-medium); background: var(--surface-container-highest); color: var(--on-surface); text-align: left; font: var(--body-medium); }
+.card.elevated { background: var(--surface-container-low); box-shadow: 0 1px 2px rgb(0 0 0 / .3), 0 1px 3px 1px rgb(0 0 0 / .15); }
+.card.outlined { background: var(--surface); border: 1px solid var(--outline-variant); }
+.card.elevated.state:hover { box-shadow: 0 1px 2px rgb(0 0 0 / .3), 0 2px 6px 2px rgb(0 0 0 / .15); }
+a.card { text-decoration: none; }
+.card > .icon { color: var(--primary); }
+.card strong { font: var(--title-medium); }
+.card .media { margin: -16px -16px 8px; height: 120px; border-radius: var(--corner-medium) var(--corner-medium) 0 0; background: linear-gradient(135deg, var(--primary-container), var(--tertiary-container)); }
+.card .overflow { position: absolute; right: 8px; bottom: 16px; }
+.cards { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+
+/* Lists: expressive. Item corners 4, 12 hovered, 16 focused, pressed or selected. */
+.list { display: flex; flex-direction: column; margin: 0; padding: 0; list-style: none; border-radius: var(--corner-large); overflow: hidden; }
+.list, .list.segmented { gap: 2px; }
+.list.standard { gap: 0; }
+.list.standard .item { background: var(--surface); }
+.item { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 56px; padding: 10px 16px; border: 0; border-radius: var(--corner-extra-small); background: var(--surface-container-low); color: var(--on-surface); font: var(--body-large); text-align: left; transition: border-radius var(--spatial), background-color var(--effects); }
+.item.two { min-height: 72px; }
+.item.three { min-height: 88px; align-items: flex-start; }
+:is(button, a, label, [role='option']).item:hover { border-radius: var(--corner-medium); }
+:is(button, a, label, [role='option']).item:is(:focus-visible, :active) { border-radius: var(--corner-large); outline-offset: -3px; }
+.item:is([aria-current='true'], [aria-selected='true'], :has(input:checked)) { border-radius: var(--corner-large); background: var(--secondary-container); color: var(--on-secondary-container); }
+.item .text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.item small { font: var(--body-medium); color: var(--on-surface-variant); }
+.item .overline { font: var(--label-small); color: var(--on-surface-variant); }
+.item .meta { font: var(--label-small); color: var(--on-surface-variant); }
+.item > .icon { font-size: 20px; color: var(--on-surface-variant); }
+.item:is([aria-current='true'], [aria-selected='true'], :has(input:checked)) :is(small, .overline, .meta, > .icon) { color: inherit; }
+.avatar { display: grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: 50%; background: var(--primary-container); color: var(--on-primary-container); font: var(--title-medium); }
+.thumb { width: 56px; height: 56px; flex: none; border-radius: var(--corner-small); background: linear-gradient(135deg, var(--primary-container), var(--tertiary-container)); }
+.thumb.video { width: 100px; }
+.item .primary-action { flex: 1; display: flex; align-items: center; gap: 12px; min-width: 0; min-height: 48px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; border-radius: var(--corner-small); }
+.expander summary { list-style: none; cursor: pointer; }
+.expander summary .toggle { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; }
+.expander[open] summary .toggle { background: var(--surface-container); }
+.expander[open] summary .toggle .icon { rotate: 180deg; }
+.expander .list { padding: 2px 0 0 24px; }
+
+/* Dividers: 1 thick, outline-variant. */
+hr { width: 100%; margin: 8px 0; border: 0; border-top: 1px solid var(--outline-variant); }
+hr.inset { width: auto; margin-left: 16px; align-self: stretch; }
+hr.middle { width: auto; margin-left: 16px; margin-right: 16px; align-self: stretch; }
+.vertical-divider { width: 1px; align-self: stretch; background: var(--outline-variant); }
+
+/* Carousel: items corners 28, 8 apart, 16 at the sides, 8 above and below; they snap. */
+.carousel { display: flex; gap: 8px; margin: 0; padding: 8px 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 16px; scrollbar-width: none; list-style: none; }
+.carousel li { flex: none; scroll-snap-align: start; }
+.carousel button { display: flex; align-items: flex-end; width: 100%; height: 200px; padding: 16px; border: 0; border-radius: var(--corner-extra-large); background: linear-gradient(160deg, var(--secondary-container), var(--primary-container)); color: var(--on-primary-container); font: var(--title-medium); text-align: left; overflow: hidden; white-space: nowrap; }
+.carousel li:nth-child(3n + 2) button { background: linear-gradient(160deg, var(--tertiary-container), var(--secondary-container)); }
+/* multi-browse and hero: item widths follow keylines and change as they move (containment.js) */
+.carousel.keyed { position: relative; display: block; height: 216px; padding: 0; overflow: hidden; touch-action: pan-y; cursor: grab; user-select: none; }
+.carousel.keyed li { position: absolute; top: 8px; transition: left var(--spatial), width var(--spatial); }
+.carousel.keyed.dragging li { transition: none; }
+.carousel.uncontained { cursor: grab; user-select: none; }
+.carousel.uncontained.dragging { scroll-snap-type: none; }
+.carousel.uncontained { padding-right: 0; }
+.carousel.uncontained li { width: 180px; }
+.carousel.full { flex-direction: column; gap: 16px; height: 420px; padding: 0; overflow: hidden auto; scroll-snap-type: y mandatory; scroll-padding: 0; }
+.carousel.full li { height: 100%; flex: 0 0 100%; }
+.carousel.full button { height: 100%; border-radius: 0; }
+
+/* Basic dialog: 280–560 wide, corners 28, padding 24, actions at the trailing edge. */
+dialog { color: var(--on-surface); }
+dialog::backdrop { background: color-mix(in srgb, var(--scrim) 32%, transparent); }
+dialog[open] { animation: appear var(--spatial); }
+@keyframes appear { from { opacity: 0; scale: .9; } }
+dialog.dialog { width: min(560px, calc(100vw - 48px)); min-width: 280px; padding: 24px; border: 0; border-radius: var(--corner-extra-large); background: var(--surface-container-high); box-shadow: 0 1px 3px rgb(0 0 0 / .3), 0 4px 8px 3px rgb(0 0 0 / .15); }
+.dialog h2 { margin-bottom: 16px; font: var(--headline-small); }
+.dialog > .icon { display: block; width: 24px; margin: 0 auto 16px; color: var(--secondary); }
+.dialog > .icon ~ h2, .dialog > .icon ~ p { text-align: center; }
+.dialog p { font: var(--body-medium); color: var(--on-surface-variant); }
+.dialog .actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; margin-top: 24px; }
+
+/* Full-screen dialog (compact): header 56 with close and confirm; a basic dialog from medium up. */
+dialog.full-screen { width: 100%; max-width: 560px; height: 100%; max-height: 100%; padding: 0; border: 0; background: var(--surface); }
+dialog.full-screen header { position: sticky; top: 0; display: flex; align-items: center; gap: 8px; min-height: 56px; padding: 0 16px 0 4px; background: var(--surface); }
+dialog.full-screen header h2 { flex: 1; font: var(--title-large); }
+dialog.full-screen .content { display: flex; flex-direction: column; gap: 20px; padding: 24px 24px 0; }
+@media (min-width: 600px) { dialog.full-screen { height: auto; max-height: calc(100% - 112px); padding-bottom: 24px; border-radius: var(--corner-extra-large); background: var(--surface-container-high); } dialog.full-screen header { background: var(--surface-container-high); padding-top: 8px; } }
+
+/* Bottom sheet: top corners 28, at most 640 wide, drag handle 32 x 4 in a 48 target. */
+dialog.sheet { position: fixed; inset: auto 0 0; width: 100%; max-width: 640px; height: 50vh; max-height: calc(100% - 72px); margin: 0 auto; padding: 0 0 24px; border: 0; border-radius: var(--corner-extra-large) var(--corner-extra-large) 0 0; background: var(--surface-container-low); box-shadow: 0 -1px 3px 1px rgb(0 0 0 / .15); transition: height var(--spatial); }
+dialog.sheet[open] { animation: rise var(--spatial); }
+dialog.sheet.tall { height: calc(100% - 72px); }
+.handle-button { display: grid; place-items: center; width: 100%; height: 48px; padding: 0; border: 0; background: none; cursor: grab; touch-action: none; }
+.handle-button::after { content: ''; width: 32px; height: 4px; border-radius: 2px; background: var(--on-surface-variant); }
+.sheet-standard { border-radius: var(--corner-extra-large) var(--corner-extra-large) 0 0; background: var(--surface-container-low); box-shadow: 0 -1px 3px 1px rgb(0 0 0 / .15); }
+
+/* Side sheet: trailing edge, at most 400 wide; header 24 sides; actions 72 high, start-aligned. */
+.side-sheet { display: flex; flex-direction: column; width: 256px; flex: none; background: var(--surface); color: var(--on-surface-variant); }
+dialog.side-sheet { position: fixed; inset: 0 0 0 auto; width: min(400px, calc(100% - 56px)); height: 100%; max-height: 100%; margin: 0; padding: 0; border: 0; border-radius: var(--corner-large) 0 0 var(--corner-large); background: var(--surface-container-low); }
+dialog.side-sheet:not([open]) { display: none; }
+dialog.side-sheet[open] { animation: slide var(--spatial); }
+@keyframes slide { from { translate: 100% 0; } }
+.side-sheet header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 12px 12px 24px; }
+.side-sheet header h2 { font: var(--title-large); }
+.side-sheet .content { flex: 1; overflow-y: auto; padding: 0 24px; font: var(--body-medium); }
+.side-sheet footer { display: flex; gap: 8px; min-height: 72px; padding: 16px 24px 24px; border-top: 1px solid var(--outline-variant); }
+
+.sheet .list .item, .sheet-standard .list .item { background: transparent; }
+.sheet-standard.collapsed .list { display: none; }
+.side-sheet header h2 { color: var(--on-surface-variant); }
+/* Full-screen dialog on compact; from medium up it is a basic dialog with its actions at the bottom. */
+dialog.full-screen > .actions { display: none; }
+@media (min-width: 600px) {
+  dialog.full-screen { width: min(560px, calc(100% - 112px)); height: auto; padding: 24px; }
+  dialog.full-screen header { position: static; min-height: 0; padding: 0 0 16px; }
+  dialog.full-screen header > :not(h2) { display: none; }
+  dialog.full-screen header h2 { font: var(--headline-small); }
+  dialog.full-screen .content { padding: 0; }
+  dialog.full-screen > .actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 24px; }
+}
+
+@media (min-width: 600px) { dialog.full-screen[open] { height: fit-content; } }
+
+/* Multi-action: the primary action is the row up to the trailing actions, so its state layer fills
+   that part edge to edge. */
+.item:has(> .primary-action) { padding-block: 0; padding-left: 0; }
+.item > .primary-action { align-self: stretch; padding: 10px 16px; border-radius: inherit; }
+.item > .primary-action:focus-visible { outline-offset: -3px; }

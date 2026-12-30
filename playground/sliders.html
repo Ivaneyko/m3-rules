@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sliders · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Sliders</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>A value along a range where changes take effect at once.</li></ul></div><div><h3>Where</h3><ul><li>Larger sizes for emphasis; XL only as the focus of a page.</li></ul></div><div><h3>Avoid</h3><ul><li>Too many stops.</li><li>Vertical range sliders.</li><li>An inset icon below size M.</li></ul></div></section>
+<section>
+<h2>Standard</h2>
+<label for="s1">Volume</label>
+<div class="slider " style="--p:0.4"><input id="s1" type="range" min="0" max="100" value="40" ><i class="active"></i><i class="inactive"></i><i class="stop"></i><i class="handle a"></i><output for="s1">40</output></div>
+</section>
+<section>
+<h2>With stops: the handle snaps</h2>
+<label for="s2">Quality</label>
+<div class="slider " style="--p:0.5"><input id="s2" type="range" min="0" max="100" value="50" step="25"><i class="active"></i><i class="inactive"></i><i class="stop"></i><i class="tick" style="--at:0.25"></i><i class="tick" style="--at:0.5"></i><i class="tick" style="--at:0.75"></i><i class="handle a"></i><output for="s2">50</output></div>
+</section>
+<section>
+<h2>Centred</h2>
+<label for="s3">Balance</label>
+<div class="slider centred" style="--p:0.7"><input id="s3" type="range" min="0" max="100" value="70" ><i class="before"></i><i class="active"></i><i class="inactive"></i><i class="stop"></i><i class="handle a"></i><output for="s3">70</output></div>
+</section>
+<section>
+<h2>Range</h2>
+<label id="price">Price</label><div class="slider range" role="group" aria-labelledby="price" style="--q:.2;--p:.7"><input class="low" type="range" min="0" max="100" value="20" aria-label="Lowest price"><input type="range" min="0" max="100" value="70" aria-label="Highest price"><i class="before"></i><i class="active"></i><i class="inactive"></i><i class="stop"></i><i class="handle b"></i><i class="handle a"></i><output>20</output></div>
+</section>
+<section>
+<h2>Sizes S to XL</h2>
+<label for="s-s">Small</label>
+<div class="slider s" style="--p:0.6"><input id="s-s" type="range" min="0" max="100" value="60" ><i class="active"></i><i class="inactive"></i><i class="stop"></i><i class="handle a"></i><output for="s-s">60</output></div>
+<label for="s-m">Medium</label>
+<div class="slider m" style="--p:0.6"><input id="s-m" type="range" min="0" max="100" value="60" ><i class="active"></i><i class="inactive"></i><i class="stop"></i><i class="handle a"></i><output for="s-m">60</output></div>
+<label for="s-l">Large</label>
+<div class="slider l" style="--p:0.6"><input id="s-l" type="range" min="0" max="100" value="60" ><i class="active"></i><i class="inactive"></i><i class="stop"></i><i class="handle a"></i><output for="s-l">60</output></div>
+<label for="s-xl">Extra large</label>
+<div class="slider xl" style="--p:0.6"><input id="s-xl" type="range" min="0" max="100" value="60" ><i class="active"></i><i class="inactive"></i><i class="stop"></i><i class="handle a"></i><output for="s-xl">60</output></div>
+</section>
+<section>
+<h2>Inset icon, size M and up</h2>
+<label for="s4">Brightness</label>
+<div class="slider m" style="--p:0.6"><input id="s4" type="range" min="0" max="100" value="60" ><i class="active"></i><i class="inactive"></i><i class="stop"></i><i class="inset"><span class="icon " aria-hidden="true">brightness_6</span></i><i class="handle a"></i><output for="s4">60</output></div>
+</section>
+<section>
+<h2>Vertical</h2>
+<div class="row"><div class="slider-vertical"><div class="slider" style="--p:0.3"><input id="v1" type="range" min="0" max="100" value="30" aria-label="Bass" aria-orientation="vertical"><i class="active"></i><i class="inactive"></i><i class="stop"></i><i class="handle a"></i></div></div><div class="slider-vertical"><div class="slider" style="--p:0.65"><input id="v2" type="range" min="0" max="100" value="65" aria-label="Treble" aria-orientation="vertical"><i class="active"></i><i class="inactive"></i><i class="stop"></i><i class="handle a"></i></div></div></div>
+</section>
+<section>
+<h2>Disabled</h2>
+<label for="s5">Locked</label>
+<div class="slider disabled" style="--p:0.3"><input id="s5" type="range" min="0" max="100" value="30" disabled><i class="active"></i><i class="inactive"></i><i class="stop"></i><i class="handle a"></i><output for="s5">30</output></div>
+</section>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

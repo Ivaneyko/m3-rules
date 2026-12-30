@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Icon buttons · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Icon buttons</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>Default opens things (menu, search); toggle is on or off (favourite, bookmark).</li><li>Filled for key actions, sparingly; tonal, outlined, standard for less.</li></ul></div><div><h3>Where</h3><ul><li>App bars, toolbars, list items and cards.</li><li>Buttons of similar importance share a size. Always with a tooltip.</li></ul></div><div><h3>Avoid</h3><ul><li>Many at once: use a toolbar or group.</li><li>A toggle for an action with no selected state.</li><li>Selection shown by colour alone.</li></ul></div></section>
+<section>
+<h2>Colour styles: filled, tonal, outlined, standard</h2>
+<div class="row"><button type="button" class="icon-btn state filled" aria-label="Settings" title="Settings" ><span class="icon " aria-hidden="true">settings</span></button>
+<button type="button" class="icon-btn state tonal" aria-label="Settings" title="Settings" ><span class="icon " aria-hidden="true">settings</span></button>
+<button type="button" class="icon-btn state outlined" aria-label="Settings" title="Settings" ><span class="icon " aria-hidden="true">settings</span></button>
+<button type="button" class="icon-btn state " aria-label="Settings" title="Settings" ><span class="icon " aria-hidden="true">settings</span></button></div>
+<div class="row"><button type="button" class="icon-btn state filled" aria-label="Settings" title="Settings" disabled><span class="icon " aria-hidden="true">settings</span></button>
+<button type="button" class="icon-btn state tonal" aria-label="Settings" title="Settings" disabled><span class="icon " aria-hidden="true">settings</span></button>
+<button type="button" class="icon-btn state outlined" aria-label="Settings" title="Settings" disabled><span class="icon " aria-hidden="true">settings</span></button>
+<button type="button" class="icon-btn state " aria-label="Settings" title="Settings" disabled><span class="icon " aria-hidden="true">settings</span></button></div>
+</section>
+<section>
+<h2>Five sizes</h2>
+<div class="row"><button type="button" class="icon-btn state tonal xs" aria-label="Edit" title="Edit" ><span class="icon " aria-hidden="true">edit</span></button>
+<button type="button" class="icon-btn state tonal " aria-label="Edit" title="Edit" ><span class="icon " aria-hidden="true">edit</span></button>
+<button type="button" class="icon-btn state tonal m" aria-label="Edit" title="Edit" ><span class="icon " aria-hidden="true">edit</span></button>
+<button type="button" class="icon-btn state tonal l" aria-label="Edit" title="Edit" ><span class="icon " aria-hidden="true">edit</span></button>
+<button type="button" class="icon-btn state tonal xl" aria-label="Edit" title="Edit" ><span class="icon " aria-hidden="true">edit</span></button></div>
+</section>
+<section>
+<h2>Narrow, default, wide</h2>
+<div class="row"><button type="button" class="icon-btn state filled narrow" aria-label="Add" title="Add" ><span class="icon " aria-hidden="true">add</span></button>
+<button type="button" class="icon-btn state filled" aria-label="Add" title="Add" ><span class="icon " aria-hidden="true">add</span></button>
+<button type="button" class="icon-btn state filled wide" aria-label="Add" title="Add" ><span class="icon " aria-hidden="true">add</span></button></div>
+<div class="row"><button type="button" class="icon-btn state tonal m narrow" aria-label="Add" title="Add" ><span class="icon " aria-hidden="true">add</span></button>
+<button type="button" class="icon-btn state tonal m" aria-label="Add" title="Add" ><span class="icon " aria-hidden="true">add</span></button>
+<button type="button" class="icon-btn state tonal m wide" aria-label="Add" title="Add" ><span class="icon " aria-hidden="true">add</span></button></div>
+</section>
+<section>
+<h2>Square</h2>
+<div class="row"><button type="button" class="icon-btn state filled square xs" aria-label="Record" title="Record" ><span class="icon " aria-hidden="true">mic</span></button>
+<button type="button" class="icon-btn state filled square " aria-label="Record" title="Record" ><span class="icon " aria-hidden="true">mic</span></button>
+<button type="button" class="icon-btn state filled square m" aria-label="Record" title="Record" ><span class="icon " aria-hidden="true">mic</span></button>
+<button type="button" class="icon-btn state filled square l" aria-label="Record" title="Record" ><span class="icon " aria-hidden="true">mic</span></button>
+<button type="button" class="icon-btn state filled square xl" aria-label="Record" title="Record" ><span class="icon " aria-hidden="true">mic</span></button></div>
+</section>
+<section>
+<h2>Toggle</h2>
+<div class="row"><button type="button" class="icon-btn state filled" aria-label="Add to favorites" title="Add to favorites" data-toggle aria-pressed="false"><span class="icon " aria-hidden="true">favorite</span></button>
+<button type="button" class="icon-btn state tonal" aria-label="Add to favorites" title="Add to favorites" data-toggle aria-pressed="false"><span class="icon " aria-hidden="true">favorite</span></button>
+<button type="button" class="icon-btn state outlined" aria-label="Add to favorites" title="Add to favorites" data-toggle aria-pressed="false"><span class="icon " aria-hidden="true">favorite</span></button>
+<button type="button" class="icon-btn state " aria-label="Add to favorites" title="Add to favorites" data-toggle aria-pressed="false"><span class="icon " aria-hidden="true">favorite</span></button></div>
+<div class="row"><button type="button" class="icon-btn state filled" aria-label="Bookmark" title="Bookmark" data-toggle aria-pressed="true"><span class="icon " aria-hidden="true">bookmark</span></button>
+<button type="button" class="icon-btn state tonal" aria-label="Bookmark" title="Bookmark" data-toggle aria-pressed="true"><span class="icon " aria-hidden="true">bookmark</span></button>
+<button type="button" class="icon-btn state outlined" aria-label="Bookmark" title="Bookmark" data-toggle aria-pressed="true"><span class="icon " aria-hidden="true">bookmark</span></button>
+<button type="button" class="icon-btn state " aria-label="Bookmark" title="Bookmark" data-toggle aria-pressed="true"><span class="icon " aria-hidden="true">bookmark</span></button></div>
+</section>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

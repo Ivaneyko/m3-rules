@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loading indicator · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Loading indicator</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>A short wait of unknown length, 200 ms to 5 s. It replaces the indeterminate circular indicator.</li></ul></div><div><h3>Where</h3><ul><li>Centred on the page or container that loads, or in a button.</li><li>Contained over other content and for pull to refresh.</li></ul></div><div><h3>Avoid</h3><ul><li>Waits under 200 ms: show nothing.</li><li>Using it as decoration.</li><li>Turning it into a progress indicator.</li></ul></div></section>
+<section>
+<h2>Default, 48</h2>
+<div class="row"><div class="loading " role="progressbar" aria-label="Loading" ></div></div>
+</section>
+<section>
+<h2>Contained, over other content</h2>
+<div class="card filled" style="min-height:160px;align-items:center;justify-content:center"><div class="loading contained" role="progressbar" aria-label="Refreshing page" ></div></div>
+</section>
+<section>
+<h2>Sizes, 24 to 240</h2>
+<div class="row"><div class="loading " role="progressbar" aria-label="Loading" data-size="24"></div>
+<div class="loading " role="progressbar" aria-label="Loading" ></div>
+<div class="loading " role="progressbar" aria-label="Loading" data-size="96"></div>
+<div class="loading contained" role="progressbar" aria-label="Loading" data-size="160"></div></div>
+</section>
+<p class="note">Soft burst, 9-sided cookie, pentagon, pill, sunny, 4-sided cookie, oval. The outlines are drawn to match the names; Compose’s own shape geometry has no web version.</p>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

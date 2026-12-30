@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bottom sheets · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Bottom sheets</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>Secondary content and actions; a modal one instead of a menu for long lists.</li></ul></div><div><h3>Where</h3><ul><li>Compact and medium windows; up to 640 wide. Modal only on phones.</li></ul></div><div><h3>Avoid</h3><ul><li>The product’s main content.</li><li>Resizing that needs a drag: keep the handle a button.</li></ul></div></section>
+<section>
+<h2>Modal: blocks the app, at most half the height at first</h2>
+<div class="row"><button type="button" class="btn state filled" data-open="bs">Share options</button></div>
+<p class="note">Drag the handle up or select it for full height. The scrim, a choice or a drag down closes it.</p>
+</section>
+<section>
+<h2>Standard: both usable</h2>
+<div class="frame" style="height:320px;display:flex;flex-direction:column;justify-content:space-between"><p style="padding:16px">Map or main content stays usable.</p><div class="sheet-standard"><button type="button" class="handle-button" aria-label="Drag handle" aria-expanded="true" data-collapse></button><ul class="list standard"><li class="item two"><span class="avatar" aria-hidden="true">P</span><span class="text">Now playing<small>Song title</small></span><button type="button" class="icon-btn state " aria-label="Play" title="Play" ><span class="icon " aria-hidden="true">play_arrow</span></button></li></ul></div></div>
+</section>
+<dialog class="sheet" id="bs" aria-label="Share options"><button type="button" class="handle-button" aria-label="Drag handle"></button><ul class="list standard"><li><button type="button" class="item state" data-close data-snackbar="Share"><span class="icon " aria-hidden="true">share</span><span class="text">Share</span></button></li><li><button type="button" class="item state" data-close data-snackbar="Copy link"><span class="icon " aria-hidden="true">link</span><span class="text">Copy link</span></button></li><li><button type="button" class="item state" data-close data-snackbar="Rename"><span class="icon " aria-hidden="true">edit</span><span class="text">Rename</span></button></li><li><button type="button" class="item state" data-close data-snackbar="Download"><span class="icon " aria-hidden="true">download</span><span class="text">Download</span></button></li><li><button type="button" class="item state" data-close data-snackbar="Move to trash"><span class="icon " aria-hidden="true">delete</span><span class="text">Move to trash</span></button></li></ul></dialog>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

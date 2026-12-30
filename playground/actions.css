@@ -1,0 +1,137 @@
+/* Buttons, icon buttons, button groups, split button, FABs: components/actions.md. */
+
+/* Buttons: five sizes, round or square, five colour styles. Size S is the default. A fully round
+   corner is half the height, so corners can animate. */
+.btn { --h: 40px; --pad: 16px; --gap: 8px; --icon: 20px; --square: var(--corner-medium); --pressed: var(--corner-small); --line: 1px;
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--gap); height: var(--h); padding: 0 var(--pad); border: 0; border-radius: calc(var(--h) / 2); font: var(--label-large); white-space: nowrap; background: var(--primary); color: var(--on-primary); text-decoration: none; transition: border-radius var(--spatial), background-color var(--effects), color var(--effects), box-shadow var(--effects), width var(--spatial); }
+.btn .icon { font-size: var(--icon); }
+.btn.xs { --h: 32px; --pad: 12px; --gap: 4px; }
+.btn.m { --h: 56px; --pad: 24px; --icon: 24px; --square: var(--corner-large); --pressed: var(--corner-medium); font: var(--title-medium); }
+.btn.l { --h: 96px; --pad: 48px; --gap: 12px; --icon: 32px; --square: var(--corner-extra-large); --pressed: var(--corner-large); --line: 2px; font: var(--headline-small); }
+.btn.xl { --h: 136px; --pad: 64px; --gap: 16px; --icon: 40px; --square: var(--corner-extra-large); --pressed: var(--corner-large); --line: 3px; font: var(--headline-large); }
+/* 48 target on the small sizes */
+.btn::after, .icon-btn::after { content: ''; position: absolute; left: 50%; top: 50%; width: max(100%, 48px); height: max(100%, 48px); translate: -50% -50%; }
+.btn.square { border-radius: var(--square); }
+
+.btn.tonal { background: var(--secondary-container); color: var(--on-secondary-container); }
+.btn.outlined { background: none; color: var(--on-surface-variant); border: var(--line) solid var(--outline-variant); }
+.btn.elevated { background: var(--surface-container-low); color: var(--primary); box-shadow: 0 1px 2px rgb(0 0 0 / .3), 0 1px 3px 1px rgb(0 0 0 / .15); }
+.btn.text { background: none; color: var(--primary); }
+.btn.filled:hover:not(:disabled), .btn.tonal:hover:not(:disabled) { box-shadow: 0 1px 2px rgb(0 0 0 / .3), 0 1px 3px 1px rgb(0 0 0 / .15); }
+.btn.elevated:hover:not(:disabled) { box-shadow: 0 1px 2px rgb(0 0 0 / .3), 0 2px 6px 2px rgb(0 0 0 / .15); }
+
+/* Toggle: unselected and selected colours; a selected round button turns square and the reverse. */
+.btn[aria-pressed='false'].filled { background: var(--surface-container); color: var(--on-surface-variant); }
+.btn[aria-pressed='true'] { border-radius: var(--square); }
+.btn[aria-pressed='true'].square { border-radius: calc(var(--h) / 2); }
+.btn[aria-pressed='true'].tonal { background: var(--secondary); color: var(--on-secondary); }
+.btn[aria-pressed='true'].outlined { background: var(--inverse-surface); color: var(--inverse-on-surface); border-color: transparent; }
+.btn[aria-pressed='true'].elevated { background: var(--primary); color: var(--on-primary); }
+.btn[aria-pressed] .icon { font-variation-settings: 'FILL' 0; }
+.btn[aria-pressed='true'] .icon { font-variation-settings: 'FILL' 1; }
+
+.btn:active:not(:disabled), .btn.square:active:not(:disabled), .btn[aria-pressed='true']:active { border-radius: var(--pressed); }
+.btn:disabled { background: color-mix(in srgb, var(--on-surface) 10%, transparent); color: color-mix(in srgb, var(--on-surface) 38%, transparent); box-shadow: none; }
+.btn.outlined:disabled { border-color: var(--outline-variant); }
+.btn.text:disabled { background: none; }
+
+/* Icon buttons: five sizes, three widths, round or square, four colour styles. */
+.icon-btn { --h: 40px; --w: 40px; --icon: 24px; --square: var(--corner-medium); --pressed: var(--corner-small); --line: 1px;
+  display: inline-grid; place-items: center; width: var(--w); height: var(--h); flex: none; padding: 0; border: 0; border-radius: calc(var(--h) / 2); background: none; color: var(--on-surface-variant); transition: border-radius var(--spatial), background-color var(--effects), color var(--effects), width var(--spatial); }
+.icon-btn .icon { font-size: var(--icon); }
+.icon-btn.xs { --h: 32px; --w: 32px; --icon: 20px; }
+.icon-btn.m { --h: 56px; --w: 56px; --square: var(--corner-large); --pressed: var(--corner-medium); }
+.icon-btn.l { --h: 96px; --w: 96px; --icon: 32px; --square: var(--corner-extra-large); --pressed: var(--corner-large); --line: 2px; }
+.icon-btn.xl { --h: 136px; --w: 136px; --icon: 40px; --square: var(--corner-extra-large); --pressed: var(--corner-large); --line: 3px; }
+.icon-btn.narrow { --w: 32px; } .icon-btn.wide { --w: 52px; }
+.icon-btn.xs.narrow { --w: 28px; } .icon-btn.xs.wide { --w: 40px; }
+.icon-btn.m.narrow { --w: 48px; } .icon-btn.m.wide { --w: 72px; }
+.icon-btn.l.narrow { --w: 64px; } .icon-btn.l.wide { --w: 128px; }
+.icon-btn.xl.narrow { --w: 104px; } .icon-btn.xl.wide { --w: 184px; }
+.icon-btn.square { border-radius: var(--square); }
+.icon-btn.filled { background: var(--primary); color: var(--on-primary); }
+.icon-btn.tonal { background: var(--secondary-container); color: var(--on-secondary-container); }
+.icon-btn.outlined { border: var(--line) solid var(--outline-variant); }
+.icon-btn[aria-pressed] .icon { font-variation-settings: 'FILL' 0; }
+.icon-btn[aria-pressed='true'] { border-radius: var(--square); color: var(--primary); }
+.icon-btn[aria-pressed='true'].square { border-radius: calc(var(--h) / 2); }
+.icon-btn[aria-pressed='true'] .icon { font-variation-settings: 'FILL' 1; }
+.icon-btn[aria-pressed='false'].filled { background: var(--surface-container); color: var(--on-surface-variant); }
+.icon-btn[aria-pressed='true'].filled { background: var(--primary); color: var(--on-primary); }
+.icon-btn[aria-pressed='true'].tonal { background: var(--secondary); color: var(--on-secondary); }
+.icon-btn[aria-pressed='true'].outlined { background: var(--inverse-surface); color: var(--inverse-on-surface); border-color: transparent; }
+.icon-btn:active:not(:disabled), .icon-btn.square:active:not(:disabled), .icon-btn[aria-pressed='true']:active { border-radius: var(--pressed); }
+.icon-btn:disabled { color: color-mix(in srgb, var(--on-surface) 38%, transparent); }
+
+/* Standard group: the pressed button widens by 15% and its neighbours give way (actions.js). */
+.group-standard { display: inline-flex; gap: 12px; align-items: center; }
+.group-standard.xs { gap: 18px; }
+.group-standard.m, .group-standard.l, .group-standard.xl { gap: 8px; }
+.group-standard > * { overflow: visible; }
+
+/* Connected group: 2 apart, full outer corners, small inner corners, a selected button fully round. */
+.group { --inner: var(--corner-small); --inner-pressed: var(--corner-extra-small); display: flex; gap: 2px; }
+.group.xs { --inner: var(--corner-extra-small); }
+.group.l { --inner: var(--corner-large); --inner-pressed: var(--corner-medium); }
+.group.xl { --inner: var(--corner-large-increased); --inner-pressed: var(--corner-large); }
+.group > .btn { flex: 1; min-width: 48px; padding: 0 12px; border-radius: var(--inner); background: var(--secondary-container); color: var(--on-secondary-container); }
+.group > .btn:first-child { border-radius: calc(var(--h) / 2) var(--inner) var(--inner) calc(var(--h) / 2); }
+.group > .btn:last-child { border-radius: var(--inner) calc(var(--h) / 2) calc(var(--h) / 2) var(--inner); }
+.group > .btn:active:not(:disabled) { border-radius: var(--inner-pressed); }
+.group > .btn:first-child:active { border-radius: calc(var(--h) / 2) var(--inner-pressed) var(--inner-pressed) calc(var(--h) / 2); }
+.group > .btn:last-child:active { border-radius: var(--inner-pressed) calc(var(--h) / 2) calc(var(--h) / 2) var(--inner-pressed); }
+.group > .btn[aria-pressed='true'] { border-radius: calc(var(--h) / 2); background: var(--secondary); color: var(--on-secondary); }
+
+/* Split button: 2 apart, inner corners grow on hover, focus and press; fully round when open. */
+.split { --inner: 4px; --inner-on: 12px; display: inline-flex; gap: 2px; }
+.split.xs { --inner-on: 8px; } .split.l { --inner: 8px; --inner-on: 20px; } .split.xl { --inner: 12px; --inner-on: 20px; }
+.split > .btn, .split .anchor > .btn { border-radius: calc(var(--h) / 2); }
+.split > .btn.lead { padding: 0 12px 0 16px; border-radius: calc(var(--h) / 2) var(--inner) var(--inner) calc(var(--h) / 2); }
+.split .btn.trail { padding: 0 13px; --icon: 22px; border-radius: var(--inner) calc(var(--h) / 2) calc(var(--h) / 2) var(--inner); }
+.split > .btn.lead:is(:hover, :focus-visible, :active) { border-radius: calc(var(--h) / 2) var(--inner-on) var(--inner-on) calc(var(--h) / 2); }
+.split .btn.trail:is(:hover, :focus-visible, :active) { border-radius: var(--inner-on) calc(var(--h) / 2) calc(var(--h) / 2) var(--inner-on); }
+.split .btn.trail[aria-expanded='true'] { border-radius: calc(var(--h) / 2); }
+.split .btn.trail .icon { margin-left: -2px; transition: rotate 200ms cubic-bezier(0.2, 0, 0, 1), margin var(--effects); }
+.split .btn.trail[aria-expanded='true'] .icon { rotate: 180deg; margin-left: 0; }
+.split.xs > .btn.lead { padding: 0 10px 0 12px; }
+.split.m > .btn.lead { padding: 0 24px; } .split.m .btn.trail { padding: 0 15px; --icon: 26px; }
+.split.l > .btn.lead { padding: 0 48px; } .split.l .btn.trail { padding: 0 29px; --icon: 38px; }
+.split.xl > .btn.lead { padding: 0 64px; } .split.xl .btn.trail { padding: 0 43px; --icon: 50px; }
+.split .menu { right: 0; top: calc(100% + 4px); }
+
+/* FAB: 56, medium 80, large 96; elevation 3, 4 on hover. */
+.fab { --bg: var(--primary-container); --fg: var(--on-primary-container); display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 56px; height: 56px; padding: 0 16px; border: 0; border-radius: var(--corner-large); background: var(--bg); color: var(--fg); box-shadow: 0 1px 3px rgb(0 0 0 / .3), 0 4px 8px 3px rgb(0 0 0 / .15); font: var(--title-medium); white-space: nowrap; transition: box-shadow var(--effects), min-width var(--spatial), padding var(--spatial), border-radius var(--spatial); }
+.fab:hover { box-shadow: 0 2px 3px rgb(0 0 0 / .3), 0 6px 10px 4px rgb(0 0 0 / .15); }
+.fab.medium { min-width: 80px; height: 80px; padding: 0 26px; gap: 12px; border-radius: var(--corner-large-increased); font: var(--title-large); }
+.fab.medium .icon { font-size: 28px; }
+.fab.large { min-width: 96px; height: 96px; padding: 0 28px; gap: 16px; border-radius: var(--corner-extra-large); font: var(--headline-small); }
+.fab.large .icon { font-size: 36px; }
+.fab.secondary { --bg: var(--secondary-container); --fg: var(--on-secondary-container); }
+.fab.tertiary { --bg: var(--tertiary-container); --fg: var(--on-tertiary-container); }
+.fab.solid { --bg: var(--primary); --fg: var(--on-primary); }
+.fab.solid.secondary { --bg: var(--secondary); --fg: var(--on-secondary); }
+.fab.solid.tertiary { --bg: var(--tertiary); --fg: var(--on-tertiary); }
+.fab .fab-label { overflow: hidden; max-width: 200px; transition: max-width var(--spatial), opacity var(--effects); }
+.fab.shrunk { gap: 0; padding: 0 16px; }
+.fab.shrunk .fab-label { max-width: 0; opacity: 0; }
+
+/* FAB menu: the FAB turns into a round close button; 56 high items, 4 apart, 8 above it. */
+.fab-menu { position: relative; display: inline-flex; flex-direction: column; align-items: flex-end; }
+.fab-menu .menu { bottom: calc(100% + 8px); right: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; min-width: 0; padding: 0; background: none; box-shadow: none; }
+.fab-menu .menu button { width: max-content; height: 56px; padding: 0 24px; gap: 8px; border-radius: 28px; background: var(--primary-container); color: var(--on-primary-container); font: var(--title-medium); animation: rise var(--spatial); }
+.fab-menu .menu .icon { font-size: 24px; color: inherit; }
+.fab-menu > .fab[aria-expanded='true'] { --bg: var(--primary); --fg: var(--on-primary); border-radius: 28px; }
+.fab-menu > .fab[aria-expanded='true'] .icon { font-size: 20px; }
+
+/* Ripple: pressed is shown by a ripple in the content colour. */
+.ripple { position: absolute; inset: 0; overflow: hidden; border-radius: inherit; pointer-events: none; z-index: -1; }
+.ripple i { position: absolute; border-radius: 50%; background: currentColor; opacity: var(--pressed-opacity); translate: -50% -50%; animation: ripple 450ms cubic-bezier(0.2, 0, 0, 1) forwards; }
+@keyframes ripple { from { width: 0; height: 0; } 80% { opacity: var(--pressed-opacity); } to { width: var(--size); height: var(--size); opacity: 0; } }
+
+/* Disabled filled and tonal icon buttons: on-surface at 10%, icon at 38%. */
+.icon-btn:is(.filled, .tonal):disabled { background: color-mix(in srgb, var(--on-surface) 10%, transparent); color: color-mix(in srgb, var(--on-surface) 38%, transparent); }
+/* A connected group spans its surface, with a maximum width on large windows. */
+.group { max-width: 480px; }
+
+/* Sizes too wide for a narrow window scroll in their row. */
+.row:has(> .split.xl) { overflow-x: auto; }

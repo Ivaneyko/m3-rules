@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkbox · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Checkbox</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>One or more options from a list, sub-selections, or one item on or off.</li></ul></div><div><h3>Where</h3><ul><li>In forms and lists, with an adjacent label that also selects it.</li></ul></div><div><h3>Avoid</h3><ul><li>A choice of exactly one: use radios.</li><li>Density by default.</li></ul></div></section>
+<section>
+<h2>Parent and children: some checked is indeterminate</h2>
+<fieldset><legend>Notifications</legend><label class="check"><input type="checkbox" data-parent="n">All notifications</label><label class="check child"><input type="checkbox" data-child="n" checked>Email</label><label class="check child"><input type="checkbox" data-child="n" >Text message</label><label class="check child"><input type="checkbox" data-child="n" >Post</label></fieldset>
+</section>
+<section>
+<h2>Disabled</h2>
+<fieldset><legend>Plan</legend><label class="check"><input type="checkbox" checked disabled>Included feature</label><label class="check"><input type="checkbox" disabled>Not available</label></fieldset>
+</section>
+<section>
+<h2>Error</h2>
+<label class="check invalid"><input type="checkbox" aria-invalid="true" aria-describedby="terms">I accept the terms</label><p class="field-error" id="terms" role="alert">Accept the terms to continue</p>
+</section>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

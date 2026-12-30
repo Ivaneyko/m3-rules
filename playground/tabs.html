@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabs · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Tabs</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>Related content at the same level. Primary for the main set, secondary below them.</li></ul></div><div><h3>Where</h3><ul><li>At the top of the content, under the app bar.</li></ul></div><div><h3>Avoid</h3><ul><li>Sequential content.</li><li>More than four fixed tabs on compact: scroll them.</li><li>Icons on only some tabs.</li></ul></div></section>
+<section>
+<h2>Primary, 48</h2>
+<div class="frame" style=""><div class="tabs " role="tablist" aria-label="Catalogue"><button type="button" role="tab" class="state" id="t1-tab" aria-controls="t1" aria-selected="true" tabindex="0"><span class="label"><span class="tab-badge">Covers</span></span></button><button type="button" role="tab" class="state" id="t2-tab" aria-controls="t2" aria-selected="false" tabindex="-1"><span class="label"><span class="tab-badge">Sleeves</span></span></button><button type="button" role="tab" class="state" id="t3-tab" aria-controls="t3" aria-selected="false" tabindex="-1"><span class="label"><span class="tab-badge">Accessories</span></span></button></div><div role="tabpanel" id="t1" aria-labelledby="t1-tab" style="padding:16px" >Covers</div><div role="tabpanel" id="t2" aria-labelledby="t2-tab" style="padding:16px" hidden>Sleeves</div><div role="tabpanel" id="t3" aria-labelledby="t3-tab" style="padding:16px" hidden>Accessories</div></div>
+</section>
+<section>
+<h2>Primary with icons, 64</h2>
+<div class="frame" style=""><div class="tabs icons" role="tablist" aria-label="Travel"><button type="button" role="tab" class="state" id="u1-tab" aria-controls="u1" aria-selected="true" tabindex="0"><span class="label"><span class="icon " aria-hidden="true">flight</span><span class="tab-badge">Flights</span></span></button><button type="button" role="tab" class="state" id="u2-tab" aria-controls="u2" aria-selected="false" tabindex="-1"><span class="label"><span class="icon " aria-hidden="true">hotel</span><span class="tab-badge">Stays</span></span></button><button type="button" role="tab" class="state" id="u3-tab" aria-controls="u3" aria-selected="false" tabindex="-1"><span class="label"><span class="icon " aria-hidden="true">directions_car</span><span class="tab-badge">Cars</span></span></button></div><div role="tabpanel" id="u1" aria-labelledby="u1-tab" style="padding:16px" >Flights</div><div role="tabpanel" id="u2" aria-labelledby="u2-tab" style="padding:16px" hidden>Stays</div><div role="tabpanel" id="u3" aria-labelledby="u3-tab" style="padding:16px" hidden>Cars</div></div>
+</section>
+<section>
+<h2>With badges</h2>
+<div class="frame" style=""><div class="tabs " role="tablist" aria-label="Messages"><button type="button" role="tab" class="state" id="v1-tab" aria-controls="v1" aria-selected="true" tabindex="0"><span class="label"><span class="tab-badge">Chats<span class="badge">4</span></span></span></button><button type="button" role="tab" class="state" id="v2-tab" aria-controls="v2" aria-selected="false" tabindex="-1"><span class="label"><span class="tab-badge">Calls</span></span></button><button type="button" role="tab" class="state" id="v3-tab" aria-controls="v3" aria-selected="false" tabindex="-1"><span class="label"><span class="tab-badge">Files</span></span></button></div><div role="tabpanel" id="v1" aria-labelledby="v1-tab" style="padding:16px" >Chats</div><div role="tabpanel" id="v2" aria-labelledby="v2-tab" style="padding:16px" hidden>Calls</div><div role="tabpanel" id="v3" aria-labelledby="v3-tab" style="padding:16px" hidden>Files</div></div>
+</section>
+<section>
+<h2>Secondary, below primary tabs</h2>
+<div class="frame" style=""><div class="tabs secondary" role="tablist" aria-label="Device"><button type="button" role="tab" class="state" id="w1-tab" aria-controls="w1" aria-selected="true" tabindex="0"><span class="label"><span class="tab-badge">Overview</span></span></button><button type="button" role="tab" class="state" id="w2-tab" aria-controls="w2" aria-selected="false" tabindex="-1"><span class="label"><span class="tab-badge">Specs</span></span></button><button type="button" role="tab" class="state" id="w3-tab" aria-controls="w3" aria-selected="false" tabindex="-1"><span class="label"><span class="tab-badge">Reviews</span></span></button></div><div role="tabpanel" id="w1" aria-labelledby="w1-tab" style="padding:16px" >Overview</div><div role="tabpanel" id="w2" aria-labelledby="w2-tab" style="padding:16px" hidden>Specs</div><div role="tabpanel" id="w3" aria-labelledby="w3-tab" style="padding:16px" hidden>Reviews</div></div>
+</section>
+<section>
+<h2>Scrollable</h2>
+<div class="frame" style=""><div class="tabs scrollable" role="tablist" aria-label="Genres"><button type="button" role="tab" class="state" id="g0-tab" aria-controls="g0" aria-selected="true" tabindex="0"><span class="label"><span class="tab-badge">Fiction</span></span></button><button type="button" role="tab" class="state" id="g1-tab" aria-controls="g1" aria-selected="false" tabindex="-1"><span class="label"><span class="tab-badge">Biography</span></span></button><button type="button" role="tab" class="state" id="g2-tab" aria-controls="g2" aria-selected="false" tabindex="-1"><span class="label"><span class="tab-badge">Travel</span></span></button><button type="button" role="tab" class="state" id="g3-tab" aria-controls="g3" aria-selected="false" tabindex="-1"><span class="label"><span class="tab-badge">Science</span></span></button><button type="button" role="tab" class="state" id="g4-tab" aria-controls="g4" aria-selected="false" tabindex="-1"><span class="label"><span class="tab-badge">History</span></span></button><button type="button" role="tab" class="state" id="g5-tab" aria-controls="g5" aria-selected="false" tabindex="-1"><span class="label"><span class="tab-badge">Poetry</span></span></button><button type="button" role="tab" class="state" id="g6-tab" aria-controls="g6" aria-selected="false" tabindex="-1"><span class="label"><span class="tab-badge">Cooking</span></span></button></div><div role="tabpanel" id="g0" aria-labelledby="g0-tab" style="padding:16px" >Fiction</div><div role="tabpanel" id="g1" aria-labelledby="g1-tab" style="padding:16px" hidden>Biography</div><div role="tabpanel" id="g2" aria-labelledby="g2-tab" style="padding:16px" hidden>Travel</div><div role="tabpanel" id="g3" aria-labelledby="g3-tab" style="padding:16px" hidden>Science</div><div role="tabpanel" id="g4" aria-labelledby="g4-tab" style="padding:16px" hidden>History</div><div role="tabpanel" id="g5" aria-labelledby="g5-tab" style="padding:16px" hidden>Poetry</div><div role="tabpanel" id="g6" aria-labelledby="g6-tab" style="padding:16px" hidden>Cooking</div></div>
+</section>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

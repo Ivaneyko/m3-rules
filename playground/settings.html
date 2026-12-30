@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body data-screen>
+<header class="app-bar"><a class="icon-btn state" href="screens.html#settings" target="_top" aria-label="Back"><span class="icon " aria-hidden="true">arrow_back</span></a><h1>Settings</h1></header>
+<main class="page" style="max-width:640px">
+<section>
+<h2>Takes effect at once</h2>
+<ul class="list">
+<li class="item"><span class="icon " aria-hidden="true">notifications</span><label class="text" for="push">Push notifications<small>Order updates on this device</small></label><input id="push" type="checkbox" role="switch" class="switch" checked></li>
+<li class="item"><span class="icon " aria-hidden="true">location_on</span><label class="text" for="loc">Share location<small>Shows nearby pickup points</small></label><input id="loc" type="checkbox" role="switch" class="switch"></li>
+</ul>
+</section>
+<form data-validate="Profile saved" style="display:flex;flex-direction:column;gap:20px">
+<h2>Profile</h2>
+<p class="note">All fields are required.</p>
+<div class="field">
+<div class="box"><input id="display" name="display" type="text" placeholder=" " value="Anna" aria-describedby="display-help" data-error="Enter a display name" required><label for="display">Display name</label><span class="icon" data-error-icon role="img" aria-label="Error" hidden>error</span></div>
+<div class="supporting" id="display-help"></div>
+</div>
+<div class="field"><div class="box"><div class="anchor"><button type="button" class="select" id="lang" data-menu="lang-menu" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="lang-label lang">English</button><label id="lang-label">Language</label><div class="menu" role="listbox" id="lang-menu" hidden><button type="button" role="option" class="state" aria-selected="true">English</button><button type="button" role="option" class="state" aria-selected="false">Українська</button><button type="button" role="option" class="state" aria-selected="false">Dansk</button></div></div><span class="icon " aria-hidden="true">arrow_drop_down</span></div><div class="supporting"></div></div>
+<label class="check"><input type="checkbox" >Email me the newsletter</label>
+<div class="row"><button type="submit" class="btn state filled">Save</button></div>
+</form>
+<hr>
+<div class="row"><button type="button" class="btn state outlined" data-open="gone">Delete account</button></div>
+</main>
+<dialog class="dialog" role="alertdialog" id="gone" aria-labelledby="gone-title"><h2 id="gone-title">Delete account?</h2><p>Your orders and saved addresses are deleted. This can’t be undone.</p><form method="dialog" class="actions"><button class="btn text state" >Cancel</button><button class="btn text state" value="delete">Delete account</button></form></dialog>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

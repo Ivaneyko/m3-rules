@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Switch · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Switch</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>A binary setting that takes effect at once, without Save.</li></ul></div><div><h3>Where</h3><ul><li>Settings lists, always with an inline label.</li></ul></div><div><h3>Avoid</h3><ul><li>Two opposing options: use a connected button group.</li><li>Replacing a button.</li><li>Text inside the switch.</li><li>Values saved by a Submit button.</li></ul></div></section>
+<section>
+<h2>Takes effect at once</h2>
+<label class="check switch-row">Wifi<input type="checkbox" role="switch" class="switch " checked></label>
+<label class="check switch-row">Bluetooth<input type="checkbox" role="switch" class="switch " ></label>
+</section>
+<section>
+<h2>With icons in the handle</h2>
+<label class="check switch-row">Dark theme<input type="checkbox" role="switch" class="switch icons" checked></label>
+<label class="check switch-row">Power saving<input type="checkbox" role="switch" class="switch icons" ></label>
+</section>
+<section>
+<h2>Disabled</h2>
+<label class="check switch-row">Managed by your company<input type="checkbox" role="switch" class="switch " checked disabled></label>
+</section>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

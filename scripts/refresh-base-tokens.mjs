@@ -20,7 +20,12 @@ const FILES = [
   'tokens/StandardMotionTokens.kt',
   'tokens/ExpressiveMotionTokens.kt',
   'tokens/StateLayerTokens.kt',
-  'tokens/ColorSchemeKeyTokens.kt'
+  'tokens/ColorSchemeKeyTokens.kt',
+  'tokens/ColorLightTokens.kt',
+  'tokens/ColorDarkTokens.kt',
+  'tokens/PaletteTokens.kt',
+  // not a token file: the loading indicator's shape order is only here
+  'LoadingIndicator.kt'
 ];
 
 const out = join(dirname(fileURLToPath(import.meta.url)), '..', 'sources', 'tokens', 'base');

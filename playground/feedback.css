@@ -1,0 +1,52 @@
+/* Snackbar, tooltips, badges, progress and loading indicators: components/feedback.md. */
+
+/* Snackbar: one line 48, two 68; a long action drops to its own line. Above a FAB or navigation bar. */
+.snackbar { position: fixed; z-index: 10; left: 16px; right: 16px; bottom: 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; column-gap: 8px; min-height: 48px; max-width: 600px; padding: 4px 8px 4px 16px; border-radius: var(--corner-extra-small); background: var(--inverse-surface); color: var(--inverse-on-surface); font: var(--body-medium); box-shadow: 0 4px 8px 3px rgb(0 0 0 / .15), 0 1px 3px rgb(0 0 0 / .3); animation: rise var(--spatial); }
+.snackbar span { flex: 1 1 200px; padding: 10px 0; }
+.snackbar .btn.text { color: var(--inverse-primary); }
+.snackbar .icon-btn { color: var(--inverse-on-surface); }
+@media (min-width: 600px) { .snackbar { right: auto; min-width: 344px; } }
+@media (min-width: 840px) { body:not([data-screen]) .snackbar { left: calc(240px + 24px); } }
+body:has(.fab-spot) .snackbar { bottom: 88px; }
+@keyframes rise { from { translate: 0 100%; opacity: 0; } }
+
+/* Tooltips: plain 4 above (below in an app bar), rich 312 wide; both leave 1.5s after the pointer. */
+.tip { position: relative; display: inline-block; }
+.tip .rich { position: absolute; z-index: 6; visibility: hidden; opacity: 0; transition: opacity var(--effects) 1.5s, visibility 0s 1.65s; }
+.tip .rich { left: 0; top: calc(100% + 4px); width: 312px; max-width: calc(100vw - 48px); padding: 12px 16px 8px; border-radius: var(--corner-medium); background: var(--surface-container); color: var(--on-surface-variant); box-shadow: 0 2px 6px 2px rgb(0 0 0 / .15), 0 1px 2px rgb(0 0 0 / .3); text-align: left; }
+.tip:hover > .rich, .tip:has(:focus-visible) > .rich, .tip.open > .rich { visibility: visible; opacity: 1; transition-delay: 0s; }
+.rich strong { display: block; font: var(--title-small); margin-bottom: 4px; }
+.rich p { font: var(--body-medium); }
+.rich .row { display: flex; gap: 8px; margin: 16px 0 4px -12px; }
+
+/* Badges: a 6 dot, or 16 high with a count; anchored at the icon's ending edge. */
+.badged { position: relative; display: inline-grid; }
+.badge { position: absolute; left: calc(100% - 12px); bottom: calc(100% - 14px); min-width: 16px; height: 16px; padding: 0 4px; border-radius: var(--corner-full); background: var(--error); color: var(--on-error); font: var(--label-small); text-align: center; white-space: nowrap; }
+.badge.dot { min-width: 6px; width: 6px; height: 6px; padding: 0; left: calc(100% - 6px); bottom: calc(100% - 6px); }
+
+/* Progress and loading indicators, drawn by feedback.js. */
+.progress-linear { width: 100%; }
+.progress-linear svg { display: block; width: 100%; }
+.progress-circular { display: inline-block; }
+.progress-circular svg { display: block; }
+.progress-linear path, .progress-circular path { fill: none; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.progress-linear .active, .progress-circular .active, .progress-linear .stop { stroke: var(--primary); }
+.progress-linear .track, .progress-circular .track { stroke: var(--secondary-container); }
+.btn .progress-circular .active { stroke: currentColor; }
+.btn .progress-circular .track { stroke: none; }
+.btn .progress-circular path { stroke-width: 5; }
+.loading { display: inline-grid; place-items: center; border-radius: 50%; flex: none; }
+.loading i { width: 79.2%; height: 79.2%; background: var(--primary); }
+.loading.contained { background: var(--primary-container); }
+.loading.contained i { background: var(--on-primary-container); }
+
+/* The usage notes at the top of each component page */
+.usage { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.usage div { padding: 16px; border-radius: var(--corner-medium); background: var(--surface-container-low); }
+.usage h3 { margin-bottom: 8px; color: var(--on-surface); }
+.usage ul { margin: 0; padding-left: 20px; font: var(--body-medium); color: var(--on-surface-variant); }
+.usage li + li { margin-top: 4px; }
+
+/* One tooltip at a time: the others close at once, without the 1.5s wait. */
+.tip.dismissed > .rich { visibility: hidden; opacity: 0; transition: none; }
+.plain-tip { position: fixed; z-index: 20; margin: 0; width: max-content; min-width: 40px; max-width: 320px; min-height: 24px; padding: 4px 8px; border-radius: var(--corner-extra-small); background: var(--inverse-surface); color: var(--inverse-on-surface); font: var(--body-small); text-align: center; pointer-events: none; }

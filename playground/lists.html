@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lists · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Lists</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>Text, icons and images listed vertically, for reading and choosing.</li><li>One selection mode per list: radios, checkboxes, switches or a single action.</li></ul></div><div><h3>Where</h3><ul><li>Edge to edge on compact; list and details side by side from medium.</li><li>Segmented lists use gaps; dividers only for uncontained ones.</li></ul></div><div><h3>Avoid</h3><ul><li>Moving the same element between positions.</li><li>More than two or three trailing actions.</li><li>Selection shown by colour alone.</li></ul></div></section>
+<section>
+<h2>One, two and three lines</h2>
+<ul class="list"><li class="item "><span class="icon " aria-hidden="true">inbox</span><span class="text">One line, 56</span><span class="meta">24</span></li><li class="item two"><span class="avatar" aria-hidden="true">A</span><span class="text">Two lines, 72<small>Supporting text</small></span><span class="meta">€24</span></li><li class="item three"><span class="thumb " aria-hidden="true"></span><span class="text"><span class="overline">Overline</span>Three lines, 88<small>Longer supporting text that runs over to a second line so the item is three lines high.</small></span><span class="icon " aria-hidden="true">lock</span></li><li class="item two"><span class="thumb video" aria-hidden="true"></span><span class="text">Video, 100 × 56<small>12 minutes</small></span></li></ul>
+</section>
+<section>
+<h2>Segmented, with actions on the whole item</h2>
+<ul class="list segmented" data-arrows><li><button type="button" class="item state"><span class="icon " aria-hidden="true">folder</span><span class="text">Invoices</span><span class="icon " aria-hidden="true">chevron_right</span></button></li><li><button type="button" class="item state"><span class="icon " aria-hidden="true">folder</span><span class="text">Parcels</span><span class="icon " aria-hidden="true">chevron_right</span></button></li><li><button type="button" class="item state"><span class="icon " aria-hidden="true">folder</span><span class="text">Addresses</span><span class="icon " aria-hidden="true">chevron_right</span></button></li></ul>
+</section>
+<section>
+<h2>Standard</h2>
+<ul class="list standard"><li class="item two"><span class="avatar" aria-hidden="true">B</span><span class="text">Bohdan Lysenko<small>Sent a file</small></span><span class="meta">9:41</span></li><li role="presentation"><hr class="middle" style="margin-top:0;margin-bottom:0"></li><li class="item two"><span class="avatar" aria-hidden="true">C</span><span class="text">Clara Madsen<small>Asked a question</small></span><span class="meta">8:02</span></li></ul>
+</section>
+<section>
+<h2>Single select</h2>
+<ul class="list" role="listbox" data-arrows aria-label="Delivery speed" ><li class="item state" role="option" aria-selected="true" tabindex="0"><span class="icon" data-mark aria-hidden="true">radio_button_checked</span><span class="text">Standard</span></li><li class="item state" role="option" aria-selected="false" tabindex="-1"><span class="icon" data-mark aria-hidden="true">radio_button_unchecked</span><span class="text">Express</span></li><li class="item state" role="option" aria-selected="false" tabindex="-1"><span class="icon" data-mark aria-hidden="true">radio_button_unchecked</span><span class="text">Same day</span></li></ul>
+</section>
+<section>
+<h2>Multi select</h2>
+<ul class="list" role="listbox" data-arrows aria-label="Extras" aria-multiselectable="true"><li class="item state" role="option" aria-selected="true" tabindex="0"><span class="icon" data-mark aria-hidden="true">check_box</span><span class="text">Gift wrap</span></li><li class="item state" role="option" aria-selected="false" tabindex="0"><span class="icon" data-mark aria-hidden="true">check_box_outline_blank</span><span class="text">Printed invoice</span></li><li class="item state" role="option" aria-selected="false" tabindex="0"><span class="icon" data-mark aria-hidden="true">check_box_outline_blank</span><span class="text">Carbon offset</span></li></ul>
+</section>
+<section>
+<h2>Settings, with switches</h2>
+<ul class="list"><li><label class="item state"><span class="text">Email notifications</span><input type="checkbox" role="switch" class="switch" checked></label></li><li><label class="item state"><span class="text">Push notifications</span><input type="checkbox" role="switch" class="switch" ></label></li></ul>
+</section>
+<section>
+<h2>Multi-action</h2>
+<ul class="list"><li class="item two"><button type="button" class="primary-action state"><span class="icon " aria-hidden="true">description</span><span class="text">Quarterly report<small>Edited today</small></span></button><button type="button" class="icon-btn state " aria-label="Bookmark" title="Bookmark" data-toggle aria-pressed="false"><span class="icon " aria-hidden="true">bookmark</span></button><button type="button" class="icon-btn state " aria-label="More options" title="More options" ><span class="icon " aria-hidden="true">more_vert</span></button></li><li class="item two"><button type="button" class="primary-action state"><span class="icon " aria-hidden="true">description</span><span class="text">Meeting notes<small>Edited today</small></span></button><button type="button" class="icon-btn state " aria-label="Bookmark" title="Bookmark" data-toggle aria-pressed="false"><span class="icon " aria-hidden="true">bookmark</span></button><button type="button" class="icon-btn state " aria-label="More options" title="More options" ><span class="icon " aria-hidden="true">more_vert</span></button></li></ul>
+</section>
+<section>
+<h2>Expand and collapse</h2>
+<details class="expander"><summary class="item state"><span class="icon " aria-hidden="true">folder</span><span class="text">Archive</span><span class="toggle"><span class="icon " aria-hidden="true">expand_more</span></span></summary><ul class="list"><li class="item "><span class="icon " aria-hidden="true">description</span><span class="text">2025</span></li><li class="item "><span class="icon " aria-hidden="true">description</span><span class="text">2024</span></li></ul></details>
+</section>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

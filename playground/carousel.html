@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carousel · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Carousel</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>A collection of visual items that scrolls; text is optional and brief.</li></ul></div><div><h3>Where</h3><ul><li>Up to three items on compact, more on larger windows. Full-screen is portrait only.</li></ul></div><div><h3>Avoid</h3><ul><li>Items reachable only by sideways scrolling: add Show all.</li><li>Arrows or icons inside or over the carousel.</li><li>Lots of text: use cards.</li></ul></div></section>
+<section>
+<h2>Multi-browse: many visual items at once</h2>
+<ul class="carousel multi" data-arrows aria-label="Places to visit"><li><button type="button" class="state" aria-label="Kyoto, 1 of 7"><span>Kyoto</span></button></li><li><button type="button" class="state" aria-label="Lofoten, 2 of 7"><span>Lofoten</span></button></li><li><button type="button" class="state" aria-label="Carpathians, 3 of 7"><span>Carpathians</span></button></li><li><button type="button" class="state" aria-label="Skagen, 4 of 7"><span>Skagen</span></button></li><li><button type="button" class="state" aria-label="Lisbon, 5 of 7"><span>Lisbon</span></button></li><li><button type="button" class="state" aria-label="Tatras, 6 of 7"><span>Tatras</span></button></li><li><button type="button" class="state" aria-label="Madeira, 7 of 7"><span>Madeira</span></button></li></ul>
+<div><button type="button" class="btn state text" data-snackbar="Would open a list of every item">Show all</button></div>
+</section>
+<section>
+<h2>Uncontained: items flow past the edge</h2>
+<ul class="carousel uncontained" data-arrows aria-label="Recent trips"><li><button type="button" class="state" aria-label="Kyoto, 1 of 7"><span>Kyoto</span></button></li><li><button type="button" class="state" aria-label="Lofoten, 2 of 7"><span>Lofoten</span></button></li><li><button type="button" class="state" aria-label="Carpathians, 3 of 7"><span>Carpathians</span></button></li><li><button type="button" class="state" aria-label="Skagen, 4 of 7"><span>Skagen</span></button></li><li><button type="button" class="state" aria-label="Lisbon, 5 of 7"><span>Lisbon</span></button></li><li><button type="button" class="state" aria-label="Tatras, 6 of 7"><span>Tatras</span></button></li><li><button type="button" class="state" aria-label="Madeira, 7 of 7"><span>Madeira</span></button></li></ul>
+<div><button type="button" class="btn state text" data-snackbar="Would open a list of every item">Show all</button></div>
+</section>
+<section>
+<h2>Center-aligned hero: one large item with a peek</h2>
+<ul class="carousel hero" data-arrows aria-label="Featured places"><li><button type="button" class="state" aria-label="Kyoto, 1 of 7"><span>Kyoto</span></button></li><li><button type="button" class="state" aria-label="Lofoten, 2 of 7"><span>Lofoten</span></button></li><li><button type="button" class="state" aria-label="Carpathians, 3 of 7"><span>Carpathians</span></button></li><li><button type="button" class="state" aria-label="Skagen, 4 of 7"><span>Skagen</span></button></li><li><button type="button" class="state" aria-label="Lisbon, 5 of 7"><span>Lisbon</span></button></li><li><button type="button" class="state" aria-label="Tatras, 6 of 7"><span>Tatras</span></button></li><li><button type="button" class="state" aria-label="Madeira, 7 of 7"><span>Madeira</span></button></li></ul>
+<div><button type="button" class="btn state text" data-snackbar="Would open a list of every item">Show all</button></div>
+</section>
+<section>
+<h2>Full-screen: vertical, portrait, compact and medium</h2>
+<div class="frame" style="max-width:280px"><ul class="carousel full" data-arrows aria-label="Stories"><li><button type="button" class="state" aria-label="Kyoto, 1 of 7"><span>Kyoto</span></button></li><li><button type="button" class="state" aria-label="Lofoten, 2 of 7"><span>Lofoten</span></button></li><li><button type="button" class="state" aria-label="Carpathians, 3 of 7"><span>Carpathians</span></button></li><li><button type="button" class="state" aria-label="Skagen, 4 of 7"><span>Skagen</span></button></li><li><button type="button" class="state" aria-label="Lisbon, 5 of 7"><span>Lisbon</span></button></li><li><button type="button" class="state" aria-label="Tatras, 6 of 7"><span>Tatras</span></button></li><li><button type="button" class="state" aria-label="Madeira, 7 of 7"><span>Madeira</span></button></li></ul></div>
+</section>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

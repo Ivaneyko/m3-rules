@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FABs · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>FABs</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>The screen’s most important constructive action: create, share, start. Medium suits most cases.</li></ul></div><div><h3>Where</h3><ul><li>Lower right on compact and medium; consider the upper left (rail) on expanded.</li></ul></div><div><h3>Avoid</h3><ul><li>More than one per screen.</li><li>Destructive, minor or overflow actions.</li><li>A disabled FAB: remove it instead.</li></ul></div></section>
+<section>
+<h2>FAB, medium FAB (most recommended), large FAB</h2>
+<div class="row"><button type="button" class="fab state " aria-label="Compose" title="Compose"><span class="icon filled" aria-hidden="true">edit</span></button>
+<button type="button" class="fab state medium" aria-label="Compose" title="Compose"><span class="icon filled" aria-hidden="true">edit</span></button>
+<button type="button" class="fab state large" aria-label="Compose" title="Compose"><span class="icon filled" aria-hidden="true">edit</span></button></div>
+</section>
+<section>
+<h2>Tonal colours</h2>
+<div class="row"><button type="button" class="fab state " aria-label="Compose" title="Compose"><span class="icon filled" aria-hidden="true">edit</span></button>
+<button type="button" class="fab state secondary" aria-label="Compose" title="Compose"><span class="icon filled" aria-hidden="true">edit</span></button>
+<button type="button" class="fab state tertiary" aria-label="Compose" title="Compose"><span class="icon filled" aria-hidden="true">edit</span></button></div>
+</section>
+<section>
+<h2>Solid colours</h2>
+<div class="row"><button type="button" class="fab state solid" aria-label="Compose" title="Compose"><span class="icon filled" aria-hidden="true">edit</span></button>
+<button type="button" class="fab state solid secondary" aria-label="Compose" title="Compose"><span class="icon filled" aria-hidden="true">edit</span></button>
+<button type="button" class="fab state solid tertiary" aria-label="Compose" title="Compose"><span class="icon filled" aria-hidden="true">edit</span></button></div>
+</section>
+<p class="note">Shown side by side to compare. A screen has at most one.</p>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

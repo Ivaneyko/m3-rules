@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snackbar · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Snackbar</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>A short, low-priority update about something the app did or will do.</li></ul></div><div><h3>Where</h3><ul><li>At the bottom, in front of content, above a FAB or docked toolbar.</li><li>Left or centre aligned from medium windows, never flush to an edge.</li><li>On the web, also show an auto-closing message’s news inline.</li></ul></div><div><h3>Avoid</h3><ul><li>More than one action, or a filled button.</li><li>The only way to reach a core task.</li><li>Icons, styled text or links.</li><li>High-priority messages: use a dialog.</li></ul></div></section>
+<section>
+<h2>No action: closes after 6 s</h2>
+<div class="row"><button type="button" class="btn state tonal" data-snackbar="Changes saved" >Save</button></div>
+</section>
+<section>
+<h2>One text action: stays until used</h2>
+<div class="row"><button type="button" class="btn state tonal" data-snackbar="Email archived" data-action="Undo">Archive email</button></div>
+</section>
+<section>
+<h2>Action and close button</h2>
+<div class="row"><button type="button" class="btn state tonal" data-snackbar="Message not sent. Check your connection." data-action="Retry" data-close>Send</button></div>
+</section>
+<section>
+<h2>Two lines and a long action</h2>
+<div class="row"><button type="button" class="btn state tonal" data-snackbar="Your 24 photos were moved to the shared family album" data-action="Open the shared album" data-close>Move files</button></div>
+</section>
+<p class="note">Press several buttons: snackbars appear one after another, never stacked. Esc closes a focused one.</p>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

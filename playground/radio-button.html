@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radio button · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Radio button</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>Exactly one of five or fewer options, all visible.</li></ul></div><div><h3>Where</h3><ul><li>Listed vertically, one pre-selected.</li></ul></div><div><h3>Avoid</h3><ul><li>Horizontal or nested groups.</li><li>No way to opt out when opting out is needed.</li></ul></div></section>
+<section>
+<h2>One of five or fewer, one pre-selected</h2>
+<fieldset><legend>Delivery</legend><label class="check"><input type="radio" name="d" checked>Courier</label><label class="check"><input type="radio" name="d">Pickup point</label><label class="check"><input type="radio" name="d">Post office</label><label class="check"><input type="radio" name="d" disabled>Drone (not available)</label></fieldset>
+</section>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

@@ -13,6 +13,10 @@
     "refresh": "npm run refresh:pages && npm run refresh:tokens",
     "validate": "node scripts/validate.mjs",
     "sync": "node scripts/sync.mjs",
-    "eval": "node scripts/eval.mjs"
+    "eval": "node scripts/eval.mjs",
+    "playground": "node scripts/playground-tokens.mjs && node scripts/playground-pages.mjs && node scripts/playground.mjs"
+  },
+  "devDependencies": {
+    "@material/material-color-utilities": "0.3.0"
   }
 }

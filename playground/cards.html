@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cards · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Cards</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>Content and actions about one subject, easy to scan.</li><li>Filled separates least, elevated more, outlined most.</li></ul></div><div><h3>Where</h3><ul><li>Grids and collections at one shared elevation, 8 apart.</li><li>Columns or rows on large windows; consider a list on compact.</li></ul></div><div><h3>Avoid</h3><ul><li>A card that is both clickable and holds buttons.</li><li>Cards where spacing or headings would do.</li><li>Scrolling inside a card on mobile.</li></ul></div></section>
+<section>
+<h2>With actions: the card itself is not a target</h2>
+<div class="cards"><article class="card elevated"><div class="media" role="presentation"></div><strong>Elevated card</strong><p class="note">Supporting text about one subject.</p><div class="row"><button type="button" class="btn state tonal" >Open</button>
+<button type="button" class="btn state text" >Later</button></div><div class="anchor overflow"><button type="button" class="icon-btn state " aria-label="More options" title="More options" data-menu="c-elevated" aria-haspopup="menu" aria-expanded="false"><span class="icon " aria-hidden="true">more_vert</span></button><div class="menu" role="menu" id="c-elevated" hidden><button type="button" role="menuitem" class="state" data-snackbar="Share"><span class="icon " aria-hidden="true">share</span>Share</button><button type="button" role="menuitem" class="state" data-snackbar="Archive"><span class="icon " aria-hidden="true">archive</span>Archive</button></div></div></article><article class="card filled"><div class="media" role="presentation"></div><strong>Filled card</strong><p class="note">Supporting text about one subject.</p><div class="row"><button type="button" class="btn state tonal" >Open</button>
+<button type="button" class="btn state text" >Later</button></div><div class="anchor overflow"><button type="button" class="icon-btn state " aria-label="More options" title="More options" data-menu="c-filled" aria-haspopup="menu" aria-expanded="false"><span class="icon " aria-hidden="true">more_vert</span></button><div class="menu" role="menu" id="c-filled" hidden><button type="button" role="menuitem" class="state" data-snackbar="Share"><span class="icon " aria-hidden="true">share</span>Share</button><button type="button" role="menuitem" class="state" data-snackbar="Archive"><span class="icon " aria-hidden="true">archive</span>Archive</button></div></div></article><article class="card outlined"><div class="media" role="presentation"></div><strong>Outlined card</strong><p class="note">Supporting text about one subject.</p><div class="row"><button type="button" class="btn state tonal" >Open</button>
+<button type="button" class="btn state text" >Later</button></div><div class="anchor overflow"><button type="button" class="icon-btn state " aria-label="More options" title="More options" data-menu="c-outlined" aria-haspopup="menu" aria-expanded="false"><span class="icon " aria-hidden="true">more_vert</span></button><div class="menu" role="menu" id="c-outlined" hidden><button type="button" role="menuitem" class="state" data-snackbar="Share"><span class="icon " aria-hidden="true">share</span>Share</button><button type="button" role="menuitem" class="state" data-snackbar="Archive"><span class="icon " aria-hidden="true">archive</span>Archive</button></div></div></article></div>
+</section>
+<section>
+<h2>Directly actionable: the whole card is one target</h2>
+<div class="cards"><a class="card state elevated" href="#open"><strong>Elevated card</strong><p class="note">Hover, press or Tab to it.</p></a><a class="card state filled" href="#open"><strong>Filled card</strong><p class="note">Hover, press or Tab to it.</p></a><a class="card state outlined" href="#open"><strong>Outlined card</strong><p class="note">Hover, press or Tab to it.</p></a></div>
+</section>
+<div style="min-height:80px"></div>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

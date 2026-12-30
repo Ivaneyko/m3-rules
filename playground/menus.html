@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menus · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>Menus</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>A temporary set of actions or choices.</li></ul></div><div><h3>Where</h3><ul><li>Beside, below or above the element that opens it; a bottom sheet on compact.</li></ul></div><div><h3>Avoid</h3><ul><li>Removing unavailable items: disable them.</li><li>Switches or buttons inside items.</li><li>Always-needed actions: use a toolbar.</li></ul></div></section>
+<section>
+<h2>Vertical menu, standard and vibrant</h2>
+<div class="row"><div class="anchor"><button type="button" class="btn state outlined" data-menu="m1" aria-haspopup="menu" aria-expanded="false"><span class="icon " aria-hidden="true">edit</span>Edit</button><div class="menu " role="menu" id="m1" hidden><button type="button" role="menuitem" class="state" ><span class="icon " aria-hidden="true">content_cut</span><span class="text">Cut</span><kbd>⌘X</kbd></button><button type="button" role="menuitem" class="state" ><span class="icon " aria-hidden="true">content_copy</span><span class="text">Copy</span><kbd>⌘C</kbd></button><button type="button" role="menuitem" class="state" aria-disabled="true"><span class="icon " aria-hidden="true">content_paste</span><span class="text">Paste</span><kbd>⌘V</kbd></button><hr><button type="button" role="menuitem" class="state" ><span class="icon " aria-hidden="true">share</span><span class="text">Share<small>Link or file</small></span></button></div></div>
+<div class="anchor"><button type="button" class="btn state outlined" data-menu="m2" aria-haspopup="menu" aria-expanded="false"><span class="icon " aria-hidden="true">edit</span>Edit, vibrant</button><div class="menu vibrant" role="menu" id="m2" hidden><button type="button" role="menuitem" class="state" ><span class="icon " aria-hidden="true">content_cut</span><span class="text">Cut</span><kbd>⌘X</kbd></button><button type="button" role="menuitem" class="state" ><span class="icon " aria-hidden="true">content_copy</span><span class="text">Copy</span><kbd>⌘C</kbd></button><button type="button" role="menuitem" class="state" aria-disabled="true"><span class="icon " aria-hidden="true">content_paste</span><span class="text">Paste</span><kbd>⌘V</kbd></button><hr><button type="button" role="menuitem" class="state" ><span class="icon " aria-hidden="true">share</span><span class="text">Share<small>Link or file</small></span></button></div></div></div>
+</section>
+<section>
+<h2>Selection with a check mark</h2>
+<div class="row"><div class="anchor"><button type="button" class="btn state outlined" data-menu="m3" aria-haspopup="menu" aria-expanded="false"><span class="icon " aria-hidden="true">visibility</span>View</button><div class="menu " role="menu" id="m3" hidden><button type="button" role="menuitemradio" class="state" aria-checked="true"><span class="icon" data-check style="visibility:visible" aria-hidden="true">check</span><span class="text">List</span></button><button type="button" role="menuitemradio" class="state" aria-checked="false"><span class="icon" data-check style="visibility:hidden" aria-hidden="true">check</span><span class="text">Grid</span></button><button type="button" role="menuitemradio" class="state" aria-checked="false"><span class="icon" data-check style="visibility:hidden" aria-hidden="true">check</span><span class="text">Board</span></button></div></div></div>
+</section>
+<section>
+<h2>Submenu</h2>
+<div class="row"><div class="anchor"><button type="button" class="btn state outlined" data-menu="m4" aria-haspopup="menu" aria-expanded="false"><span class="icon " aria-hidden="true">folder</span>File</button><div class="menu " role="menu" id="m4" hidden><button type="button" role="menuitem" class="state" ><span class="icon " aria-hidden="true">note_add</span><span class="text">New</span></button><button type="button" role="menuitem" class="state" data-submenu="sub" aria-haspopup="menu" aria-expanded="false"><span class="icon " aria-hidden="true">download</span><span class="text">Export as</span><kbd><span class="icon " aria-hidden="true">chevron_right</span></kbd></button><div class="menu submenu" role="menu" id="sub" hidden><button type="button" role="menuitem" class="state" ><span class="text">PDF</span></button><button type="button" role="menuitem" class="state" ><span class="text">Image</span></button></div></div></div></div>
+</section>
+<section>
+<h2>Context menu: right-click the card</h2>
+<div class="card outlined" data-context="ctx" style="min-height:220px">Right-click anywhere here<div class="menu" role="menu" id="ctx" hidden><button type="button" role="menuitem" class="state" ><span class="icon " aria-hidden="true">content_cut</span><span class="text">Cut</span><kbd>⌘X</kbd></button><button type="button" role="menuitem" class="state" ><span class="icon " aria-hidden="true">content_copy</span><span class="text">Copy</span><kbd>⌘C</kbd></button><button type="button" role="menuitem" class="state" aria-disabled="true"><span class="icon " aria-hidden="true">content_paste</span><span class="text">Paste</span><kbd>⌘V</kbd></button><hr><button type="button" role="menuitem" class="state" ><span class="icon " aria-hidden="true">share</span><span class="text">Share<small>Link or file</small></span></button></div></div>
+</section>
+<div style="min-height:200px"></div>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>

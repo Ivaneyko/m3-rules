@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>App bars · M3 playground</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:FILL@0..1&display=block">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<link rel="stylesheet" href="actions.css">
+<link rel="stylesheet" href="containment.css">
+<link rel="stylesheet" href="navigation.css">
+<link rel="stylesheet" href="inputs.css">
+<link rel="stylesheet" href="feedback.css">
+<link rel="icon" href="data:,">
+<script src="theme-apply.js"></script>
+</head>
+<body>
+<main class="page">
+<h1>App bars</h1>
+<section class="usage" aria-label="How to use it"><div><h3>When to use it</h3><ul><li>Navigation, a headline and one action, two at most, for the current page.</li><li>Search on a home page; medium or large flexible to emphasise the headline.</li></ul></div><div><h3>Where</h3><ul><li>Top of the page, full window width, default height.</li></ul></div><div><h3>Avoid</h3><ul><li>More than two page actions: use a toolbar.</li><li>A truncated headline.</li><li>More than one filled or tonal button.</li></ul></div></section>
+<section>
+<h2>Small: fills on scroll</h2>
+<div class="frame screen-demo" tabindex="0" aria-label="Scrolling example"><header class="app-bar "><button type="button" class="icon-btn state " aria-label="Back" title="Back" ><span class="icon " aria-hidden="true">arrow_back</span></button><div class="headline"><h2>Inbox</h2><span class="subtitle">24 messages</span></div><button type="button" class="icon-btn state " aria-label="Attach" title="Attach" ><span class="icon " aria-hidden="true">attach_file</span></button><button type="button" class="icon-btn state " aria-label="Calendar" title="Calendar" ><span class="icon " aria-hidden="true">event</span></button></header><ul class="list standard"><li class="item two"><span class="avatar" aria-hidden="true">A</span><span class="text">Contact 1<small>Scroll to see the bar fill</small></span></li><li class="item two"><span class="avatar" aria-hidden="true">B</span><span class="text">Contact 2<small>Scroll to see the bar fill</small></span></li><li class="item two"><span class="avatar" aria-hidden="true">C</span><span class="text">Contact 3<small>Scroll to see the bar fill</small></span></li><li class="item two"><span class="avatar" aria-hidden="true">D</span><span class="text">Contact 4<small>Scroll to see the bar fill</small></span></li><li class="item two"><span class="avatar" aria-hidden="true">E</span><span class="text">Contact 5<small>Scroll to see the bar fill</small></span></li><li class="item two"><span class="avatar" aria-hidden="true">F</span><span class="text">Contact 6<small>Scroll to see the bar fill</small></span></li><li class="item two"><span class="avatar" aria-hidden="true">G</span><span class="text">Contact 7<small>Scroll to see the bar fill</small></span></li><li class="item two"><span class="avatar" aria-hidden="true">H</span><span class="text">Contact 8<small>Scroll to see the bar fill</small></span></li></ul></div>
+</section>
+<section>
+<h2>Centred text, one emphasised action</h2>
+<div class="frame" style=""><header class="app-bar centered"><button type="button" class="icon-btn state " aria-label="Menu" title="Menu" ><span class="icon " aria-hidden="true">menu</span></button><div class="headline"><h2>Draft</h2></div><button type="button" class="icon-btn state filled" aria-label="Send" title="Send" ><span class="icon " aria-hidden="true">send</span></button></header></div>
+</section>
+<section>
+<h2>Medium flexible, 112 and 136</h2>
+<div class="frame" style=""><header class="app-bar flexible  "><button type="button" class="icon-btn state " aria-label="Back" title="Back" ><span class="icon " aria-hidden="true">arrow_back</span></button><span class="spacer"></span><button type="button" class="icon-btn state " aria-label="More options" title="More options" ><span class="icon " aria-hidden="true">more_vert</span></button><div class="headline"><h2>Reading list</h2></div></header></div>
+<div class="frame" style=""><header class="app-bar flexible  has-subtitle"><button type="button" class="icon-btn state " aria-label="Back" title="Back" ><span class="icon " aria-hidden="true">arrow_back</span></button><span class="spacer"></span><button type="button" class="icon-btn state " aria-label="More options" title="More options" ><span class="icon " aria-hidden="true">more_vert</span></button><div class="headline"><h2>Reading list</h2><span class="subtitle">12 saved articles</span></div></header></div>
+</section>
+<section>
+<h2>Large flexible, 120 and 152</h2>
+<div class="frame" style=""><header class="app-bar flexible large "><button type="button" class="icon-btn state " aria-label="Back" title="Back" ><span class="icon " aria-hidden="true">arrow_back</span></button><span class="spacer"></span><button type="button" class="icon-btn state " aria-label="More options" title="More options" ><span class="icon " aria-hidden="true">more_vert</span></button><div class="headline"><h2>Trip to Lofoten</h2></div></header></div>
+<div class="frame" style=""><header class="app-bar flexible large has-subtitle"><button type="button" class="icon-btn state " aria-label="Back" title="Back" ><span class="icon " aria-hidden="true">arrow_back</span></button><span class="spacer"></span><button type="button" class="icon-btn state " aria-label="More options" title="More options" ><span class="icon " aria-hidden="true">more_vert</span></button><div class="headline"><h2>Trip to Lofoten</h2><span class="subtitle">Four days in June</span></div></header></div>
+</section>
+<section>
+<h2>Search</h2>
+<div class="frame" style=""><header class="app-bar "><button type="button" class="search-bar state"><span class="icon " aria-hidden="true">search</span>Search inbox</button><span class="avatar" aria-label="Account">A</span></header></div>
+</section>
+</main>
+<script src="playground.js"></script>
+<script src="actions.js"></script>
+<script src="containment.js"></script>
+<script src="navigation.js"></script>
+<script src="inputs.js"></script>
+<script src="feedback.js"></script>
+<script src="tooltip.js"></script>
+</body>
+</html>
