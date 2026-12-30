@@ -1,6 +1,6 @@
 # Adaptive layouts: making a screen work at every window size
 
-Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). The system (breakpoints, panes, canonical layouts, spacing, density) is in [foundations → layout](../foundations/layout.md); this file is the procedure for one screen and what each component does as the window grows.
+Sources read: 2026-12-30 ([snapshot](../sources/SNAPSHOT.md)). The system (breakpoints, panes, canonical layouts, spacing, density) is in [foundations → layout](../foundations/layout.md); this file is the procedure for one screen and what each component does as the window grows.
 
 ## Procedure
 
@@ -22,7 +22,7 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). The system (break
 
 ([canonical layout examples](../sources/m3/foundations_layout_canonical-examples.md#examples), [scaffold → single-pane layouts](../sources/m3/foundations_layout_scaffold.md#single-pane-layouts))
 
-- **List-detail on one pane** shows a Back button in the detail view; **on two panes** there's no Back, and with nothing selected the detail pane shows placeholder content ([layout → canonical layouts](../foundations/layout.md#canonical-layouts)).
+- **List-detail on one pane** shows a Back button in the detail view; **on two panes** there's no Back, the list shows which item is selected, and with nothing selected the detail pane shows placeholder content ([layout → canonical layouts](../foundations/layout.md#canonical-layouts), [list-detail → single vs two-pane](../sources/m3/foundations_layout_canonical-examples.md#single-vs-two-pane)).
 - **Two panes on medium only for low-density content with clear actions** (settings), never dense content ([breakpoints → 2. how should a screen be divided](../sources/m3/foundations_layout_breakpoints.md#2-how-should-a-screen-be-divided)).
 
 ## Components across window sizes
@@ -33,7 +33,7 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). The system (break
 | App bar | Trailing actions may collapse into an overflow menu | Collapsed actions come back; the search field fills the space up to 312, then only 50% of it |
 | Navigation bar | Vertical items | Horizontal items on medium; not on desktop |
 | Toolbar | One toolbar; items evenly spaced; avoid vertical toolbars | More actions shown; docked items centred or a key action centred; several floating toolbars on opposite edges, a vertical one opposite the rail |
-| FAB | Lower right, medium size | Upper left on expanded, as in the rail; large on tablets; in an expanding rail it becomes an extended FAB |
+| FAB | Lower right, medium size | On expanded, consider the upper left, as in the rail; large on tablets; in an expanding rail it becomes an extended FAB |
 | Cards | Consider a list instead | Columns, rows or a carousel, never cards stretched across the screen |
 | List | Edge to edge, an item opens a details page | List and details side by side; may become multi-column or a carousel |
 | Text fields | May span the full width | Flexible margins or a container, with minimum and maximum widths; never full width on a large screen |

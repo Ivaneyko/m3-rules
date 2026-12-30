@@ -1,6 +1,6 @@
 # Color
 
-Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)).
+Sources read: 2026-12-30 ([snapshot](../sources/SNAPSHOT.md)).
 
 ## Roles, not colours
 
@@ -8,7 +8,7 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)).
 - Roles are implemented as **tokens** ([same](../sources/m3/styles_color_roles.md#what-are-color-roles)).
 - Each role comes in **light and dark**, and in three **contrast levels** the user chooses: **standard** (the default), **medium** and **high** ([color system → contrast](../sources/m3/styles_color_system.md#color-roles-support-three-levels-of-contrast)).
 - A component that uses the roles supports all of these. A component with fixed colours supports none ([same](../sources/m3/styles_color_system.md#color-roles-support-three-levels-of-contrast)).
-- Paired tones give **3:1**. Tones set farther apart give **7:1**, which user-controlled contrast uses. The page gives no ratio per contrast level ([pairing accessible tones](../sources/m3/styles_color_system.md#pairing-accessible-tones)).
+- Paired tones give **3:1**. Tones set farther apart give **7:1**, which user-controlled contrast uses ([pairing accessible tones](../sources/m3/styles_color_system.md#pairing-accessible-tones)). **Medium** contrast guarantees at least **3:1**, **high** contrast emphasises essential elements at **7:1** (high is applied to a card's content, not its container) ([contrast levels](../sources/m3/styles_color_system.md#color-roles-support-three-levels-of-contrast)).
 
 ## Naming
 

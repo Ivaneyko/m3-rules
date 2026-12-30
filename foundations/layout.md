@@ -1,6 +1,6 @@
 # Layout
 
-Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
+Sources read: 2026-12-30 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
 
 ## Breakpoints
 
@@ -22,9 +22,10 @@ Design for breakpoints, not devices: window space changes with multi-window, fol
 
 ### Navigation by breakpoint
 
-The sources give medium three readings, which together mean **a navigation bar or a navigation rail, chosen by the layout**:
+The sources give medium several readings, which together mean **a navigation bar or a navigation rail, chosen by the layout**:
 
 - The overview table: navigation bar, or a modal expanded navigation rail ([designing across breakpoints](../sources/m3/foundations_layout_breakpoints.md#designing-across-breakpoints)).
+- The swappable components table: a collapsed navigation rail ([common swappable components](../sources/m3/foundations_layout_breakpoints.md#common-swappable-components)).
 - The medium section: a **navigation rail for a single-pane layout**, a **navigation bar for a two-pane layout**, so the panes get the full width ([medium → navigation](../sources/m3/foundations_layout_breakpoints.md#navigation-1)).
 - The navigation rail page: on medium use a rail, especially when persistent vertical navigation matters more than vertical space for content ([navigation rail → adaptive design → resizing](../sources/m3/components_navigation-rail.md#resizing)).
 
@@ -68,6 +69,10 @@ Start from one breakpoint and ask, for the next one ([designing across breakpoin
   - **Show and hide.**
   - **Levitate**: a co-planar pane floats. On medium and expanded, a docked pane becomes floating or co-planar. On large screens floating is the default, its scrim is optional, and docked panes should become co-planar.
   - **Reflow**: panes stack vertically when there's no room side by side.
+- **Focus in panes** ([scaffold → accessibility considerations](../sources/m3/foundations_layout_scaffold.md#accessibility-considerations)):
+  - Focus order follows the panes as they're seen.
+  - A **modal floating pane** blocks what's behind it, takes focus on its first element and gives it back to what opened it (the next logical element if it opened by itself). Interacting behind it closes it.
+  - A **non-modal** one leaves the page usable: focus moves into and out of it, in a logical reading order. Docked panes follow the same two rules.
 
 ## Canonical layouts
 

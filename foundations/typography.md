@@ -1,6 +1,6 @@
 # Typography
 
-Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). On the web `1sp` is `1px`.
+Sources read: 2026-12-30 ([snapshot](../sources/SNAPSHOT.md)). On the web `1sp` is `1px`.
 
 ## The type scale
 

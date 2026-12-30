@@ -1,6 +1,6 @@
 # Right-to-left (RTL)
 
-Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Arabic, Hebrew, Farsi and Urdu read right to left; a layout supports both directions by **mirroring** ([bidirectionality & RTL](../sources/m3/foundations_layout_bidirectionality-rtl.md)).
+Sources read: 2026-12-30 ([snapshot](../sources/SNAPSHOT.md)). Arabic, Hebrew, Farsi and Urdu read right to left; a layout supports both directions by **mirroring** ([bidirectionality & RTL](../sources/m3/foundations_layout_bidirectionality-rtl.md)).
 
 ## Mirroring
 

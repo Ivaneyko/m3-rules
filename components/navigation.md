@@ -1,6 +1,6 @@
 # Navigation: app bars, navigation bar, navigation rail, navigation drawer, tabs and toolbars
 
-Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)); *site tokens* marks the token tables on m3.material.io, in each page's Specs section. Which navigation component goes with which window size: [layout → navigation by breakpoint](../foundations/layout.md#navigation-by-breakpoint).
+Sources read: 2026-12-30 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)); *site tokens* marks the token tables on m3.material.io, in each page's Specs section. Which navigation component goes with which window size: [layout → navigation by breakpoint](../foundations/layout.md#navigation-by-breakpoint).
 
 ## Replaced in M3 Expressive
 
@@ -23,8 +23,8 @@ Token tables on the site (*site tokens*): [App bar - Common](../sources/m3/compo
 | --- | --- | --- | --- |
 | Search | — | body large (the hinted search text) | — |
 | Small | 64 | title large | label medium |
-| Medium flexible | 112 (*tokens* `LargeContainerHeight` 136) | headline medium | label large |
-| Large flexible | 120 (*tokens* `LargeContainerHeight` 152) | display small | title medium |
+| Medium flexible | 112 (136 with a subtitle, *site tokens* `md.comp.app-bar.medium-flexible`) | headline medium | label large |
+| Large flexible | 120 (152 with a subtitle, *site tokens* `md.comp.app-bar.large-flexible`) | display small | title medium |
 
 | Part | Value |
 | --- | --- |
@@ -69,7 +69,7 @@ Token tables on the site (*site tokens*): [Nav bar - Common](../sources/m3/compo
 
 | Part | Value |
 | --- | --- |
-| Container | `surface-container`, square corners, full window width, height 64 (*tokens* `TallContainerHeight` 80) |
+| Container | `surface-container`, square corners, full window width, height 64 (the baseline bar is 80) |
 | Active indicator | `secondary-container`, full corners; vertical item 56 × 32, horizontal item 40 high with 16 either side |
 | Active icon | `on-secondary-container`, 24 |
 | Active label | `secondary` (Expressive changed it from `on-surface-variant`) |
@@ -187,7 +187,7 @@ The page's measurements table gives 47 and 63; the site's token table gives **48
 ([usage](../sources/m3/components_tabs.md#usage), [choosing the tab variant](../sources/m3/components_tabs.md#choosing-the-tab-variant), [placement](../sources/m3/components_tabs.md#placement)).
 - **Navigation bar vs tabs**: the navigation bar for distinct pages, tabs for related content within a page ([navigation bar → usage](../sources/m3/components_navigation-bar.md#usage)).
 - **Container**: full window width, one equal section per tab, a divider on the bottom edge; content may scroll under it ([container](../sources/m3/components_tabs.md#container)).
-- **At most four tabs**; five or more is cramped. Fixed tabs take the width of the widest tab, with a fluid margin, aligned to the centre or the leading edge ([adaptive design → compact](../sources/m3/components_tabs.md#compact)).
+- **At most four fixed tabs** on compact windows; five or more is cramped, so use scrollable tabs. Fixed tabs take the width of the widest tab, with a fluid margin, aligned to the centre or the leading edge ([adaptive design → compact](../sources/m3/components_tabs.md#compact)).
 - **Labels**: short, in one row, related to the title above; a second line with truncation only if needed; **avoid truncating**. Consistent padding on every tab ([label](../sources/m3/components_tabs.md#label)).
 - **Icons**: simple and recognisable. **Either every tab has an icon or none does**. Icon-only tabs need globally recognised icons ([icon](../sources/m3/components_tabs.md#icon-optional)).
 - **Badges**: up to **four characters** including "+"; they update or disappear once the tab's content is seen ([badge](../sources/m3/components_tabs.md#badge-optional)).
