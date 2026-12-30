@@ -1,6 +1,6 @@
 # Motion
 
-Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)).
+Sources read: 2026-12-30 ([snapshot](../sources/SNAPSHOT.md)).
 
 ## Two systems
 

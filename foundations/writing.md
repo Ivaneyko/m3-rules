@@ -1,6 +1,6 @@
 # Writing: UI text, alt text, truncation and text size
 
-Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Message wording for errors, snackbars and dialogs is in [feedback placement → writing the message](../patterns/feedback-placement.md#writing-the-message).
+Sources read: 2026-12-30 ([snapshot](../sources/SNAPSHOT.md)). Message wording for errors, snackbars and dialogs is in [feedback placement → writing the message](../patterns/feedback-placement.md#writing-the-message).
 
 ## UI text
 
@@ -12,6 +12,7 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Message wording f
 - **No ellipsis on a menu item or button that opens a dialog** or starts a process; ellipses only for work in progress or cut text, with no space before ([use ellipses sparingly](../sources/m3/foundations_content-design_style-guide.md#use-ellipses-sparingly)).
 - **Avoid em dashes**; an **en dash without spaces** for ranges (9 AM–Noon); no spaces around hyphens ([use dashes with caution](../sources/m3/foundations_content-design_style-guide.md#use-dashes-with-caution), [use hyphens with care](../sources/m3/foundations_content-design_style-guide.md#use-hyphens-with-care)).
 - **"&"** only in headlines, table headers, navigation labels and buttons, and "and" there too when it fits ([skip ampersands in body text](../sources/m3/foundations_content-design_style-guide.md#skip-ampersands-in-body-text)). Parentheses define terms, not asides ([use parentheses to define terms](../sources/m3/foundations_content-design_style-guide.md#use-parentheses-to-define-terms)).
+- **No all-caps text**, and italics only for a word or a title, never a sentence; use bold to emphasise ([don't use caps blocks](../sources/m3/foundations_content-design_style-guide.md#dont-use-caps-blocks), [use italics sparingly](../sources/m3/foundations_content-design_style-guide.md#use-italics-sparingly)).
 - **Spell words out**: no "e.g." or "etc." ("for example", "and more") ([use abbreviations sparingly](../sources/m3/foundations_content-design_style-guide.md#use-abbreviations-sparingly)).
 
 ## Writing for translation

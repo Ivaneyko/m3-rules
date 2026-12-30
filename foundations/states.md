@@ -1,6 +1,6 @@
 # Interaction states and selection
 
-Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
+Sources read: 2026-12-30 ([snapshot](../sources/SNAPSHOT.md)). On the web `1dp` is `1px`.
 
 ## The states
 
@@ -52,13 +52,13 @@ A card takes hover, focus and press only when it is **directly actionable** as a
   - container:
     - **10%** for buttons and icon buttons (filled, tonal, outlined, elevated, text);
     - **12%** for the baseline chips' elevated and selected containers, and for a selected expressive chip in Compose (the site's token table gives that one **10%**);
-    - **4%** for a filled text field;
+    - **4%** for a baseline filled text field (**10%** for the expressive one);
     - **38%** for elevated and filled cards, checkboxes, and selected list and menu items;
   - outline:
     - **12%** for the outlined text field, the outlined card and the baseline chips;
     - **10%** for an unselected expressive chip;
     - the outlined button and outlined icon button keep `outline-variant`, with no opacity of their own.
-  - The colour is usually `on-surface`; a button's disabled label is `on-surface-variant` (its icon `on-surface`).
+  - The colour is usually `on-surface`, a button's disabled label and icon included (*site tokens*; the Compose tokens give that label `on-surface-variant`).
   - So "disabled container at 12%" is not one value for every component: take it from the component's own tokens.
 
 ## Hover, focus, pressed and dragged

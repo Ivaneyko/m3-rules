@@ -1,6 +1,6 @@
 # Containment: cards, lists, dividers, carousel, dialogs, sheets
 
-Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)); *site tokens* marks the token tables on m3.material.io, in each page's Specs section.
+Sources read: 2026-12-30 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)); *site tokens* marks the token tables on m3.material.io, in each page's Specs section.
 
 ## Cards
 
@@ -43,7 +43,7 @@ M3 Expressive adds the **expressive list**, recommended for new designs, in **st
 | Padding | 16 start and end, 10 top and bottom, 12 between elements |
 | Leading | icon 24 (expressive 20), avatar 40 (full), image 56×56 (expressive corners 8, baseline 0), video 100×56 (large 114×64), corners 8 |
 | Trailing icon | 24 (expressive 20) |
-| Container | list 16 corners; expressive item 4, selected item 16; segmented items 2 apart |
+| Container | list 16 corners; expressive item 4, hovered 12, focused or pressed 16, selected 16 (*tokens* `ListTokens`); segmented items 2 apart |
 | Colour | item `surface`; label `on-surface` (body large); supporting text `on-surface-variant` (body medium); trailing text `on-surface-variant` (label small); overline label small; leading and trailing icons `on-surface-variant`; avatar `primary-container` / `on-primary-container` (title medium) |
 | Selected item | `secondary-container`, all content `on-secondary-container` |
 | Divider | 16 inset at both ends (*tokens*); the baseline layout table gives 16 at the start and **24** at the end, and 24 trailing padding |

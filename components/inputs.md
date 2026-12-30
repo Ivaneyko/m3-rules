@@ -1,6 +1,6 @@
 # Selection and input: text fields, select, checkbox, radio, switch, chips, menus, slider, search, scroll fields, pickers
 
-Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)); *site tokens* marks the token tables on m3.material.io, in each page's Specs section.
+Sources read: 2026-12-30 ([snapshot](../sources/SNAPSHOT.md)). Sizes in dp (`1dp` = `1px` on the web). *Tokens* marks values from the Compose tokens ([component-tokens](../sources/tokens/component-tokens.md)); *site tokens* marks the token tables on m3.material.io, in each page's Specs section.
 
 ## Choosing a selection control
 
@@ -186,11 +186,11 @@ M3 Expressive adds **vertical menus**, recommended for new designs, in **standar
 | --- | --- |
 | Container | standard `surface-container-low`, vibrant `tertiary-container`; corners 16; elevation 2; with submenus, the menu holding focus 16 and the others 8 (the site's `md.comp.menus` `active.container.shape`, `inactive.container.shape`; Compose gives the active one 24) |
 | Items | 44 high (`Item`); corners 4, first and last 12, selected 12; padding 16 start and end, 8 top and bottom, 12 between elements; icons 20 |
-| Groups | corners 8, 4 padding, **2** gap between segments |
+| Groups | corners 8, **2** padding (the site's `md.comp.menus` `group.padding`; Compose `SegmentedMenuTokens` give 4), **2** gap between segments |
 | Text | label `on-surface` **label large**, supporting `on-surface-variant` body small, trailing text `on-surface-variant` label large, icons `on-surface-variant`; vibrant: all `on-tertiary-container` (the site's `md.comp.menus`; Compose `SegmentedMenuTokens` give body large, body medium and label small) |
 | Selected item | standard `tertiary-container` / `on-tertiary-container`; vibrant `tertiary` / `on-tertiary` |
 
-(*tokens* `SegmentedMenuTokens`, `StandardMenuTokens`, `VibrantMenuTokens`; the baseline menu, `MenuTokens`, gives only `surface-container`, corners 4 and elevation 2. Open: the baseline page lists `surface-container-highest` and `outline-variant` among its colours without saying which part takes them, so the baseline selected item's colour isn't settled ([menu (baseline) → color](../sources/m3/components_menus.md#color-1)))
+(*tokens* `SegmentedMenuTokens`, `StandardMenuTokens`, `VibrantMenuTokens`; the baseline menu, `MenuTokens`, gives only `surface-container`, corners 4 and elevation 2. The select's token sets give the selected item `surface-container-highest` (*site tokens* `md.comp.filled-select` and `outlined-select` `menu.list-item.selected.container.color`; [menu (baseline) → color](../sources/m3/components_menus.md#color-1)))
 
 Baseline menu: **112–280** wide, corners 4; items **48** high, 12 side padding (with or without an icon), 12 between elements, icons 24; dividers 1 high with 8 above and below ([menu (baseline) → measurements](../sources/m3/components_menus.md#measurements-1)).
 
@@ -295,7 +295,7 @@ New in M3 Expressive: a vertical list of values the user scrolls or types into, 
 
 The container is 200 high (at least 120), corners 16, values 16 apart; inactive values `outline` display medium, the active value `on-surface` emphasized display large; the selected field gets a 2 `primary` outline (*site tokens* `md.comp.scroll-field`).
 
-([sizing](../sources/m3/components_scroll-fields.md#sizing)) Colours: container `surface-container-lowest` with an `outline`; values `on-surface`; the selected field, its active value and the cursor `primary`. It supports high contrast mode ([color](../sources/m3/components_scroll-fields.md#color), [high contrast](../sources/m3/components_scroll-fields.md#high-contrast)).
+([sizing](../sources/m3/components_scroll-fields.md#sizing)) In the selected field, the active value and the cursor are `primary`. It supports high contrast mode ([color](../sources/m3/components_scroll-fields.md#color), [high contrast](../sources/m3/components_scroll-fields.md#high-contrast)).
 
 - **For picking from a list**, best for numbers: distance, weight, temperature; next to other controls (a button group) for finer filters. **For a time, use a time picker** ([usage](../sources/m3/components_scroll-fields.md#usage)).
 - **Label each field** when several sit side by side and track different values ([usage](../sources/m3/components_scroll-fields.md#usage)).
@@ -334,7 +334,8 @@ Token tables on the site (*site tokens*): [Date picker - Docked](../sources/m3/c
 - Expressive values (*site tokens* `md.comp.time-pickers`; [color](../sources/m3/components_time-pickers.md#color)):
   - fields `surface-container-lowest` with `on-surface` values; selected `primary-container` / `on-primary-container`; the dial selector `primary`;
   - modal container `surface-container`, corners 28; dial numbers body large;
-  - scroll fields 100 wide (132 in the vertical dial layout); the AM/PM selector 56 wide (100 in the horizontal dial layout); padding 12 (24 in the horizontal dial layout);
+  - scroll fields 120 high and 100 wide (132 in the vertical dial layout); the AM/PM selector 56 wide in a modal, 40 inline and 100 in the horizontal dial layout; padding 12 (24 in the horizontal dial layout);
+  - in a modal the AM/PM buttons are fully round unselected, corners 16 selected (12 inline and in the horizontal dial layout);
   - AM/PM unselected `surface-container-lowest` / `on-surface-variant` title medium, selected `primary-container` / `on-primary-container` emphasized title medium;
   - the separator is emphasized display large, `on-surface`.
 - **Placement**: **inline** whenever possible; it can show and hide. On touch devices, a scroll picker in a **menu** when inline won't fit. A modal only when the UI is too busy, with a container in front of a scrim; inline needs no container ([placement](../sources/m3/components_time-pickers.md#placement), [container](../sources/m3/components_time-pickers.md#container-modal)).
@@ -360,6 +361,6 @@ Token tables on the site (*site tokens*): [Date picker - Docked](../sources/m3/c
   - Targets: a scroll field's inactive values **48** high; AM/PM, the input toggle and each dial item **48 × 48** ([targets](../sources/m3/components_time-pickers.md#targets)).
   - **Focus** starts on the **hour** field. **Tab** and **Shift+Tab** move between hour, minute and AM/PM. **Arrows** move between hours or minutes, switch AM and PM, and step a scroll field. **Space** or **Enter** activates, allows typing a number, and confirms. On the dial, focus starts at hour 12 or minute 0. **Right** or **Down** go clockwise, **Left** or **Up** counter-clockwise ([keyboard navigation](../sources/m3/components_time-pickers.md#keyboard-navigation), [initial focus](../sources/m3/components_time-pickers.md#initial-focus), [dial navigation](../sources/m3/components_time-pickers.md#dial-navigation)).
   - **Names**: "Hour" and "Minute" for the fields. They are **text inputs** in the input picker, **rotors** in the scroll picker and **toggles** in the dial picker. AM/PM is a **radio group**. Dial values read "Hour 7 of 12" (12-hour), "Hour 23" (24-hour), "Minute 24 of 60". The toggle reads "Toggle input picker" (or dial, scroll) ([labeling elements](../sources/m3/components_time-pickers.md#labeling-elements)).
-- Baseline time picker sizes (the expressive ones are only in pictures) ([time pickers → baseline measurements](../sources/m3/components_time-pickers.md#measurements-1)): both pickers size to their content, headline start-aligned, **24** padding on every side.
+- Baseline time picker sizes (the expressive token set above gives no field heights for the input and dial pickers) ([time pickers → baseline measurements](../sources/m3/components_time-pickers.md#measurements-1)): both pickers size to their content, headline start-aligned, **24** padding on every side.
   - **Input**: hour and minute fields 96 × 72; the AM/PM selector 52 × 72.
   - **Dial**: hour and minute selectors 96 × 80 (114 wide in the vertical 24-hour layout); the AM/PM selector 52 × 80 in its vertical layout, 216 × 38 in its horizontal one; dial 256, its handle 48, centre dot 8, track 2.

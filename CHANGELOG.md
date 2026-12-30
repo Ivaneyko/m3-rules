@@ -2,6 +2,34 @@
 
 Each version is a git tag (`vX.Y.Z`) on `main`; `npm run sync` copies a tagged version into a project. A minor version adds rules, files or sections; a patch version fixes or completes existing rules.
 
+## 0.4.3 (2026-12-30)
+
+A full re-read of the rule files and their sources fixed wrong values, rules stated more broadly than the source, and a few gaps ([#34](https://github.com/Ivaneyko/m3-rules/issues/34)). The sources are unchanged (content version `2026-12-17_12-20-16`).
+
+### Fixed
+
+- A disabled button's label is `on-surface` at 38% (the site's token table), not the Compose tokens' `on-surface-variant` (`components/actions.md`, `foundations/states.md`).
+- A rounded docked toolbar is allowed on the web and large screens (`patterns/anti-patterns.md`).
+- The four-tab limit applies to fixed tabs on compact windows; use scrollable tabs for more (`components/navigation.md`, `patterns/anti-patterns.md`).
+- Contrast levels: medium guarantees 3:1, high emphasises essential elements at 7:1 (`foundations/color.md`).
+- Menu group padding is 2 (the site), not 4 (Compose) (`components/inputs.md`).
+- A large FAB isn't only for tablets, and the upper left on expanded windows is something to consider and test (`components/actions.md`, `patterns/adaptive-layouts.md`).
+- App bar heights 136 and 152 are the heights with a subtitle, and the 80 navigation bar is the baseline one (`components/navigation.md`).
+- A disabled filled text field's 4% is the baseline value; the expressive field's is 10% (`foundations/states.md`).
+- A wrong colour sentence about scroll fields is gone, and the time picker's sizes are more complete (`components/inputs.md`).
+- Medium windows have a fourth reading for navigation (`foundations/layout.md`).
+
+### Added
+
+- Expressive list item corners when hovered, focused and pressed (`components/containment.md`).
+- Focus rules for floating and docked panes (`foundations/layout.md`), and the selected item in a two-pane list-detail (`patterns/adaptive-layouts.md`).
+- No all-caps text, and no italic sentences (`foundations/writing.md`).
+- The baseline extended FAB in the table of replaced components (`SKILL.md`).
+
+### Settled
+
+- The baseline menu's selected item is `surface-container-highest`, from the select's token tables (`components/inputs.md`).
+
 ## 0.4.2 (2026-12-23)
 
 The rules are written in plainer language, so smaller models follow them too. Runs of the eval on three models found the gaps ([#32](https://github.com/Ivaneyko/m3-rules/issues/32)).

@@ -73,6 +73,7 @@ Expressive is an update of Material 3, not a new version. It replaces some compo
 | Assist and suggestion chips | XS buttons (filter and input chips stay, restyled) |
 | Baseline navigation bar and rail | Flexible navigation bar, collapsed navigation rail |
 | Small FAB, surface FABs and extended FABs | FAB or medium FAB; the colour styles |
+| Baseline extended FAB | Small extended FAB |
 | Baseline list | Expressive list |
 | Divided search | Contained search |
 | Baseline input and dial time pickers | Expressive scroll, input and dial time pickers |

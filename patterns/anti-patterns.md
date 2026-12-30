@@ -1,6 +1,6 @@
 # Anti-patterns: UI that looks like Material but isn't
 
-Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). A review checklist: each line is a mistake, the rule it breaks, and where the rule is. A review walks the whole list against the screen.
+Sources read: 2026-12-30 ([snapshot](../sources/SNAPSHOT.md)). A review checklist: each line is a mistake, the rule it breaks, and where the rule is. A review walks the whole list against the screen.
 
 ## Outdated components
 
@@ -22,7 +22,7 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). A review checklis
 - **Shadows for separation** where tone would do; a shadow is only for a busy background or to invite interaction ([elevation → shadows](../foundations/elevation.md#shadows); [differences from M2](../sources/m3/styles_elevation.md#differences-from-m2)).
 - **Overlapping surfaces in the same colour role** ([elevation → showing elevation](../foundations/elevation.md#showing-elevation); [surface color roles & elevation](../sources/m3/styles_elevation.md#surface-color-roles--elevation)).
 - **Arbitrary corner radii** off the shape scale; a nested shape with the same radius as its parent; large or full corners on dense components such as cards ([shape](../foundations/shape.md); [styles → shape](../sources/m3/styles_shape.md#component-changes)).
-- **Rounded docked toolbars and app bars** (they keep square corners), **square icon buttons in a floating toolbar** ([navigation → app bars](../components/navigation.md#app-bars), [toolbars](../components/navigation.md#toolbars); [toolbars → flexibility & slots](../sources/m3/components_toolbars.md#flexibility--slots-1)).
+- **Rounded app bars**, or a **rounded docked toolbar** on a phone (both keep square corners; on the web and large screens a docked toolbar may be rounded), **square icon buttons in a floating toolbar** ([navigation → app bars](../components/navigation.md#app-bars), [toolbars](../components/navigation.md#toolbars); [toolbars → flexibility & slots](../sources/m3/components_toolbars.md#flexibility--slots-1)).
 
 ## Typography
 
@@ -54,7 +54,7 @@ Sources read: 2026-12-23 ([snapshot](../sources/SNAPSHOT.md)). A review checklis
 - **A navigation bar on desktop**, with two destinations or more than five, without labels, or alongside a rail or a toolbar ([navigation → navigation bar](../components/navigation.md#navigation-bar); [navigation bar → usage](../sources/m3/components_navigation-bar.md#usage)).
 - **A hidden collapsed rail**, a horizontal rail, or a FAB below the rail's destinations ([navigation → navigation rail](../components/navigation.md#navigation-rail); [navigation rail → container](../sources/m3/components_navigation-rail.md#container)).
 - **Truncated or shrunk navigation labels**; an outlined icon on the active destination ([navigation → navigation bar](../components/navigation.md#navigation-bar); [navigation bar → visual indicators](../sources/m3/components_navigation-bar.md#visual-indicators)).
-- **Tabs for sequential content**, more than four tabs at once, tabs that scroll behind the app bar ([navigation → tabs](../components/navigation.md#tabs); [tabs → related content](../sources/m3/components_tabs.md#related-content)).
+- **Tabs for sequential content**, more than four fixed tabs on compact (scroll them instead), tabs that scroll behind the app bar ([navigation → tabs](../components/navigation.md#tabs); [tabs → related content](../sources/m3/components_tabs.md#related-content)).
 - **An app bar crowded with actions**: more than two, an overflow menu of more actions in it, or several filled icon buttons; a truncated headline ([navigation → app bars](../components/navigation.md#app-bars); [app bars → usage](../sources/m3/components_app-bars.md#usage)).
 
 ## Surfaces and feedback
